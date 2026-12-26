@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="950" viewBox="0 0 1460 950" role="img" aria-label="Study–Cloak straight service segment – section and renewal"><title>Study–Cloak straight service segment – section and renewal</title><style>svg{background:#fffffc}text{font-family:Arial,sans-serif;fill:#1b2530}.title{font:600 30px Georgia,serif}.head{font-size:18px;font-weight:700}.key{font-size:15px;font-weight:700}.body{font-size:14px}.small{font-size:12px}.note{font-size:12px;fill:#59636b}.hold{font-size:12px;fill:#a04728;font-weight:600}.wall{fill:#d0d4d5;stroke:#777e81;stroke-width:1}.floor{fill:#f3f2ed;stroke:#dddcd3;stroke-width:1}.trim{fill:none;stroke:#92999d;stroke-width:.8;stroke-dasharray:3 3}.furniture{fill:#dcd2bc;stroke:#86795e}.old{fill:none;stroke:#a76658;stroke-dasharray:6 4;stroke-width:1.5}.worker{fill:#5b9b9b;fill-opacity:.12;stroke:#297777;stroke-width:1.8;stroke-dasharray:6 4}.receiver{fill:#b7cddb;stroke:#256183;stroke-width:1.4}.terminal{fill:#f1d5a2;stroke:#8e631e;stroke-width:1.5}.lead{fill:none;stroke:#967021;stroke-width:2.2;stroke-dasharray:4 2}.path{fill:none;stroke:#147d82;stroke-width:2.2;stroke-dasharray:6 4}.escape{fill:none;stroke:#d5ded9;stroke-linecap:round;stroke-linejoin:round}.escapeLine{fill:none;stroke:#5e7e71;stroke-width:2.1;stroke-dasharray:5 4}.dim{stroke:#5c6870;stroke-width:1;fill:none}.rule{stroke:#c0c7c8;stroke-width:1}.dot{fill:#ab7824;stroke:white;stroke-width:1}.board{fill:#d6dfe8;stroke:#65788b}.white{fill:#fffffc}.rejected{fill:none;stroke:#ad4f35;stroke-width:2;stroke-dasharray:6 3}.park{fill:#f4d3a1;fill-opacity:.32;stroke:#a56823;stroke-dasharray:4 3;stroke-width:1.5}.slide{fill:#9da7b5;fill-opacity:.38;stroke:#55697b;stroke-width:1.5}.sweep{fill:none;stroke:#987a9e;stroke-width:1.5;stroke-dasharray:5 4}</style><text x="36" y="52" class="title" text-anchor="start">A straight local segment, independently received</text>
+<text x="36" y="81" class="body" text-anchor="start">Section Y2100 · Z600 crossing · Study west / cloak east · millimetres</text>
+<line x1="36" y1="106" x2="1424" y2="106" class="rule"/>
+<text x="36" y="138" class="head" text-anchor="start">01   Axial stock and fixed service territory</text>
+<rect x="405" y="150.10000000000002" width="141.62" height="532.9" class="wall"/>
+<rect x="424.71" y="150.10000000000002" width="102.2" height="532.9" class="trim"/>
+<line x1="72" y1="683" x2="865" y2="683" class="dim"/>
+<text x="74" y="677" class="small" text-anchor="start">Z0 floor datum</text>
+<line x1="94" y1="683" x2="94" y2="245" class="dim"/><line x1="90" y1="687" x2="98" y2="679" class="dim"/><line x1="90" y1="249" x2="98" y2="241" class="dim"/><text x="134" y="464" class="small" text-anchor="middle">600 AFFL</text>
+<rect x="405" y="239.89" width="141.62" height="10.219999999999999" class="white"/>
+<rect x="367.77" y="213.61" width="37.23" height="62.78" class="board"/>
+<rect x="248.78" y="224.56" width="156.22" height="40.879999999999995" class="receiver"/>
+<rect x="546.62" y="224.56" width="156.22" height="40.879999999999995" class="receiver"/>
+<line x1="248.78" y1="245" x2="702.8399999999999" y2="245" class="lead"/>
+<text x="310.1" y="175.65" class="head" text-anchor="middle">STUDY</text>
+<text x="678.02" y="175.65" class="head" text-anchor="middle">CLOAK</text>
+<line x1="405" y1="358.15" x2="546.62" y2="358.15" class="dim"/><line x1="401" y1="362.15" x2="409" y2="354.15" class="dim"/><line x1="542.62" y1="362.15" x2="550.62" y2="354.15" class="dim"/><text x="475.81" y="351.15" class="small" text-anchor="middle">194 finished wall</text>
+<line x1="248.78" y1="394.65" x2="405" y2="394.65" class="dim"/><line x1="244.78" y1="398.65" x2="252.78" y2="390.65" class="dim"/><line x1="401" y1="398.65" x2="409" y2="390.65" class="dim"/><text x="326.89" y="387.65" class="small" text-anchor="middle">214 receiver</text>
+<line x1="546.62" y1="394.65" x2="702.8399999999999" y2="394.65" class="dim"/><line x1="542.62" y1="398.65" x2="550.62" y2="390.65" class="dim"/><line x1="698.8399999999999" y1="398.65" x2="706.8399999999999" y2="390.65" class="dim"/><text x="624.73" y="387.65" class="small" text-anchor="middle">214 capture</text>
+<line x1="367.77" y1="208.5" x2="405" y2="208.5" class="dim"/><line x1="363.77" y1="212.5" x2="371.77" y2="204.5" class="dim"/><line x1="401" y1="212.5" x2="409" y2="204.5" class="dim"/><text x="386.385" y="201.5" class="small" text-anchor="middle">51 body</text>
+<line x1="546.62" y1="208.5" x2="634.22" y2="208.5" class="dim"/><line x1="542.62" y1="212.5" x2="550.62" y2="204.5" class="dim"/><line x1="630.22" y1="212.5" x2="638.22" y2="204.5" class="dim"/><text x="590.4200000000001" y="201.5" class="small" text-anchor="middle">120 plan depth</text>
+<line x1="605.02" y1="214.34" x2="605.02" y2="235.51" class="dim"/>
+<text x="610.86" y="224.56" class="small" text-anchor="start">Terminal reservation</text>
+<circle cx="390.4" cy="245" r="4" class="dot"/>
+<circle cx="263.38" cy="245" r="4" class="dot"/>
+<circle cx="561.22" cy="245" r="4" class="dot"/>
+<circle cx="688.24" cy="245" r="4" class="dot"/>
+<text x="36" y="712" class="key" text-anchor="start">Catalogue socket: 86 × 86 × 51 nominal. Ø14 mouth rejects; effective &gt;14.71 before fitted head.</text>
+<text x="36" y="734" class="body" text-anchor="start">Blue vertical bands schematic; gold points are positive-capture requirements, not loaded supports.</text>
+<text x="36" y="756" class="body" text-anchor="start">Stationary cabinet plan depth shown; vertical extent, front opening and closure are explicitly unknown.</text>
+<text x="36" y="778" class="hold" text-anchor="start">Actual enclosure, liner, terminals, clamps, tool and cradle must be measured and qualified.</text>
+<text x="36" y="808" class="head" text-anchor="start">02   Independently accessible upstream boundary</text>
+<text x="36" y="834" class="body" text-anchor="start">Native board territory X9397–9697 / Y1750–2400.</text>
+<text x="36" y="856" class="hold" text-anchor="start">Actual isolating device, circuit and safe route to the separate niche are not established.</text>
+<line x1="890" y1="132" x2="890" y2="874" class="rule"/>
+<text x="917" y="140" class="head" text-anchor="start">03   Full renewal / inverse obligation</text>
+<text x="917" y="178" class="key" text-anchor="start">1.</text>
+<text x="946" y="178" class="body" text-anchor="start">Verify circuit identity at independent board and</text>
+<text x="946" y="195" class="small" text-anchor="start">isolation. Unplug lamp; park removable lead. No fixed</text>
+<text x="946" y="212" class="small" text-anchor="start">work before proven safe state.</text>
+<text x="917" y="286" class="key" text-anchor="start">2.</text>
+<text x="946" y="286" class="body" text-anchor="start">Support both fronts. Draw normal 68 mm, then separately</text>
+<text x="946" y="303" class="small" text-anchor="start">park socket and closure. Retain fixed enclosure and</text>
+<text x="946" y="320" class="small" text-anchor="start">off-axis feeder without loading conductors.</text>
+<text x="917" y="394" class="key" text-anchor="start">3.</text>
+<text x="946" y="394" class="body" text-anchor="start">Fit near and far positive capture on both faces.</text>
+<text x="946" y="411" class="small" text-anchor="start">Establish destination retention before each release.</text>
+<text x="946" y="428" class="small" text-anchor="start">Full 214 mm strips, no loaded turn.</text>
+<text x="917" y="502" class="key" text-anchor="start">4.</text>
+<text x="946" y="502" class="body" text-anchor="start">Withdraw old straight stock to cloak support. Effective</text>
+<text x="946" y="519" class="small" text-anchor="start">liner, fitted head and tools remain unqualified. No</text>
+<text x="946" y="536" class="small" text-anchor="start">unsupported instant.</text>
+<text x="917" y="610" class="key" text-anchor="start">5.</text>
+<text x="946" y="610" class="body" text-anchor="start">Return replacement in exact reverse axial route.</text>
+<text x="946" y="627" class="small" text-anchor="start">Transfer retention before release; establish</text>
+<text x="946" y="644" class="small" text-anchor="start">independent permanent branch restraints.</text>
+<text x="917" y="718" class="key" text-anchor="start">6.</text>
+<text x="946" y="718" class="body" text-anchor="start">Restore tested terminations, protective conductor,</text>
+<text x="946" y="735" class="small" text-anchor="start">seals and supported closures in reverse. Withdraw rests</text>
+<text x="946" y="752" class="small" text-anchor="start">after permanent retention. Verify before re-energising.</text>
+<line x1="36" y1="885" x2="1424" y2="885" class="rule"/>
+<text x="36" y="912" class="hold" text-anchor="start">No structural cut, selected cable assembly, support qualification, physical adoption or modified stair.</text>
+<text x="1424" y="934" class="note" text-anchor="end">Receipt abe65cb438bec4fbaed0</text></svg>

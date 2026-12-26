@@ -116,6 +116,23 @@
       "boundary": "Preserved generation-40 result; ordinary full X1150 rear-entry, separately declared furniture and hall geometry comparisons, source-fed direct task illuminance and explicit reverse sequence. No adopted furniture, cable, stair, trim, protected path, tools, supports, shared engineering refresh or installed acceptance."
     },
     {
+      "id": "ias-room-lighting-niche-exploration",
+      "state": "bounded-study-or-rendering",
+      "decision": "project/ias/room-lighting-niche-candidate.md",
+      "entries": [
+        "project/ias/studies/room-lighting-niche-access.ts",
+        "project/ias/studies/room-lighting-niche-access.test.ts",
+        "project/ias/studies/room-lighting-niche-drawing.ts",
+        "project/ias/studies/room-lighting-niche-fitted.ts",
+        "project/ias/studies/room-lighting-niche-fitted.test.ts",
+        "project/ias/studies/room-lighting-niche-photometry.ts",
+        "project/ias/studies/room-lighting-niche-source.ts",
+        "project/ias/studies/room-lighting-niche-source.test.ts",
+        "project/ias/studies/room-lighting-niche.ts"
+      ],
+      "boundary": "Unadopted G43 actual editor and occupied comparison; local slide, support, restoration, photometry and independent upstream rejection. No shared selected source/binding, physical acceptance or protected escape change."
+    },
+    {
       "id": "ias-removable-study-bay",
       "state": "bounded-study-or-rendering",
       "decision": "project/ias/removable-study-bay-result.md",
