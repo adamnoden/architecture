@@ -48,8 +48,8 @@
     "path": "project/ias/studies/crafted-study-eye-level-day.svg",
     "sha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
     "composition": "publication/print-edition/study-bay-plates.ts",
-    "sourceSha256": "5dfd8bfcc42abdf17eccc0f186f321004f906e0a830c74925ba519b07eb8cc09",
-    "printSha256": "0f5de0db40c4b1bcf5004165b2538e317ed5fa78dead1bb071752d1afad939a3",
+    "sourceSha256": "4c7159e9dc5c713605b2497a50d46621b6c0245b52b835404c226efd3cda8c55",
+    "printSha256": "fcc67883d647c854af926d4ff6269cceb653095c0b775b5dda0b0c33daa22adb",
     "crop": "0 0 138 152"
   },
   {
@@ -57,8 +57,8 @@
     "path": "project/ias/studies/crafted-study-eye-level-day.svg",
     "sha256": "7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9",
     "composition": "publication/print-edition/study-bay-plates.ts",
-    "sourceSha256": "5dfd8bfcc42abdf17eccc0f186f321004f906e0a830c74925ba519b07eb8cc09",
-    "printSha256": "5db8875e1f65b40bb86d20b1f618fd27f4e4a07a45fb9b26d239f1102d00e3c6",
+    "sourceSha256": "4c7159e9dc5c713605b2497a50d46621b6c0245b52b835404c226efd3cda8c55",
+    "printSha256": "dc4ce0890f060125a980eeb1e21edb99e42e462dd90c73bd9e17d5df53b31f4b",
     "crop": "0 0 138 152"
   },
   {

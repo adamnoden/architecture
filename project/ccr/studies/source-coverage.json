@@ -1016,7 +1016,9 @@
         "project/str/studies/finite_joint_contact_trace.py",
         "project/str/studies/finite-joint-solid-requirements.txt",
         "project/str/studies/finite_joint_membrane_trace.py",
-        "project/str/studies/current_finite_joint_replay.py"
+        "project/str/studies/current_finite_joint_replay.py",
+        "compiler/reference-house/current-design/structural-floor-native-batch.ts",
+        "compiler/reference-house/current-design/structural-floor-native-batch.py"
       ],
       "authoredInputs": [
         "project/str/studies/floor-section-cuts-inputs.json",
@@ -1390,7 +1392,9 @@
         "project/str/studies/finite_floor_contour_compare_test.py",
         "project/str/studies/finite_floor_contour_test.py",
         "project/str/studies/finite_floor_contour_residency_control_test.py",
-        "compiler/reference-house/current-design-finite-floor-contour.test.ts"
+        "compiler/reference-house/current-design-finite-floor-contour.test.ts",
+        "compiler/reference-house/current-design/structural-floor-native-batch.ts",
+        "compiler/reference-house/current-design/structural-floor-native-batch.py"
       ],
       "producerChecks": [
         "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B project/str/studies/fixed_normal_experiment_test.py",
@@ -3470,7 +3474,7 @@
     "project/str/studies/floor_section_model.py": "f3cdbbf118b0d5d064c3f6564786de770b5ffd88",
     "project/str/studies/floor_section_successor.py": "0e86fe7778fe0a5e85dbf3bcb91e5e9a99a45fd3",
     "project/str/floor-section-result.md": "57386497f30c777bcafc8090cac8b462add8b87c",
-    "compiler/reference-house/current-design/structural-floor-section.ts": "bc74cf0217b80be3e8a2a45f38211814362732ef",
+    "compiler/reference-house/current-design/structural-floor-section.ts": "4667f17e6c418ae3b16c3beb014d91afc1c25bd7",
     "project/str/studies/floor_section_proof.py": "9ab873623174bd4ec52c84473527d818874d7bc0",
     "project/str/studies/floor-section-proof.json": "ff34a52e0b089db21f43048c546d3b3b06ef76b4",
     "project/str/studies/floor-section-250.svg": "b9743f51fd2b5eca6f8d6749c1134415f44a67c1",
@@ -3535,7 +3539,7 @@
     "project/had/owner-design-pack-preparation.md": "8bc611b30eb9271b099ec65d7ba577f9b17e80b1",
     "project/str/floor-interface-result.md": "69c4d381f6989a6f7ef6036c6f523bf25c4e1e8c",
     "compiler/reference-house/current-design/structural-floor-interfaces.ts": "c88bcd852b2994ab25dbf06669be6858d422a910",
-    "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": "1dcedb315d084683ce9f423029cc1e260e7ff34f",
+    "compiler/reference-house/current-design/structural-floor-interface-adapter.ts": "c05086aa26928c67d26c23ae51c31c5b90c54c47",
     "project/str/studies/floor_interface_manifest.py": "6dfb20b7e001fe9565655ac15f59db812878ad26",
     "project/str/studies/floor-interface-proof.ts": "7fc632d6570eb8800a142825a8f55deb44a0de6a",
     "compiler/reference-house/current-design/assemblies/study-lighting-corner.ts": "d5fe826ee07521dc727cae34466746bec6b548da",
@@ -3546,7 +3550,7 @@
     "project/had/studies/inlet-indoor-routes.svg": "6b48d96f57d31c44954c0fb1ae5642fdd6692e27",
     "compiler/reference-house/current-design/assemblies/study-lighting-case.ts": "ab75ad0f9728bf7b54717c53cdfe316340987437",
     "compiler/reference-house/current-design-engineering-browser-boundary.test.ts": "3533ab5d95b025428c659291d0f48def691eb749",
-    "project/str/studies/floor-interface-proof.json": "0536db73da3892871285fc585758220960637e70",
+    "project/str/studies/floor-interface-proof.json": "79b5362716914a5b5f1bc4395cdee7681ce6a522",
     "project/str/studies/monolithic_rc_sweep.py": "589405c2b97917e002b338695be7c73f3a79078e",
     "project/str/studies/monolithic-rc-native96-proof.json": "d7866cbd8d97d86dcc896ec59168101d2e813c20",
     "project/str/studies/monolithic-rc-native96-floor.svg": "adfde50230f33af6da05227d5c8fd0452c662d0b",
@@ -3784,7 +3788,7 @@
     "project/ias/studies/working-study-tile-eye-level.svg": "2b4b253b65bec379d86beade743402f52f449749",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "9685f289dde9d6a122d746659ffe3bfec4302320",
     "project/ias/studies/study-structural-renewal.py": "b55eca4df7e7a929dd5e7c4d716ba6c120e60e73",
-    "compiler/reference-house/current-design/structural-current-finite-joint.ts": "4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e",
+    "compiler/reference-house/current-design/structural-current-finite-joint.ts": "d31bf745b8f54c783b15de3612a113626c27cd25",
     "compiler/reference-house/current-design/structural-current-finite-joint-settings.ts": "72a952f60e866534d126324c59b0b1defa2902b3",
     "project/str/studies/current_finite_rc_joint.py": "1ff1623d05927d7552c90c184afa3fea629bb604",
     "project/str/studies/finite_rc_joint_solid.py": "798c9a143b53fdf9372e3d19873258b4cd80e10f",
@@ -3820,7 +3824,7 @@
     "project/str/studies/current_zero_chord_control_test.py": "d09edced886fe556f4e0768def8a29301fb847f8",
     "project/ias/studies/utility-host-revised-route.py": "ea63713b1f6171ca8a45d47602f2c99db0433150",
     "project/ias/studies/utility-host-revised-route.svg": "46766bab37e0e8d46187cdf4ed0548c3c2e77b8c",
-    "project/ccr/studies/working-house-comparison.json": "0b0ce71c7f16fb2e9d042fbb47f5d9550ef72ca6",
+    "project/ccr/studies/working-house-comparison.json": "9790940a23e96030d8d81eab86f7daaae99218e4",
     "project/had/studies/utility-host-boundary.mjs": "4fe7a1c69aed4297f484160483b23a0cd5a11ed1",
     "project/had/studies/utility-first-rest-preflight.mjs": "655e697d25a9e809e2d4d44b6879ab4ab5c58d14",
     "project/mra/studies/internal-leak-study.json": "f7c315cdcd1ae4490c59b03f0c335438b6a98f32",
@@ -3907,6 +3911,8 @@
     "project/ccr/studies/plant-pavilion-1858.json": "25aa46ccb7bfdf8d7190b9f34fa1517680a54890",
     "project/ccr/studies/plant-pavilion-1858-result.json": "d6ca7a04d48c4ea9036e3eb20ced4c199efb16ec",
     "project/ccr/plant-pavilion-edit-result.md": "8df7e9038f7e352bc21c1459661b4ff4d9ce4e2b",
-    "compiler/reference-house/current-design-plant-pavilion.test.ts": "0c2b82af050b3f39ac08919c58fdec4fe6e553e2"
+    "compiler/reference-house/current-design-plant-pavilion.test.ts": "0c2b82af050b3f39ac08919c58fdec4fe6e553e2",
+    "compiler/reference-house/current-design/structural-floor-native-batch.ts": "a3cd29f45d833c7beba23d957657bc73dde79f6e",
+    "compiler/reference-house/current-design/structural-floor-native-batch.py": "74578641175775e6b4380e8814bf456849a0e3bc"
   }
 }
