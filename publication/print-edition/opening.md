@@ -2,43 +2,23 @@
 
 =A house may stand for generations
 
-=Somewhere between 1595
+The corridor offers a familiar example of what happens when an activity is given a place of its own. John Thorpe’s 1595–1603 plan for Beaufort House in Chelsea probably proposed its reconstruction. It puts a central passage between rooms. Nearly four centuries later, the architectural historian Robin Evans identified it as the earliest English example he had found of a corridor used to remove traffic from rooms.[1]
 
-=The drawing was for Beaufort
-
-=That phrase makes
-
-=A house does not logically
-
-=Thorpe's line gave
+A house does not logically require a corridor. Rooms can lead directly into other rooms, but reaching one then means crossing another in use. In Thorpe’s plan, the corridor separates the journey from the rooms it serves.
 
 ## operation
 
-Dick and Mac McDonald's drive-in in California was not failing for want of customers. They could have improved it in familiar ways, with better equipment or more staff. Instead, in 1948, they temporarily shut the business and reconsidered the operation itself.
+The arrangement of work can be reconsidered at a much smaller scale. A later account describes Dick and Mac McDonald plotting their proposed kitchen in chalk on a tennis court during their 1948 reorganisation.[2] Their Speedee Service System reorganised the drive-in around the sequence from grill to counter.
 
-=Part of that work
+Other changes need agreement beyond a single business. In 1956 Malcolm McLean, a North Carolina trucking entrepreneur, sent detachable truck bodies from Newark to Houston aboard the converted tanker *Ideal-X*. The same load could travel by road and sea without being unpacked at the dock. But different container dimensions and corner fittings prevented competing systems from working together.
 
-The eventual Speedee Service System reorganised work around the sequence from grill to counter. Improving a process is different from asking whether it has been divided up correctly in the first place.
-
-=Mature practices
-
-The shape of the problem can survive all of that improvement untouched. In a building, the distinction becomes clearest when something needs to be repaired. A service can be chased more neatly into a wall. A better panel can be added to reach it. Each response may be competent, but it is worth asking why the service is in the wall in the first place.
-
-That question is not automatically better. Conventional construction often survives it easily. Its value is that it reopens a decision which familiarity has allowed to disappear.
-
-## freight
-
-=Before containerisation
-
-Metal boxes for freight were not new. The consequential idea was a system that allowed the same load unit to move between forms of transport without being unpacked and handled piece by piece.
-
-Early containerisation still had a boundary problem. Shipping companies used different dimensions and corner fittings, so a box that worked elegantly inside one operator's system could become useless when it met another.
-
-In 1961 the International Organization for Standardization (ISO), which brings national standards bodies together, established a committee to agree standards for freight containers. Its first freight-container standard appeared in 1968.[3] Agreement among independent operators, manufacturers and standards bodies turned competing systems into interoperable infrastructure. The interface became larger than its originator.
+In 1961 the International Organization for Standardization (ISO), which brings national standards bodies together, established a committee to agree standards for freight containers. Its first freight-container recommendation, ISO/R 668, appeared in 1968.[3] Common interfaces allowed independent operators to share the same infrastructure.
 
 =Standardisation is often
 
 ## judgement
+
+Trades and professions accumulate ways of managing familiar difficulties. Their tools and techniques improve. The shape of the problem can survive all of that improvement untouched. In a building, the distinction becomes clearest when something needs to be repaired. A service can be chased more neatly into a wall, but that leaves open the question of why it belongs there.
 
 =Architecture contains knowledge
 
@@ -46,32 +26,16 @@ In 1961 the International Organization for Standardization (ISO), which brings n
 
 =Questioning an established
 
-=The propositions in this book
-
-=The problem of accommodating
-
-=In the ordinary house
-
-=Too often the agreement
-
-## room
-
-=I do not accept
+Selective permanence applies that test to the parts of a building that have different lives. It asks how recurring work can leave sound fabric intact, while allowing the rooms themselves to endure.
 
 =This does not make plaster
 
-=Nor is permanence
-
-=That permanence may depend
-
-=And after all of that
-
 ## ovid
 
-=The name **Ovid’s House**
+A long-lived house need not be a neutral shell awaiting its next use. Rooms with settled proportions and a stair that belongs to the house can remain while equipment is renewed. Brick may weather as brick, and the room need not be reorganised whenever a technology changes.
 
-=Architecture usually meets
+The transformations in Ovid’s *Metamorphoses* repeatedly unsettle identity: what remains when something changes?[4]
 
-=Nor is transformation
+Nor is transformation automatically good. In Ovid it is often violent, punitive or irreversible. In buildings too, change can destroy as easily as renew.
 
-=Permanence, then
+=And after all of that

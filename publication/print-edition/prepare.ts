@@ -32,6 +32,9 @@ function replaceOne(svg: string, pattern: RegExp, replace: (value: string) => st
   return svg.replace(pattern, replace)
 }
 
+// Remove only empty sheet margins, retaining the parent linework and scale bars.
+const cropSection = (svg: string) => replaceOne(svg, /width="145mm" height="190mm" viewBox="0 0 145 190"/, () => 'width="145mm" height="116mm" viewBox="0 52 145 116"')
+
 // Editorial decomposition of the selected schematic, not a new design or a
 // carrying path. Every component rectangle is copied byte-for-byte; only its
 // page position changes. Fail closed if the owning artwork changes shape.
@@ -59,7 +62,7 @@ function composeRenewal(source: string, removed: boolean): string {
   const labels = removed
     ? '<text x="117.5" y="315" text-anchor="middle">Masonry retained</text><text x="327.5" y="282" text-anchor="middle">Frame removed</text>'
     : '<text x="5" y="151">Wall</text><line x1="38" y1="148" x2="105" y2="148"/><text x="335" y="94">Trim</text><line x1="302" y1="91" x2="330" y2="91"/><text x="335" y="169">Frame</text><line x1="285" y1="166" x2="330" y2="166"/>'
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="138mm" height="124.2mm" viewBox="0 0 400 360" data-scale="NTS"><title>Window renewal: ${removed ? 'parts shown separately' : 'in place'}</title><desc>Selected architectural family. Source rectangles unchanged; page translations are diagrammatic, not a handling route.</desc><style>rect,line{stroke:#444;stroke-width:1}text{font:9px Arial,sans-serif;fill:#222}</style>${geometry}${labels}</svg>\n`
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="138mm" height="106.95mm" viewBox="0 15 400 310" data-scale="NTS"><title>Window renewal: ${removed ? 'parts shown separately' : 'in place'}</title><desc>Selected architectural family. Source rectangles unchanged; page translations are diagrammatic, not a handling route.</desc><style>rect,line{stroke:#444;stroke-width:1}text{font:9px Arial,sans-serif;fill:#222}</style>${geometry}${labels}</svg>\n`
 }
 
 rmSync(resolve(output, '../verified.json'), { force: true })
@@ -84,7 +87,14 @@ const assetReceipts: {name: string; path: string; sha256: string; view?: string;
   for (const key of omittedLabels ?? []) {
     composed = omitPlateLabel(composed, key, path)
   }
+  if (name === 'ground-plan') {
+    // The enlarged hall label must not touch the partition.
+    composed = replaceOne(composed, /<text x="89" y="134"[^>]*data-entity="hall-label"[^>]*>/,
+      tag => tag.replace('x="89"', 'x="86.5"'))
+  }
   if (name === 'first-plan') {
+    composed = replaceOne(composed, /<text x="122" y="58"[^>]*data-entity="U-PRINCIPAL-label"[^>]*>/,
+      tag => tag.replace('x="122"', 'x="123.8"'))
     // Publication label placement only: keep the enlarged room labels off walls
     // and their original leader. No room, opening or dimension moves.
     composed = replaceOne(composed, /<text x="136" y="88"[^>]*data-entity="U-BATH-label"[^>]*>/,
@@ -92,6 +102,7 @@ const assetReceipts: {name: string; path: string; sha256: string; view?: string;
     composed = replaceOne(composed, /<text x="114\.5"[^>]*data-entity="U-ENS3-label"[^>]*>/,
       tag => tag.replace('x="114.5"', 'x="111.5"'))
   }
+  if (name === 'principal-section') composed = cropSection(composed)
   writeFileSync(resolve(output, 'images', `${name}.svg`), composed)
   return { name, path, sha256: asset.sha256, ...(omittedLabels ? { omittedLabels, printSha256: sha256(composed) } : {}) }
 })
@@ -108,6 +119,10 @@ for (const { name, view, omittedLabels } of serviceArtwork) {
   const parent = renderDrawingSceneV2SvgWithTokens(createLayoutFamilyScene(view, 100), serviceTokens) + '\n'
   let composed = printTypography(parent)
   for (const key of omittedLabels) composed = omitPlateLabel(composed, key, name)
+  composed = cropSection(composed)
+  composed = replaceOne(composed, /<text x="45" y="87\.5"[^>]*data-entity="U-ENS3"[^>]*>En suite<\/text>/, t => t.replace('y="87.5"', 'y="86"').replace('>En suite</text>', '>En<tspan x="45" dy="3.5">suite</tspan></text>'))
+  composed = replaceOne(composed, /<text x="71" y="86"[^>]*data-entity="U-BATH"[^>]*>/, t => t.replace('y="86"', 'y="99.5"'))
+  composed = replaceOne(composed, /<text x="71" y="89"[^>]*data-entity="U-BATH-second"[^>]*>/, t => t.replace('y="89"', 'y="102.5"'))
   writeFileSync(resolve(output, 'images', `${name}.svg`), composed)
   assetReceipts.push({ name, path: serviceSource, view, sourceSha256: serviceSourceSha256,
     sha256: sha256(parent), printSha256: sha256(composed), omittedLabels })
@@ -121,17 +136,23 @@ for (const name of ['study-fixed', 'study-timber']) {
   if (!asset || sha256(asset.svg) !== asset.sha256 || !asset.svg.includes('data-study-view="' + view + '"')) {
     throw new Error('Study framing changed: ' + name)
   }
-  writeFileSync(resolve(output, 'images', name + '.svg'), asset.svg)
+  const composed = asset.svg.replace(/stroke-width="0\.(35|4|5|55|6|65)"/g, 'stroke-width="0.8"')
+  writeFileSync(resolve(output, 'images', name + '.svg'), composed)
   assetReceipts.push({name, path, view, composition: parent, sourceSha256: sha256(readSource(parent).toString()),
-    sha256: asset.sha256, printSha256: asset.sha256})
+    sha256: asset.sha256, printSha256: sha256(composed)})
 }
 
 for (const name of ['selective-permanence-platform', 'designed-interface-functions',
   'failure-architecture-sequence', 'maintenance-geography-route']) {
   const path = 'docs/manuscript/figures/' + name + '.svg'
   const svg = readSource(path).toString()
-  writeFileSync(resolve(output, 'images', name + '.svg'), svg)
-  assetReceipts.push({name, path, sha256: sha256(svg), printSha256: sha256(svg)})
+  let composed = svg
+  if (name === 'selective-permanence-platform') {
+    composed = replaceOne(composed, /y="46.5" class="label">unavoidable crossing/, () => 'y="50" class="label">unavoidable crossing')
+    composed = replaceOne(composed, /y="50" class="note">sparse/, () => 'y="53.5" class="note">sparse')
+  }
+  writeFileSync(resolve(output, 'images', name + '.svg'), composed)
+  assetReceipts.push({name, path, sha256: sha256(svg), printSha256: sha256(composed)})
 }
 
 // Compose Print-only copies; retain parent artwork and source digests.
@@ -145,8 +166,9 @@ for (const plate of external) {
   const sourceSvg = readFileSync(resolve(repo, plate.path), 'utf8')
   let composed = sourceSvg
   if (!('composition' in plate)) {
-    // Exterior sheets are reduced from 420 mm to 138 mm. Retain their geometry
+    // Crop the exterior sheet to 360 mm, then fit it at 138 mm. Retain its geometry
     // and hierarchy, but give the Print copy a minimum 0.10 mm secondary line.
+    composed = replaceOne(composed, /width="420mm" height="390mm" viewBox="0 0 420 390"/, () => 'width="360mm" height="320mm" viewBox="30 35 360 320"')
     composed = composed.replace(/stroke-width:(0\.42|0\.28|0\.2|0\.14)(?=;)/g,
       (_, value: string) => `stroke-width:${Number(value) * 2.2}`)
   }
