@@ -1,0 +1,436 @@
+{
+  "schema": "str-court-east-positive-interface/1",
+  "sources": {
+    "matPath": "project/mat/studies/ordinary-eave-joined.json",
+    "matBlob": "af18f652f8bf299e297888d8cd5cf50db2f81a0d",
+    "collectorSourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "collectorReplayDigest": "34815ac475b628d619ef88707e6a5124d543add5a122a4327be4afb822eeb056",
+    "nativeIdentity": "8af022de665fad125844ec251bb6d8dedec8415bc422c44a4269c8b96cc16adb"
+  },
+  "choice": {
+    "schema": "str-court-east-collector-choice/1",
+    "sourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+    "settingMm": 20,
+    "shopRelativeMm": 1,
+    "weldToeMm": 4,
+    "joinedClosureRelativeMm": 5,
+    "plateOutboardInsetMm": 20,
+    "gardenEastPlateInsetMm": 26,
+    "plateInboardEndMm": 140,
+    "plateHalfWidthYMm": 60,
+    "seatTopZMm": 3790,
+    "mastInsetMm": 44,
+    "gardenEastMastInsetMm": 52.5,
+    "mastWidthXMm": 32,
+    "mastWidthYMm": 90,
+    "mastWallMm": 6,
+    "roof": {
+      "raiseRailMm": 130,
+      "headerHalfWidthYMm": 60,
+      "headerOuterReachMm": 40,
+      "headerEndToeMm": 6,
+      "headerWallMm": 8,
+      "lowerBottomZMm": 6660,
+      "lowerDepthMm": 40,
+      "lowerWidthMm": 60,
+      "lowerWallMm": 6,
+      "lowerEndInsetMm": 120,
+      "webThicknessMm": 12
+    },
+    "courtWestMastInsetMm": 42.5,
+    "movementScreenMm": 3
+  },
+  "band": {
+    "worldY": 11450,
+    "qMm": 550,
+    "zMm": [
+      6640,
+      6918.7591915328285
+    ],
+    "scope": "Leading vertical warm-air/downturn line, not a selected aperture or construction seal."
+  },
+  "settingAndMotionMm": 23,
+  "profiles": [
+    {
+      "id": "rail-1",
+      "members": [
+        {
+          "id": "rail-1/lower",
+          "kind": "lower-chord",
+          "rectXZ": [
+            4554,
+            6660,
+            4614,
+            6700
+          ]
+        },
+        {
+          "id": "rail-1/raised",
+          "kind": "retained-raised-rail",
+          "rectXZ": [
+            4554,
+            6840,
+            4614,
+            6960
+          ]
+        },
+        {
+          "id": "rail-1/web",
+          "kind": "longitudinal-web",
+          "rectXZ": [
+            4578,
+            6700,
+            4590,
+            6840
+          ]
+        }
+      ],
+      "unclippedStockEnvelopeXZ": [
+        4554,
+        6660,
+        4614,
+        6960
+      ],
+      "comparisonReservationXZ": [
+        4531,
+        6637,
+        4637,
+        6983
+      ],
+      "widthMm": 106,
+      "heightMm": 346,
+      "oldBandLowerDeficitMm": 3,
+      "oldBandUpperDeficitMm": 64.24080846717152,
+      "oldBandContainsReservation": false,
+      "areaOfBoundingReservationMm2": 36676,
+      "requiredContinuousSealingPerimeterMm": 904,
+      "actualBootOrMembraneAccepted": false
+    },
+    {
+      "id": "rail-2",
+      "members": [
+        {
+          "id": "rail-2/lower",
+          "kind": "lower-chord",
+          "rectXZ": [
+            4786,
+            6660,
+            4846,
+            6700
+          ]
+        },
+        {
+          "id": "rail-2/raised",
+          "kind": "retained-raised-rail",
+          "rectXZ": [
+            4786,
+            6840,
+            4846,
+            6960
+          ]
+        },
+        {
+          "id": "rail-2/web",
+          "kind": "longitudinal-web",
+          "rectXZ": [
+            4810,
+            6700,
+            4822,
+            6840
+          ]
+        }
+      ],
+      "unclippedStockEnvelopeXZ": [
+        4786,
+        6660,
+        4846,
+        6960
+      ],
+      "comparisonReservationXZ": [
+        4763,
+        6637,
+        4869,
+        6983
+      ],
+      "widthMm": 106,
+      "heightMm": 346,
+      "oldBandLowerDeficitMm": 3,
+      "oldBandUpperDeficitMm": 64.24080846717152,
+      "oldBandContainsReservation": false,
+      "areaOfBoundingReservationMm2": 36676,
+      "requiredContinuousSealingPerimeterMm": 904,
+      "actualBootOrMembraneAccepted": false
+    },
+    {
+      "id": "rail-3",
+      "members": [
+        {
+          "id": "rail-3/lower",
+          "kind": "lower-chord",
+          "rectXZ": [
+            7154,
+            6660,
+            7214,
+            6700
+          ]
+        },
+        {
+          "id": "rail-3/raised",
+          "kind": "retained-raised-rail",
+          "rectXZ": [
+            7154,
+            6840,
+            7214,
+            6960
+          ]
+        },
+        {
+          "id": "rail-3/web",
+          "kind": "longitudinal-web",
+          "rectXZ": [
+            7178,
+            6700,
+            7190,
+            6840
+          ]
+        }
+      ],
+      "unclippedStockEnvelopeXZ": [
+        7154,
+        6660,
+        7214,
+        6960
+      ],
+      "comparisonReservationXZ": [
+        7131,
+        6637,
+        7237,
+        6983
+      ],
+      "widthMm": 106,
+      "heightMm": 346,
+      "oldBandLowerDeficitMm": 3,
+      "oldBandUpperDeficitMm": 64.24080846717152,
+      "oldBandContainsReservation": false,
+      "areaOfBoundingReservationMm2": 36676,
+      "requiredContinuousSealingPerimeterMm": 904,
+      "actualBootOrMembraneAccepted": false
+    },
+    {
+      "id": "rail-4",
+      "members": [
+        {
+          "id": "rail-4/lower",
+          "kind": "lower-chord",
+          "rectXZ": [
+            7386,
+            6660,
+            7446,
+            6700
+          ]
+        },
+        {
+          "id": "rail-4/raised",
+          "kind": "retained-raised-rail",
+          "rectXZ": [
+            7386,
+            6840,
+            7446,
+            6960
+          ]
+        },
+        {
+          "id": "rail-4/web",
+          "kind": "longitudinal-web",
+          "rectXZ": [
+            7410,
+            6700,
+            7422,
+            6840
+          ]
+        }
+      ],
+      "unclippedStockEnvelopeXZ": [
+        7386,
+        6660,
+        7446,
+        6960
+      ],
+      "comparisonReservationXZ": [
+        7363,
+        6637,
+        7469,
+        6983
+      ],
+      "widthMm": 106,
+      "heightMm": 346,
+      "oldBandLowerDeficitMm": 3,
+      "oldBandUpperDeficitMm": 64.24080846717152,
+      "oldBandContainsReservation": false,
+      "areaOfBoundingReservationMm2": 36676,
+      "requiredContinuousSealingPerimeterMm": 904,
+      "actualBootOrMembraneAccepted": false
+    }
+  ],
+  "gaps": [
+    {
+      "west": "rail-1",
+      "east": "rail-2",
+      "clearIntervalMm": [
+        4637,
+        4763
+      ],
+      "grossGapMm": 126
+    },
+    {
+      "west": "rail-2",
+      "east": "rail-3",
+      "clearIntervalMm": [
+        4869,
+        7131
+      ],
+      "grossGapMm": 2262
+    },
+    {
+      "west": "rail-3",
+      "east": "rail-4",
+      "clearIntervalMm": [
+        7237,
+        7363
+      ],
+      "grossGapMm": 126
+    }
+  ],
+  "headPockets": [
+    {
+      "member": "portal-court/west/header",
+      "wall": "rear-west-return",
+      "corePlan": [
+        4307.5,
+        8012.5,
+        4447.5,
+        8852.5
+      ],
+      "reservationPlan": [
+        4357,
+        7999.5,
+        4875,
+        8165.5
+      ],
+      "wallPlanIntersection": [
+        4357,
+        8012.5,
+        4447.5,
+        8165.5
+      ],
+      "reservationZMm": [
+        6817,
+        6983
+      ],
+      "overlapPlanAreaMm2": 13846.5,
+      "actualWallTopPocketFormed": false,
+      "loadAndMaterialContinuityAccepted": false
+    },
+    {
+      "member": "portal-garden/east/header",
+      "wall": "rear-divider",
+      "corePlan": [
+        7552.5,
+        8167.5,
+        7692.5,
+        12000
+      ],
+      "reservationPlan": [
+        7125,
+        11584.5,
+        7633,
+        11750.5
+      ],
+      "wallPlanIntersection": [
+        7552.5,
+        11584.5,
+        7633,
+        11750.5
+      ],
+      "reservationZMm": [
+        6817,
+        6983
+      ],
+      "overlapPlanAreaMm2": 13363,
+      "actualWallTopPocketFormed": false,
+      "loadAndMaterialContinuityAccepted": false
+    }
+  ],
+  "owner": {
+    "firstFflMm": 3800,
+    "upperClearCeilingZMm": 6550,
+    "upperClearHeightMm": 2750,
+    "ceilingTopZMm": 6620,
+    "profileBelowReservationToCeilingTopMm": 17,
+    "minRoofMemberArchAfterMotion": {
+      "member": "portal-court/west/header",
+      "id": "court-north-0",
+      "outerRingMaxZMm": 6815.028473250073,
+      "marginMm": 1.971526749926852
+    },
+    "minMastArchAfterMotion": {
+      "id": "portal-court/west",
+      "marginMm": 1.294117647058556
+    },
+    "actualCeilingDrop": false,
+    "collectorConditionalMotionClear": true,
+    "actualArchPocketAndCeilingConnectionAccepted": false
+  },
+  "material": {
+    "oldBandContainsAll": false,
+    "allProfilesApart": true,
+    "gutterPlanY": [
+      12370,
+      12170
+    ],
+    "planeToGutterNearYGapMm": 720,
+    "oldBandIsNotCurrentHole": true,
+    "combinedCutCount": 4,
+    "clippedCrossingCount": 12,
+    "scope": "Four connected profiles, not twelve cut holes. Gross rectangular bounding envelopes include air voids and the web/chord steps; continuity of insulation, drained roof cavity, warm air/vapour layer and water barrier at all return faces must be redesigned and tested. No cavity/gutter flow or independent receiving claim."
+  },
+  "receipts": [
+    {
+      "stage": "warm-air-band",
+      "inputDigest": "6dcbb4c95f59715ee1469cb268b62dddd8921374f8e480f67027e1a0cef7ef0a",
+      "resultDigest": "cceb5118a9f2d82205ca5ba6e93f0dd121e007e3296774cd26834e60fa0ccf27"
+    },
+    {
+      "stage": "connected-profile-reservations",
+      "inputDigest": "4d31989212cb712ae5d49327196269d3e0b33015f3670366c5a72d507078dfc1",
+      "resultDigest": "bbaff86480ddaaa73f3179547e15018137252f698620f2411acf864e5d0e3d6e"
+    },
+    {
+      "stage": "head-pocket-reservations",
+      "inputDigest": "98edeae84531b1c488c956372387c847192c574ede0bba04f5b2612d76557ead",
+      "resultDigest": "a9de6a337ef2f9225403ed8c23b7853dd44f87764d05b277cd99553dc9374105"
+    },
+    {
+      "stage": "owner-ceiling-and-arch",
+      "inputDigest": "a9cab66956fd40849c3c0745b7307ba2f1b581dd25a18c11c8bc7ebf1e4203c5",
+      "resultDigest": "60f1ff1bb789c9dd2448a96107b369e45f4a17612bf0870da54619bc2b06f057"
+    },
+    {
+      "stage": "inherited-gravity",
+      "inputDigest": "2ab9053f190baa8f46ea2ba05e75955ac988bc368e07468d1638e28940be5dc8",
+      "resultDigest": "2ab9053f190baa8f46ea2ba05e75955ac988bc368e07468d1638e28940be5dc8"
+    },
+    {
+      "stage": "unrelated-evidence",
+      "inputDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df",
+      "resultDigest": "6b1b11cff77ac5c891ff45b5e0b4e62504611892d1d7c17c32eddab8814202df"
+    }
+  ],
+  "previousEvidence": [],
+  "proposedOnly": true,
+  "HADadmitted": false,
+  "MATadmitted": false,
+  "RWTadmitted": false,
+  "structuralAdequacyAccepted": false,
+  "constructionReadiness": false
+}

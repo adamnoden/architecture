@@ -1,0 +1,97 @@
+{
+  "schema": "str-court-east-mechanical/1",
+  "scope": "authored geometric comparison; no specified materials, products or capacity",
+  "cheeks": {
+    "x": [
+      7520,
+      7622.5
+    ],
+    "z": [
+      3505,
+      3645
+    ],
+    "thickness": 12,
+    "boltX": [
+      7560,
+      7600
+    ],
+    "boltZ": [
+      3535,
+      3615
+    ],
+    "holeDiameter": 18,
+    "fastenerDiameter": 16,
+    "headProjection": 12,
+    "toolDiameter": 35,
+    "headDiameter": 30
+  },
+  "upper": {
+    "neckSquare": 32,
+    "holeSquare": 34,
+    "flangeSquare": 56,
+    "flangeDepth": 8,
+    "bodySquare": 32,
+    "bodyDepth": 45,
+    "rodDiameter": 20,
+    "threadEngagement": 30,
+    "threadBoreDepth": 35.4
+  },
+  "lower": {
+    "plateDepth": 20,
+    "plateTopZ": -475,
+    "plateHoleDiameter": 22,
+    "nutDepth": 20,
+    "stubTopZ": 470,
+    "ductBottomZ": -400,
+    "slabBottomZ": -380,
+    "slabTopZ": -180,
+    "stubBottomZ": -520,
+    "plateRectXYXYMm": [
+      7815,
+      8017.5,
+      7905,
+      8147.5
+    ],
+    "nutCircumscribedDiameter": 40,
+    "comparisonChordDiameter": 12,
+    "comparisonChordVoidCover": 40,
+    "comparisonChordOffsetY": 40,
+    "rejectedPlateSquare": 130,
+    "ductRectXYXYMm": [
+      7825,
+      8027.5,
+      7905,
+      8137.5
+    ],
+    "ductLowerRectXYXYMm": [
+      7850,
+      8052.5,
+      7905,
+      8112.5
+    ],
+    "rejectedDuctSquare": 110,
+    "rejectedDuctLowerSquare": 60
+  },
+  "union": {
+    "sleeveSquare": 40,
+    "sleeveLength": 110,
+    "rodBottomZ": 520,
+    "lowerThreadLength": 130,
+    "upperThreadLength": 100,
+    "jamNutDepth": 10,
+    "toolSquare": 70,
+    "openPanelZ": [
+      350,
+      630
+    ],
+    "jamNutSquare": 40,
+    "shaftSquare": 110
+  },
+  "installation": {
+    "tiltDeg": 5,
+    "eastOpenWidth": 350,
+    "relativeSetting": 10,
+    "operatingMovementProbeMm": 10,
+    "tipPivotBelowMouthMm": 5
+  }
+}

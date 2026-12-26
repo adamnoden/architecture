@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="DejaVu Sans,Arial,sans-serif"><rect x="0" y="0" width="420" height="297" fill="white" stroke="none" stroke-width="0.25" stroke-dasharray=""/>
+<text x="9" y="9" font-size="4.1" fill="#243439" font-weight="600" text-anchor="start">OVID’S HOUSE  /  STR</text>
+<text x="9" y="16" font-size="5" fill="#243439" font-weight="600" text-anchor="start">G121   |   NORTH COLLECTOR + RETAINED RAIL SUPPORT</text>
+<text x="411" y="10" font-size="3" fill="#a34532" font-weight="600" text-anchor="end">REFERENCE DESIGN — COMPARISON ONLY</text>
+<text x="411" y="16" font-size="2.5" fill="#53646a" font-weight="400" text-anchor="end">A3 landscape · dimensions in mm · not construction issue</text>
+<line x1="9" y1="20" x2="411" y2="20" stroke="#243439" stroke-width="0.45" stroke-dasharray=""/>
+<line x1="216" y1="23" x2="216" y2="132" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="9" y1="133" x2="411" y2="133" stroke="#243439" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="185" y1="136" x2="185" y2="275" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="9" y="27" font-size="3" fill="#243439" font-weight="600" text-anchor="start">A  ROOF COLLECTOR  /  SECTION ON X7184</text>
+<text x="9" y="31" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">1:20   ·  actual /10 roof plane, owner flat ceiling retained</text>
+<polygon points="16,78.34 22.63,75.25 112.25,33.45 201.88,75.25 208.5,78.34 208.5,105.96 201.88,102.87 112.25,61.08 22.63,102.87 16,105.96" fill="#e4e9e9" stroke="#243439" stroke-width=".25"/>
+<line x1="16" y1="128" x2="208.5" y2="128" stroke="#243439" stroke-width="0.45" stroke-dasharray=""/>
+<line x1="16" y1="124.5" x2="208.5" y2="124.5" stroke="#53646a" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="112.25" y="31.85" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="middle">+8440.904 ridge</text>
+<text x="21" y="56" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">actual roof build 552.461</text>
+<line x1="49" y1="57" x2="49" y2="72" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="22.63" y1="117" x2="201.88" y2="117" stroke="#a34532" stroke-width="0.3" stroke-dasharray="1.8 1.2"/>
+<rect x="25.63" y="107.5" width="173.25" height="6" fill="#6794a5" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="28.63" y="120.5" width="167.25" height="2" fill="#6794a5" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="28.63" y="113.5" width="167.25" height="7" fill="#aac0c9" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="28.63" y="113.5" width="0.6" height="7" fill="#aac0c9" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="195.28" y="113.5" width="0.6" height="7" fill="#aac0c9" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="19.63" y="107.5" width="6" height="6" fill="#6794a5" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="198.88" y="107.5" width="6" height="6" fill="#6794a5" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="20.38" y="113.5" width="4.5" height="14.5" fill="none" stroke="#245e74" stroke-width="0.25" stroke-dasharray="1 1"/>
+<rect x="199.63" y="113.5" width="4.5" height="14.5" fill="none" stroke="#245e74" stroke-width="0.25" stroke-dasharray="1 1"/>
+<text x="23" y="104.5" font-size="2.5" fill="#245e74" font-weight="600" text-anchor="start">raised 60 × 120 closed RHS rails</text>
+<text x="97" y="103" font-size="2.35" fill="#245e74" font-weight="400" text-anchor="start">new 60 × 40 lower chord + 12 web</text>
+<line x1="133" y1="104.5" x2="133" y2="121" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="128.5" y1="110.5" x2="128.5" y2="121.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="127.5" y1="111.5" x2="129.5" y2="109.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="127.5" y1="122.5" x2="129.5" y2="120.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="130.9" y="116" transform="rotate(-90 130.9 116)" font-size="2.2" fill="#53646a" text-anchor="middle">220 c/c</text>
+<line x1="178.5" y1="110.5" x2="178.5" y2="117" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="177.5" y1="111.5" x2="179.5" y2="109.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="177.5" y1="118" x2="179.5" y2="116" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="180.9" y="113.75" transform="rotate(-90 180.9 113.75)" font-size="2.2" fill="#53646a" text-anchor="middle">+130</text>
+<line x1="191" y1="123.5" x2="191" y2="109.56" stroke="#a34532" stroke-width="0.45" stroke-dasharray="1 1"/>
+<text x="190" y="87" font-size="2.3" fill="#a34532" font-weight="400" text-anchor="end">q550 return</text>
+<line x1="191" y1="88" x2="191" y2="109.56" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<text x="94" y="45" font-size="2.5" fill="#245e74" font-weight="600" text-anchor="start">HEAD POCKETS</text>
+<text x="94" y="49" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">CE mast (projection), shop header end</text>
+<text x="94" y="52.5" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">CW worst independent + movement:</text>
+<text x="94" y="56" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">arch +1.972 · roof soffit +30.882</text>
+<text x="94" y="59.5" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">lower chord above protected ceiling +17</text>
+<text x="110" y="84" font-size="2.4" fill="#a34532" font-weight="600" text-anchor="start">12 MAT profile intersections</text>
+<text x="110" y="88" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">four local saddle reentries, not 12 holes</text>
+<text x="110" y="91.5" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">unchanged material and water path not qualified</text>
+<text x="110" y="95" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">existing arch inner crown +6650 vs flat +6550</text>
+<line x1="22.63" y1="131" x2="201.88" y2="131" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="21.63" y1="132" x2="23.63" y2="130" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="200.88" y1="132" x2="202.88" y2="130" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="112.25" y="129.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">3585 c/c</text>
+<text x="18" y="125.6" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">+6620</text>
+<text x="188" y="127.3" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">+6550</text>
+<text x="84" y="127" font-size="2.05" fill="#53646a" font-weight="400" text-anchor="start">flat ceiling / protected top</text>
+<text x="20" y="119.5" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">Y8082.5</text>
+<text x="207" y="119.5" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="end">Y11667.5</text>
+<text x="54" y="96" font-size="2.2" fill="#a34532" font-weight="400" text-anchor="start">rejected +6770 datum (red dashed)</text>
+<text x="222" y="27" font-size="3" fill="#243439" font-weight="600" text-anchor="start">B  UC END SEATS  /  PLAN AT +3679.6</text>
+<text x="222" y="31" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">1:5   ·  native UC + pad, trial seat and mast projection</text>
+<rect x="223" y="43" width="7.75" height="53.5" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="256.25" y="43" width="24.75" height="7.42" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="223" y="96.5" width="7.75" height="1" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="243.5" y="50.42" width="37.5" height="5" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="236.25" y="46" width="40" height="60" fill="none" stroke="#53646a" stroke-width="0.25" stroke-dasharray="1.5 1"/>
+<rect x="243.5" y="55.42" width="32.75" height="41.16" fill="#dee8ec" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="247.5" y="64" width="24" height="24" fill="#91b3c1" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="248.8" y="67" width="6.4" height="18" fill="#245e74" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="247.5" y1="105" x2="271.5" y2="105" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="246.5" y1="106" x2="248.5" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="270.5" y1="106" x2="272.5" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="259.5" y="103.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">120</text>
+<line x1="274.5" y1="64" x2="274.5" y2="88" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="273.5" y1="65" x2="275.5" y2="63" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="273.5" y1="89" x2="275.5" y2="87" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="276.9" y="76" transform="rotate(-90 276.9 76)" font-size="2.2" fill="#53646a" text-anchor="middle">120</text>
+<text x="252" y="39" font-size="2.7" fill="#243439" font-weight="600" text-anchor="middle">CW  X4420</text>
+<line x1="260.06" y1="108" x2="260.06" y2="44" stroke="#a34532" stroke-width="0.35" stroke-dasharray="1 1"/>
+<text x="224" y="112" font-size="2.15" fill="#a34532" font-weight="400" text-anchor="start">arch limit X4460.294</text>
+<text x="224" y="116" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">full pad reserve 3.75</text>
+<text x="224" y="119.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">arch / separate motion +1.294</text>
+<text x="224" y="123" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">mast shop toe +1.5</text>
+<text x="224" y="126.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">GW same seat, station Y11667.5</text>
+<rect x="336.55" y="43" width="7.45" height="53.5" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="286" y="43" width="25.05" height="7.42" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="336.55" y="96.5" width="7.45" height="1" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="286" y="50.42" width="37.8" height="5" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="291.05" y="46" width="40" height="60" fill="none" stroke="#53646a" stroke-width="0.25" stroke-dasharray="1.5 1"/>
+<rect x="291.05" y="55.42" width="32.75" height="41.16" fill="#dee8ec" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="303.3" y="58" width="16" height="36" fill="#91b3c1" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="295.3" y1="96.58" x2="295.3" y2="55.42" stroke="#245e74" stroke-width="0.3" stroke-dasharray="1 1"/>
+<line x1="300.3" y1="96.58" x2="300.3" y2="55.42" stroke="#245e74" stroke-width="0.3" stroke-dasharray="1 1"/>
+<rect x="311.8" y="67" width="6.4" height="18" fill="#245e74" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="303.3" y1="105" x2="319.3" y2="105" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="302.3" y1="106" x2="304.3" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="318.3" y1="106" x2="320.3" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="311.3" y="103.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">80</text>
+<line x1="322.3" y1="58" x2="322.3" y2="94" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="321.3" y1="59" x2="323.3" y2="57" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="321.3" y1="95" x2="323.3" y2="93" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="324.7" y="76" transform="rotate(-90 324.7 76)" font-size="2.2" fill="#53646a" text-anchor="middle">180</text>
+<text x="315" y="39" font-size="2.7" fill="#243439" font-weight="600" text-anchor="middle">CE  X7578.5</text>
+<text x="287" y="112" font-size="2.3" fill="#a34532" font-weight="600" text-anchor="start">closure-87: −11.1</text>
+<text x="287" y="116" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">5 co-form → +3.9 reserve</text>
+<text x="287" y="119.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">retain joined T / cage</text>
+<text x="287" y="123" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">mast shop toe only +0.5</text>
+<text x="287" y="126.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">UC stiffener load spread held</text>
+<rect x="349" y="101.58" width="26.75" height="7.42" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="389.5" y="70" width="17.5" height="39" fill="#dedfdb" stroke="#9a9f9d" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="388.5" y="70" width="1" height="39" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="349" y="96.58" width="39.5" height="5" fill="#ead6cd" stroke="#a34532" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="355.75" y="46" width="40" height="60" fill="none" stroke="#53646a" stroke-width="0.25" stroke-dasharray="1.5 1"/>
+<rect x="355.75" y="55.42" width="32.75" height="41.16" fill="#dee8ec" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="360.5" y="64" width="22.8" height="24" fill="#91b3c1" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="374.8" y="67" width="6.4" height="18" fill="#245e74" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="360.5" y1="105" x2="383.3" y2="105" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="359.5" y1="106" x2="361.5" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="382.3" y1="106" x2="384.3" y2="104" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="371.9" y="103.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">114</text>
+<line x1="386.3" y1="64" x2="386.3" y2="88" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="385.3" y1="65" x2="387.3" y2="63" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="385.3" y1="89" x2="387.3" y2="87" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="388.7" y="76" transform="rotate(-90 388.7 76)" font-size="2.2" fill="#53646a" text-anchor="middle">120</text>
+<text x="378" y="39" font-size="2.7" fill="#243439" font-weight="600" text-anchor="middle">GE  X7570</text>
+<text x="350" y="112" font-size="2.25" fill="#245e74" font-weight="600" text-anchor="start">closure-38 +2 reserve</text>
+<text x="350" y="116" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">114 × 120 solid seat stock</text>
+<text x="350" y="119.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">mast 32 × 90 × 6; all ends</text>
+<text x="350" y="123" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">10 stiffeners / 17.7 root cope</text>
+<text x="350" y="126.5" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">anchor / tension path held</text>
+<text x="409" y="35" font-size="2.5" fill="#53646a" font-weight="600" text-anchor="end">N ↑</text>
+<text x="9" y="141" font-size="3" fill="#243439" font-weight="600" text-anchor="start">C  PERMANENT HANGER + PIN-FIRST STANDBY</text>
+<text x="9" y="145" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">1:6   ·  section X7950; flanking rods/risers projected</text>
+<rect x="19" y="153.33" width="90.83" height="30" fill="#e7e8e0" stroke="#53646a" stroke-width="0.25" stroke-dasharray=""/>
+<text x="20" y="157" font-size="2.5" fill="#53646a" font-weight="400" text-anchor="start">RC GIRDER 600 × 450; top −180 (cropped)</text>
+<text x="20" y="161" font-size="2.3" fill="#a34532" font-weight="400" text-anchor="start">actual cage / anchor development held</text>
+<rect x="90.67" y="183.33" width="13.33" height="2" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="92.67" y="160.83" width="2.67" height="24.5" fill="#7896a0" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="91.5" y="159.17" width="5" height="1.67" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="99.33" y="160.83" width="2.67" height="24.5" fill="#7896a0" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="98.17" y="159.17" width="5" height="1.67" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="93.17" y="185.33" width="8.33" height="77.94" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="22.33" y="263.27" width="79.17" height="3.33" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="60.67" y="245.39" width="1.67" height="17.88" fill="#d8e4e8" stroke="#245e74" stroke-width="0.25" stroke-dasharray="1 1"/>
+<rect x="74" y="245.39" width="1.67" height="17.88" fill="#d8e4e8" stroke="#245e74" stroke-width="0.25" stroke-dasharray="1 1"/>
+<rect x="60.67" y="245.39" width="1.67" height="6.67" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="74" y="245.39" width="1.67" height="6.67" fill="#547f8f" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<polygon points="22.33,262.06 74,256.89 74,263.27 22.33,263.27" fill="#9ab8c1" stroke="#245e74" stroke-width=".25"/>
+<line x1="24" y1="255.89" x2="38.83" y2="255.89" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<line x1="38.83" y1="255.89" x2="38.83" y2="256.39" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<line x1="38.83" y1="256.39" x2="50.67" y2="256.39" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<line x1="50.67" y1="256.39" x2="50.67" y2="259.23" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<line x1="50.67" y1="259.23" x2="24" y2="261.89" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<line x1="24" y1="261.89" x2="24" y2="255.89" stroke="#a34532" stroke-width="0.4" stroke-dasharray="1.7 1"/>
+<polygon points="45.67,253.73 60.5,253.73 60.5,254.23 72.33,254.23 72.33,257.06 45.67,259.73" fill="#e7b98f" stroke="#8e4c33" stroke-width=".25"/>
+<rect x="64" y="237.06" width="8.33" height="16.67" fill="#e1e5e4" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="64.83" y="237.89" width="6.67" height="15" fill="white" stroke="#53646a" stroke-width="0.15" stroke-dasharray=""/>
+<rect x="58.67" y="247.29" width="19" height="2.67" fill="#245e74" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="58.67" y="246.62" width="1" height="4" fill="#245e74" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="76.67" y="246.62" width="1" height="4" fill="#245e74" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="35.67" y1="252.5" x2="55.67" y2="248.62" stroke="#245e74" stroke-width="0.45" stroke-dasharray=""/>
+<polygon points="55.67,248.62 54.06,249.82 53.73,248.11" fill="#245e74" stroke="#245e74" stroke-width=".25"/>
+<text x="20" y="236" font-size="2.3" fill="#245e74" font-weight="600" text-anchor="start">closed pin first; actual contact held</text>
+<line x1="59" y1="253.33" x2="37.33" y2="255.5" stroke="#a34532" stroke-width="0.45" stroke-dasharray=""/>
+<polygon points="37.33,255.5 39.04,254.46 39.21,256.19" fill="#a34532" stroke="#a34532" stroke-width=".25"/>
+<line x1="28.17" y1="250.5" x2="49.83" y2="250.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="27.17" y1="251.5" x2="29.17" y2="249.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="48.83" y1="251.5" x2="50.83" y2="249.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="39" y="248.8" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">130</text>
+<text x="21" y="254" font-size="2.2" fill="#a34532" font-weight="400" text-anchor="start">13 down</text>
+<text x="19" y="269" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">SOUTH ←</text>
+<text x="109" y="269" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="end">→ NORTH</text>
+<line x1="93.17" y1="192" x2="101.5" y2="192" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="92.17" y1="193" x2="94.17" y2="191" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="100.5" y1="193" x2="102.5" y2="191" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="97.33" y="190.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">50</text>
+<line x1="105.67" y1="185.33" x2="105.67" y2="266.61" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="104.67" y1="186.33" x2="106.67" y2="184.33" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="104.67" y1="267.61" x2="106.67" y2="265.61" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="108.07" y="225.97" transform="rotate(-90 108.07 225.97)" font-size="2.2" fill="#53646a" text-anchor="middle">487.647 retained</text>
+<text x="19" y="186.6" font-size="2.3" fill="#245e74" font-weight="600" text-anchor="start">PIN-FIRST RELIEF  /  1:2 CROPPED YZ</text>
+<polygon points="21,209 35.5,209 35.5,210.5 71,210.5 71,215 21,215" fill="#e7b98f" stroke="#8e4c33" stroke-width=".25"/>
+<line x1="35.5" y1="209" x2="71" y2="209" stroke="#a34532" stroke-width="0.25" stroke-dasharray="1 1"/>
+<rect x="46" y="203.63" width="25" height="6" fill="#e0e6e7" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="46" y1="209" x2="71" y2="209" stroke="#a34532" stroke-width="0.25" stroke-dasharray="1 1"/>
+<line x1="35.5" y1="218" x2="71" y2="218" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="34.5" y1="219" x2="36.5" y2="217" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="70" y1="219" x2="72" y2="217" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="53.25" y="216.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">71 relief</text>
+<line x1="74" y1="209" x2="74" y2="210.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="73" y1="210" x2="75" y2="208" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="73" y1="211.5" x2="75" y2="209.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="76.4" y="209.75" transform="rotate(-90 76.4 209.75)" font-size="2.2" fill="#53646a" text-anchor="middle">3</text>
+<text x="21" y="190" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">X7925..7975 / Y7229..7300</text>
+<text x="21" y="194" font-size="2.15" fill="#243439" font-weight="400" text-anchor="start">co-jig 0.625 / 0.625 · each gap 0.375 ±0.25</text>
+<text x="21" y="197.3" font-size="2.1" fill="#243439" font-weight="400" text-anchor="start">gap range [0.125, 0.625]; 1 mm relative shoe setting</text>
+<text x="21" y="200.6" font-size="2.15" fill="#a34532" font-weight="400" text-anchor="start">old zero-gap face rejected (red dashed)</text>
+<text x="21" y="222" font-size="2.15" fill="#243439" font-weight="400" text-anchor="start">worst takeup ≤1.25; +0.75 before elasticity</text>
+<text x="21" y="226" font-size="2.15" fill="#53646a" font-weight="400" text-anchor="start">ledge/latch unchanged; independent contact held</text>
+<text x="112" y="151" font-size="2.4" fill="#245e74" font-weight="600" text-anchor="start">POSITIVE HEAD / ANCHORAGE</text>
+<text x="112" y="155" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">90 × 80 × 12 plate</text>
+<text x="112" y="158.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">4 × Ø16 headed rods</text>
+<text x="112" y="162" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">30 × 30 × 10 heads</text>
+<text x="112" y="165.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">girder underside −630</text>
+<text x="112" y="169" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">6 deep flush weld; not qualified</text>
+<text x="112" y="177" font-size="2.4" fill="#245e74" font-weight="600" text-anchor="start">UNIT SIGNED CONTACT</text>
+<text x="112" y="181" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">±1 kN · no tensile concrete</text>
+<text x="112" y="184.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">down: 3.818 rod row</text>
+<text x="112" y="188" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">2.818 compression strip</text>
+<text x="112" y="191.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">up: 2.545 rod row</text>
+<text x="112" y="195" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">3.545 compression strip</text>
+<text x="112" y="198.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">moment arm 175; actual loads held</text>
+<text x="112" y="207" font-size="2.4" fill="#245e74" font-weight="600" text-anchor="start">INDEPENDENT RAIL PATH</text>
+<text x="112" y="211" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">50 × 100 × 5 rail; closed Ø16 pin</text>
+<text x="112" y="214.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">double cheek with positive retainers</text>
+<text x="112" y="218" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">pin-first gaps: see relief inset</text>
+<text x="112" y="221.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">actual contact and deflection held</text>
+<text x="112" y="225" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">prequalify pin before shoe release</text>
+<text x="112" y="233" font-size="2.4" fill="#a34532" font-weight="600" text-anchor="start">RENEWABLE SHOE</text>
+<text x="112" y="237" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">50 × 160 × 36 max; 900 mm² catch</text>
+<text x="112" y="240.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">1:10 descending guide, 10 end reserve</text>
+<text x="112" y="244" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">13 lowering before vertical pick</text>
+<text x="112" y="247.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">35 moving clearance after slide</text>
+<text x="112" y="251" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">lock lifted only after captured grip</text>
+<text x="112" y="254.5" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">N rail qualified, E/shields removed,</text>
+<text x="112" y="258" font-size="2.25" fill="#53646a" font-weight="400" text-anchor="start">no worker beneath girder</text>
+<text x="190" y="141" font-size="3" fill="#243439" font-weight="600" text-anchor="start">D  INDEPENDENT RENEWAL ROUTE</text>
+<text x="190" y="145" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">1:10 throat section · 1:16 plan · fitted tool and shoe only</text>
+<rect x="289" y="138.5" width="60" height="14.5" fill="#e7e8e0" stroke="#53646a" stroke-width="0.25" stroke-dasharray=""/>
+<text x="314" y="146.5" font-size="2.6" fill="#53646a" font-weight="600" text-anchor="middle">RC GIRDER</text>
+<line x1="194" y1="185" x2="289" y2="185" stroke="#243439" stroke-width="0.55" stroke-dasharray=""/>
+<line x1="196.5" y1="170" x2="256.5" y2="170" stroke="#245e74" stroke-width="0.55" stroke-dasharray=""/>
+<line x1="289" y1="185" x2="289" y2="153" stroke="#53646a" stroke-width="0.2" stroke-dasharray="1 1"/>
+<line x1="280" y1="180.5" x2="295.5" y2="180.5" stroke="#a34532" stroke-width="0.2" stroke-dasharray="1 1"/>
+<line x1="280" y1="157.5" x2="295.5" y2="157.5" stroke="#a34532" stroke-width="0.2" stroke-dasharray="1 1"/>
+<rect x="286" y="159.5" width="6" height="19.66" fill="none" stroke="#245e74" stroke-width="0.4" stroke-dasharray="1.5 1"/>
+<line x1="281" y1="157.5" x2="281" y2="180.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="280" y1="158.5" x2="282" y2="156.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="280" y1="181.5" x2="282" y2="179.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="283.4" y="169" transform="rotate(-90 283.4 169)" font-size="2.2" fill="#53646a" text-anchor="middle">230 adverse</text>
+<line x1="297" y1="159.5" x2="297" y2="179.16" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="296" y1="160.5" x2="298" y2="158.5" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="296" y1="180.16" x2="298" y2="178.16" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="299.4" y="169.33" transform="rotate(-90 299.4 169.33)" font-size="2.2" fill="#53646a" text-anchor="middle">196.588 fitted</text>
+<rect x="316.5" y="175.5" width="5" height="3.66" fill="#e7b98f" stroke="#8e4c33" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="256" y1="162.5" x2="319" y2="162.5" stroke="#245e74" stroke-width="1" stroke-dasharray=""/>
+<line x1="319" y1="162.5" x2="319" y2="175.5" stroke="#245e74" stroke-width="0.7" stroke-dasharray=""/>
+<line x1="311" y1="181.16" x2="270" y2="181.16" stroke="#a34532" stroke-width="0.45" stroke-dasharray=""/>
+<polygon points="270,181.16 271.8,180.29 271.8,182.03" fill="#a34532" stroke="#a34532" stroke-width=".25"/>
+<line x1="256" y1="201" x2="319" y2="201" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="255" y1="202" x2="257" y2="200" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<line x1="318" y1="202" x2="320" y2="200" stroke="#53646a" stroke-width="0.2" stroke-dasharray=""/>
+<text x="287.5" y="199.3" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="middle">630 required horizontal travel</text>
+<text x="353" y="151" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">FITTED GAUGE</text>
+<text x="353" y="154.6" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">raw 320</text>
+<text x="353" y="158.2" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">45 each side loss</text>
+<text x="353" y="161.8" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">upper +20</text>
+<text x="353" y="165.4" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">lower +13.412</text>
+<text x="353" y="169" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">old body 472.647</text>
+<text x="353" y="172.6" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">cannot pass 230</text>
+<text x="196" y="157" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">well edge X7650</text>
+<text x="196" y="160.5" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">only closed tool</text>
+<text x="196" y="164" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">passes beneath girder</text>
+<text x="206" y="168.5" font-size="2.2" fill="#245e74" font-weight="400" text-anchor="start">working deck −800</text>
+<text x="206" y="188" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">well floor −950</text>
+<rect x="271" y="204.25" width="95.31" height="68.75" fill="#f2f5f3" stroke="#243439" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="366.31" y="204.25" width="23.44" height="68.75" fill="#e7e8e0" stroke="#53646a" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="308.5" y="207.38" width="37.5" height="56.25" fill="#dbe8ec" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="331.94" y="209.58" width="25.92" height="19.05" fill="none" stroke="#a34532" stroke-width="0.25" stroke-dasharray="1.5 1"/>
+<rect x="331" y="211.13" width="11.88" height="4.38" fill="#a3c1ca" stroke="#245e74" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="331.94" y="211.75" width="10" height="3.13" fill="#e7b98f" stroke="#8e4c33" stroke-width="0.25" stroke-dasharray=""/>
+<rect x="383.5" y="218.63" width="3.13" height="10" fill="#e7b98f" stroke="#8e4c33" stroke-width="0.25" stroke-dasharray=""/>
+<circle cx="340.38" cy="227.06" r="1.3" fill="#a34532"/>
+<line x1="345.69" y1="227.06" x2="385.06" y2="227.06" stroke="#245e74" stroke-width="0.65" stroke-dasharray=""/>
+<line x1="385.06" y1="223.31" x2="358.19" y2="223.31" stroke="#a34532" stroke-width="0.45" stroke-dasharray=""/>
+<polygon points="358.19,223.31 359.99,222.44 359.99,224.18" fill="#a34532" stroke="#a34532" stroke-width=".25"/>
+<circle cx="327.25" cy="236.75" r="18.75" fill="none" stroke="#245e74" stroke-dasharray="1 1" stroke-width=".2"/>
+<circle cx="327.25" cy="244.88" r="18.75" fill="none" stroke="#245e74" stroke-dasharray="1 1" stroke-width=".2"/>
+<text x="272" y="207.75" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">WELL 1525 × 1100</text>
+<text x="309.5" y="262.63" font-size="2.2" fill="#245e74" font-weight="400" text-anchor="start">600 × 900 deck</text>
+<text x="273" y="250.5" font-size="2.2" fill="#245e74" font-weight="400" text-anchor="start">Ø600 body envelope</text>
+<line x1="300.69" y1="252.38" x2="308.5" y2="244.88" stroke="#245e74" stroke-width="0.2" stroke-dasharray=""/>
+<text x="367.31" y="208.25" font-size="2.2" fill="#53646a" font-weight="400" text-anchor="start">GIRDER</text>
+<text x="367.31" y="211.25" font-size="2.1" fill="#53646a" font-weight="400" text-anchor="start">edge X7650</text>
+<text x="340.38" y="231.06" font-size="2.25" fill="#a34532" font-weight="400" text-anchor="start">pivot</text>
+<text x="190" y="209" font-size="2.4" fill="#245e74" font-weight="600" text-anchor="start">OPEN-WELL WORKING SEQUENCE</text>
+<text x="190" y="213" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">1  prove pin down contact / capacity</text>
+<text x="190" y="217.2" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">2  positively grip and raise shoe lock</text>
+<text x="190" y="221.4" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">3  slide 130 south on retained ledge</text>
+<text x="190" y="225.6" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">4  lift unloaded shoe into fitted gauge</text>
+<text x="190" y="229.8" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">5  retract tool, turn within open well</text>
+<text x="190" y="234" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">6  lower to independent landing cradle</text>
+<text x="190" y="238.2" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">minimum hand reach +30.719</text>
+<text x="190" y="242.4" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">turn-to-well +40.268</text>
+<text x="190" y="246.6" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">shoe-body +72.444; tool-body +10.018</text>
+<text x="190" y="250.8" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">no undergirder operator; actual task held</text>
+<text x="190" y="255" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">local D depth trial 1800; min 1639.647</text>
+<text x="190" y="259.2" font-size="2.3" fill="#53646a" font-weight="400" text-anchor="start">RWT/HAD/MAT route not adopted</text>
+<line x1="9" y1="277" x2="411" y2="277" stroke="#243439" stroke-width="0.45" stroke-dasharray=""/>
+<text x="9" y="282" font-size="2.4" fill="#53646a" font-weight="400" text-anchor="start">Source: native /10 stock + G120 retained T-base / cage · G121 collector, pin-first and rail host replay · actual HAD roof/well and archived MAT return.</text>
+<text x="9" y="287" font-size="2.55" fill="#a34532" font-weight="600" text-anchor="start">HELD: roof/MAT/weather reentry · 5 mm CE co-form · mast strength and serviceability · lower reversible transfer, pin/anchor and ground capacities · live task.</text>
+<text x="9" y="292" font-size="2.4" fill="#243439" font-weight="400" text-anchor="start">Dimensioned comparison — positive geometry is not structural adequacy, product qualification, physical acceptance or construction readiness.</text>
+<text x="411" y="292" font-size="2.5" fill="#243439" font-weight="600" text-anchor="end">STR · G121 · 25 DEC 2026</text></svg>

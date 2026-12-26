@@ -1,0 +1,4050 @@
+{
+  "schema": "str-positive-native-stock/1",
+  "basis": {
+    "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
+    "bindingDigest": "fd8f0e31000da58bb4357b3914565da1be94123af2bd8884676713d29b7e038a",
+    "caseDigest": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+    "occupiedBindingDigest": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
+    "files": {
+      "project/str/studies/rear-endplate-inputs.json": "2f92de521817aa15fbb673f703ff827b1c0fa8b4",
+      "project/str/studies/upper-wall-termination-inputs.json": "2fc9faf19a5f094f74487f030a9063919af07f4e",
+      "project/str/studies/upper-envelope-core-inputs.json": "91b496554189d1ccd938ea2aee2774da152b3786",
+      "project/str/studies/steel_precast_ground_cut.py": "f9e113230b2bdda88e18def824e6b542d939c928",
+      "project/str/studies/current-house-grid.json": "56aca6f99f5fa60b21d58c89115ac1ee824e3828",
+      "project/str/studies/continuous_rc_portal.py": "2b19046dfcce9dbdada4e9a9e7574c68c2f923d7",
+      "project/str/studies/distributed_floor_compatibility.py": "7a8eb302813e8a509a1fac16ee29e7359d2c0bf9",
+      "project/str/studies/joined_rc_floor.py": "a8a02facd7064644332d8de77bd812f5b93cd0e8",
+      "project/str/studies/joined_rc_floor_views.py": "a9eadc53e42d731e35b67d139d39a06c796c0281",
+      "project/str/studies/joined_successor_compatibility.py": "94196ac39dbb1a912b95bbde97b3db53ab29e58e",
+      "project/str/studies/joined_successor_kernel.py": "bbf1e80933260d0182db34d777427b68a361b2f0",
+      "project/str/studies/north_portal_receiving.py": "00568e6953ac2e7124f03bea139755275f0d30c0",
+      "project/str/studies/perforated_floor_condensation.py": "fbdea8993c4c00d863f2105c0a83f6ac0bf78c03",
+      "project/str/studies/rc_floor_house_loads.py": "1beaee0aba83b3fe1f5e95e6ee197dee4c1a25a1",
+      "project/str/studies/rc_portal_monolithic.py": "5b8eb9368043a2098876ef639db8aba28a034a76",
+      "project/str/studies/retained_component_geometry.py": "23f1346b8213f2c79e93190b1d8826a6cf35fc45",
+      "project/str/studies/retained_components.py": "20d5ccd66cc0edcc2e785978247f0d80dc7f84e7",
+      "project/str/studies/structural-linear.py": "6c35479b857ce3cffe5e31fd4022b9e500911d18",
+      "project/str/studies/vertical_floor_numerics.py": "39cc89f61e4dd24ad75bcf1ea7114b63503f48d5",
+      "project/str/studies/vertical_floor_plate.py": "62c108491b153e171af7773acdb12f0a3655b04a",
+      "project/str/studies/vertical_rc_floor.py": "841cf4075fcee0e536a1dac62b5e530f480ec13a",
+      "compiler/reference-house/current-design/structural-steel-ground-cut.ts": "e5bba068b1e76d1828f49de2559f8c9eddefc42f",
+      "compiler/reference-house/current-design/steel-precast-ground-settings.ts": "7186ed8693eb938785915423d6a2478858fd82df",
+      "project/str/studies/steel-precast-ground-cut-inputs.json": "980aee0533c43b65dbf071cbe6f8dcf0491754b1",
+      "project/str/studies/steel-precast-inputs.json": "98678d9783c52553154f6d180df43a093e88350a",
+      "project/mat/studies/whole-house-service-baseline.json": "049161ebac29b24e0acc7d8085302fca906fe9d2",
+      "project/str/studies/steel-precast-sources.json": "ee72962b641630cf63c2b0ab32e3a3d663ad4aa7",
+      "project/str/studies/open-loggia-support.json": "20dec4384d09a0d02075fdd34a247e775532763b",
+      "project/str/studies/physical-slab-join.json": "79b28df58f00fcf6e31a97cd376efe15a6c2566f",
+      "compiler/reference-house/georgian/layout-revision.ts": "af955c7da2e2469fd24598f98db6fc942a119ed3",
+      "compiler/reference-house/current-design/steel-precast-kernel.ts": "7bd11614707a75939b92cde19da63a3c6ee8b91a",
+      "compiler/reference-house/current-design/structural-steel-precast.ts": "0f8d5a15aad88ee9b8f96623698f4d28a904ea05",
+      "compiler/reference-house/current-design/steel-precast-view.ts": "b5d0e416e3ccb85e37f06af63d1cab5f12f5befa",
+      "compiler/reference-house/current-design/precast-floor-kernel.ts": "d1a5c2e278b6b3633881fdb9b94d0fa5aab6c9be",
+      "compiler/reference-house/current-design/portal-bearing-kernel.ts": "ab9800a09ceb1f3a8a9411e203857114c14d1976",
+      "compiler/reference-house/current-design/steel-stability-kernel.ts": "ccf2dbfe132bec7e97ed9ba58f3a04702b6a57f8",
+      "compiler/reference-house/current-design/stair-bearing-kernel.ts": "7017c391ad7568145c0f71602f8f060bd772555a",
+      "compiler/reference-house/current-design/service-spine-kernel.ts": "0f7b8fe6a33cd4943e27c061067f7a0fdb309fe3",
+      "compiler/reference-house/current-design/beam-statics-kernel.ts": "fe753f793de6ac545bae16cb4ed6c7a7b24ee371",
+      "compiler/reference-house/current-design/upper-wall-floor-kernel.ts": "c563627e8e5a30de6e280ff1c2675e2fc4ca89b3",
+      "compiler/reference-house/current-design/whole-floor-gravity-kernel.ts": "7023e09183dfb4147db346ec6220c8045f85edc8",
+      "compiler/reference-house/current-design/upper-envelope-core-kernel.ts": "4d85b7af88eea4d3c75d2c5021c0427126e6ecd8",
+      "compiler/reference-house/current-design/upper-envelope-core-view.ts": "66c29b0f669553c4b5a08de25a31c7c72ee85192",
+      "compiler/reference-house/current-design/occupied-upper-wall-edits.ts": "16a6123daec1f94520b4019dc93b8ca6d9794af3",
+      "compiler/reference-house/current-design/rear-endplate-kernel.ts": "87f0ac9b983cba8695864d35a5336f3218c8e204",
+      "compiler/reference-house/current-design/rear-endplate-view.ts": "b4904659f66acc49064c44c858626975506d7bfc",
+      "compiler/reference-house/current-design/occupied-plan.ts": "550e6aae372613090f49a04cdd3bc71362d2c56e",
+      "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",
+      "compiler/reference-house/current-design/transverse-cap-kernel.ts": "fcb4c65919daa4463928ae79af7e42a726c70d85"
+    }
+  },
+  "settings": {
+    "moduleWidthMm": 1200,
+    "jointMm": 10
+  },
+  "stock": {
+    "units": [
+      {
+        "id": "south-west/P1",
+        "rect": [
+          337.5,
+          302.5,
+          1527.5,
+          3237.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3178.85
+          }
+        ]
+      },
+      {
+        "id": "south-west/P2",
+        "rect": [
+          1537.5,
+          302.5,
+          2170,
+          3237.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3178.85
+          }
+        ]
+      },
+      {
+        "id": "south-west/P3",
+        "rect": [
+          2180,
+          302.5,
+          2812.5,
+          3237.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3178.85
+          }
+        ]
+      },
+      {
+        "id": "south-west-front/P1",
+        "rect": [
+          2822.5,
+          302.5,
+          4012.5,
+          2680
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "study-cloak-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 2630
+          }
+        ]
+      },
+      {
+        "id": "south-west-front/P2",
+        "rect": [
+          4022.5,
+          302.5,
+          4795,
+          2680
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "study-cloak-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 2630
+          }
+        ]
+      },
+      {
+        "id": "south-east-front/P1",
+        "rect": [
+          7205,
+          302.5,
+          8395,
+          2680
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "wc-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 2630
+          }
+        ]
+      },
+      {
+        "id": "south-east-front/P2",
+        "rect": [
+          8405,
+          302.5,
+          9295,
+          2680
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "wc-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 2630
+          }
+        ]
+      },
+      {
+        "id": "west-arrival/P1",
+        "rect": [
+          343.4,
+          3257.5,
+          1533.4,
+          4322.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3316.15
+          },
+          {
+            "supportId": "stair-header",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 4263.85
+          }
+        ]
+      },
+      {
+        "id": "west-arrival/P2",
+        "rect": [
+          1543.4,
+          3257.5,
+          2208.625,
+          4322.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3316.15
+          },
+          {
+            "supportId": "stair-header",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 4263.85
+          }
+        ]
+      },
+      {
+        "id": "west-arrival/P3",
+        "rect": [
+          2218.625,
+          3257.5,
+          2883.85,
+          4322.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "study-north-cap",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 3316.15
+          },
+          {
+            "supportId": "stair-header",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 4263.85
+          }
+        ]
+      },
+      {
+        "id": "south-west-gallery/P1",
+        "rect": [
+          2893.85,
+          2725,
+          4790,
+          3912.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "entrance-west",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 4731.35
+          }
+        ]
+      },
+      {
+        "id": "south-east-gallery/P1",
+        "rect": [
+          7210,
+          2725,
+          9330,
+          3912.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "entrance-east",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 7268.65
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "south-west-corner/P1",
+        "rect": [
+          2893.85,
+          3922.5,
+          3947.5,
+          4327.5
+        ],
+        "type": "solid-precast",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "court-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 3897.5
+          }
+        ]
+      },
+      {
+        "id": "west-gallery/P1",
+        "rect": [
+          2893.85,
+          4337.5,
+          3947.5,
+          5527.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "court-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 3897.5
+          }
+        ]
+      },
+      {
+        "id": "west-gallery/P2",
+        "rect": [
+          2893.85,
+          5537.5,
+          3947.5,
+          6727.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "court-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 3897.5
+          }
+        ]
+      },
+      {
+        "id": "west-gallery/P3",
+        "rect": [
+          2893.85,
+          6737.5,
+          3947.5,
+          7348.75
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "court-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 3897.5
+          }
+        ]
+      },
+      {
+        "id": "west-gallery/P4",
+        "rect": [
+          2893.85,
+          7358.75,
+          3947.5,
+          7970
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "court-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 3897.5
+          }
+        ]
+      },
+      {
+        "id": "west-gallery-north/P1",
+        "rect": [
+          2893.85,
+          7980,
+          4313.75,
+          8847.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "stair-edge",
+            "nominalMm": 122.30000000000018,
+            "afterPositionLossMm": 97.30000000000018,
+            "centreMm": 2955
+          },
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4263.75
+          }
+        ]
+      },
+      {
+        "id": "east-gallery/P1",
+        "rect": [
+          8052.5,
+          3922.5,
+          9330,
+          5112.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "court-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8102.5
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "east-gallery/P2",
+        "rect": [
+          8052.5,
+          5122.5,
+          9330,
+          6312.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "court-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8102.5
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "east-gallery/P3",
+        "rect": [
+          8052.5,
+          6322.5,
+          9330,
+          7141.25
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "court-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8102.5
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "east-gallery/P4",
+        "rect": [
+          8052.5,
+          7151.25,
+          9330,
+          7970
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "court-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8102.5
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "east-gallery-north/P1",
+        "rect": [
+          7686.25,
+          7980,
+          9330,
+          8285
+        ],
+        "type": "solid-precast",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "loggia-east-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 7736.25
+          },
+          {
+            "supportId": "service-spine-wall",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 9280
+          }
+        ]
+      },
+      {
+        "id": "east-south/P1",
+        "rect": [
+          9375,
+          302.5,
+          10565,
+          6490
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "bath-north",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 6431.35
+          }
+        ]
+      },
+      {
+        "id": "east-south/P2",
+        "rect": [
+          10575,
+          302.5,
+          11656.6,
+          6490
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "outer-south",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "bath-north",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 6431.35
+          }
+        ]
+      },
+      {
+        "id": "east-bath-north/P1",
+        "rect": [
+          9375,
+          6510,
+          10565,
+          8282.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "bath-north",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 6568.65
+          },
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8232.5
+          }
+        ]
+      },
+      {
+        "id": "east-bath-north/P2",
+        "rect": [
+          10575,
+          6510,
+          11656.6,
+          8282.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "bath-north",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 6568.65
+          },
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8232.5
+          }
+        ]
+      },
+      {
+        "id": "north-west-outer/P1",
+        "rect": [
+          302.5,
+          8857.5,
+          2892.5,
+          10047.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "outer-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2833.85
+          }
+        ]
+      },
+      {
+        "id": "north-west-outer/P2",
+        "rect": [
+          302.5,
+          10057.5,
+          2892.5,
+          10855
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "outer-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2833.85
+          }
+        ]
+      },
+      {
+        "id": "north-west-outer/P3",
+        "rect": [
+          302.5,
+          10865,
+          2892.5,
+          11662.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "outer-west",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 352.5
+          },
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2833.85
+          }
+        ]
+      },
+      {
+        "id": "north-west-inner/P1",
+        "rect": [
+          2912.5,
+          8857.5,
+          4313.75,
+          10047.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2971.15
+          },
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4263.75
+          }
+        ]
+      },
+      {
+        "id": "north-west-inner/P2",
+        "rect": [
+          2912.5,
+          10057.5,
+          4313.75,
+          10855
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2971.15
+          },
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4263.75
+          }
+        ]
+      },
+      {
+        "id": "north-west-inner/P3",
+        "rect": [
+          2912.5,
+          10865,
+          4313.75,
+          11662.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "rear-wet",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 2971.15
+          },
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4263.75
+          }
+        ]
+      },
+      {
+        "id": "over-loggia/P1",
+        "rect": [
+          4441.25,
+          8210.4,
+          7558.75,
+          9400.4
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4491.25
+          },
+          {
+            "supportId": "loggia-east-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 7508.75
+          }
+        ]
+      },
+      {
+        "id": "over-loggia/P2",
+        "rect": [
+          4441.25,
+          9410.4,
+          7558.75,
+          10600.4
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4491.25
+          },
+          {
+            "supportId": "loggia-east-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 7508.75
+          }
+        ]
+      },
+      {
+        "id": "over-loggia/P3",
+        "rect": [
+          4441.25,
+          10610.4,
+          7558.75,
+          11539.6
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "loggia-west-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 4491.25
+          },
+          {
+            "supportId": "loggia-east-weather",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 7508.75
+          }
+        ]
+      },
+      {
+        "id": "north-east/P1",
+        "rect": [
+          7627.5,
+          8297.5,
+          8817.5,
+          11697.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8347.5
+          },
+          {
+            "supportId": "outer-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 11647.5
+          }
+        ]
+      },
+      {
+        "id": "north-east/P2",
+        "rect": [
+          8827.5,
+          8297.5,
+          10017.5,
+          11697.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8347.5
+          },
+          {
+            "supportId": "outer-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 11647.5
+          }
+        ]
+      },
+      {
+        "id": "north-east/P3",
+        "rect": [
+          10027.5,
+          8297.5,
+          10840,
+          11697.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8347.5
+          },
+          {
+            "supportId": "outer-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 11647.5
+          }
+        ]
+      },
+      {
+        "id": "north-east/P4",
+        "rect": [
+          10850,
+          8297.5,
+          11662.5,
+          11697.5
+        ],
+        "type": "hollowcore",
+        "direction": "NS",
+        "bearings": [
+          {
+            "supportId": "rear-east",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 8347.5
+          },
+          {
+            "supportId": "outer-north",
+            "nominalMm": 100,
+            "afterPositionLossMm": 75,
+            "centreMm": 11647.5
+          }
+        ]
+      },
+      {
+        "id": "entrance-bridge/P1",
+        "rect": [
+          4810,
+          2740,
+          7190,
+          3912.5
+        ],
+        "type": "hollowcore",
+        "direction": "EW",
+        "bearings": [
+          {
+            "supportId": "entrance-west",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 4868.65
+          },
+          {
+            "supportId": "entrance-east",
+            "nominalMm": 117.30000000000018,
+            "afterPositionLossMm": 92.30000000000018,
+            "centreMm": 7131.35
+          }
+        ]
+      }
+    ],
+    "closures": [
+      {
+        "id": "closure-1",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          302.5,
+          8852.5,
+          2892.5,
+          8857.5
+        ]
+      },
+      {
+        "id": "closure-2",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          302.5,
+          10047.5,
+          2892.5,
+          10057.5
+        ]
+      },
+      {
+        "id": "closure-3",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          302.5,
+          10855,
+          2892.5,
+          10865
+        ]
+      },
+      {
+        "id": "closure-4",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          302.5,
+          11662.5,
+          2892.5,
+          11667.5
+        ]
+      },
+      {
+        "id": "closure-5",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          332.5,
+          302.5,
+          337.5,
+          3237.5
+        ]
+      },
+      {
+        "id": "closure-6",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          338.4,
+          3257.5,
+          343.4,
+          4322.5
+        ]
+      },
+      {
+        "id": "closure-7",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          1527.5,
+          302.5,
+          1537.5,
+          3237.5
+        ]
+      },
+      {
+        "id": "closure-8",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          1533.4,
+          3257.5,
+          1543.4,
+          4322.5
+        ]
+      },
+      {
+        "id": "closure-9",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2170,
+          302.5,
+          2180,
+          3237.5
+        ]
+      },
+      {
+        "id": "closure-10",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2208.625,
+          3257.5,
+          2218.625,
+          4322.5
+        ]
+      },
+      {
+        "id": "closure-11",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2812.5,
+          302.5,
+          2817.5,
+          3237.5
+        ]
+      },
+      {
+        "id": "closure-12",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2817.5,
+          302.5,
+          2822.5,
+          2680
+        ]
+      },
+      {
+        "id": "closure-13",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2883.85,
+          3257.5,
+          2888.85,
+          4322.5
+        ]
+      },
+      {
+        "id": "closure-14",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          2720,
+          4790,
+          2725
+        ]
+      },
+      {
+        "id": "closure-15",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          3912.5,
+          4790,
+          3917.5
+        ]
+      },
+      {
+        "id": "closure-16",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          3917.5,
+          3947.5,
+          3922.5
+        ]
+      },
+      {
+        "id": "closure-17",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          4327.5,
+          3947.5,
+          4332.5
+        ]
+      },
+      {
+        "id": "closure-18",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          4332.5,
+          3947.5,
+          4337.5
+        ]
+      },
+      {
+        "id": "closure-19",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          5527.5,
+          3947.5,
+          5537.5
+        ]
+      },
+      {
+        "id": "closure-20",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          6727.5,
+          3947.5,
+          6737.5
+        ]
+      },
+      {
+        "id": "closure-21",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          7348.75,
+          3947.5,
+          7358.75
+        ]
+      },
+      {
+        "id": "closure-22",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          7970,
+          3947.5,
+          7975
+        ]
+      },
+      {
+        "id": "closure-23",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          7975,
+          4313.75,
+          7980
+        ]
+      },
+      {
+        "id": "closure-24",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2893.85,
+          8847.5,
+          4313.75,
+          8852.5
+        ]
+      },
+      {
+        "id": "closure-25",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2912.5,
+          8852.5,
+          4313.75,
+          8857.5
+        ]
+      },
+      {
+        "id": "closure-26",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2912.5,
+          10047.5,
+          4313.75,
+          10057.5
+        ]
+      },
+      {
+        "id": "closure-27",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2912.5,
+          10855,
+          4313.75,
+          10865
+        ]
+      },
+      {
+        "id": "closure-28",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          2912.5,
+          11662.5,
+          4313.75,
+          11667.5
+        ]
+      },
+      {
+        "id": "closure-29",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4012.5,
+          302.5,
+          4022.5,
+          2680
+        ]
+      },
+      {
+        "id": "closure-30",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4441.25,
+          9400.4,
+          7558.75,
+          9410.4
+        ]
+      },
+      {
+        "id": "closure-31",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4441.25,
+          10600.4,
+          7558.75,
+          10610.4
+        ]
+      },
+      {
+        "id": "closure-32",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4795,
+          302.5,
+          4800,
+          2680
+        ]
+      },
+      {
+        "id": "closure-33",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4810,
+          2735,
+          7190,
+          2740
+        ]
+      },
+      {
+        "id": "closure-34",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          4810,
+          3912.5,
+          7190,
+          3917.5
+        ]
+      },
+      {
+        "id": "closure-35",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7200,
+          302.5,
+          7205,
+          2680
+        ]
+      },
+      {
+        "id": "closure-36",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7210,
+          2720,
+          9330,
+          2725
+        ]
+      },
+      {
+        "id": "closure-37",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7210,
+          3912.5,
+          9330,
+          3917.5
+        ]
+      },
+      {
+        "id": "closure-38",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7622.5,
+          8297.5,
+          7627.5,
+          11697.5
+        ]
+      },
+      {
+        "id": "closure-39",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7686.25,
+          7975,
+          9330,
+          7980
+        ]
+      },
+      {
+        "id": "closure-40",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          7686.25,
+          8285,
+          9330,
+          8290
+        ]
+      },
+      {
+        "id": "closure-41",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8052.5,
+          3917.5,
+          9330,
+          3922.5
+        ]
+      },
+      {
+        "id": "closure-42",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8052.5,
+          5112.5,
+          9330,
+          5122.5
+        ]
+      },
+      {
+        "id": "closure-43",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8052.5,
+          6312.5,
+          9330,
+          6322.5
+        ]
+      },
+      {
+        "id": "closure-44",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8052.5,
+          7141.25,
+          9330,
+          7151.25
+        ]
+      },
+      {
+        "id": "closure-45",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8052.5,
+          7970,
+          9330,
+          7975
+        ]
+      },
+      {
+        "id": "closure-46",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8395,
+          302.5,
+          8405,
+          2680
+        ]
+      },
+      {
+        "id": "closure-47",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          8817.5,
+          8297.5,
+          8827.5,
+          11697.5
+        ]
+      },
+      {
+        "id": "closure-48",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          9295,
+          302.5,
+          9300,
+          2680
+        ]
+      },
+      {
+        "id": "closure-49",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          9370,
+          302.5,
+          9375,
+          6490
+        ]
+      },
+      {
+        "id": "closure-50",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          9370,
+          6510,
+          9375,
+          8282.5
+        ]
+      },
+      {
+        "id": "closure-51",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          10017.5,
+          8297.5,
+          10027.5,
+          11697.5
+        ]
+      },
+      {
+        "id": "closure-52",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          10565,
+          302.5,
+          10575,
+          6490
+        ]
+      },
+      {
+        "id": "closure-53",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          10565,
+          6510,
+          10575,
+          8282.5
+        ]
+      },
+      {
+        "id": "closure-54",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          10840,
+          8297.5,
+          10850,
+          11697.5
+        ]
+      },
+      {
+        "id": "closure-55",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          11656.6,
+          302.5,
+          11661.6,
+          6490
+        ]
+      },
+      {
+        "id": "closure-56",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          11656.6,
+          6510,
+          11661.6,
+          8282.5
+        ]
+      },
+      {
+        "id": "closure-57",
+        "kind": "grouted-unit-joint",
+        "rect": [
+          11662.5,
+          8297.5,
+          11667.5,
+          11697.5
+        ]
+      },
+      {
+        "id": "closure-58",
+        "kind": "steel-head-closure",
+        "rect": [
+          332.5,
+          3237.5,
+          2868.85,
+          3257.5
+        ]
+      },
+      {
+        "id": "closure-59",
+        "kind": "steel-head-closure",
+        "rect": [
+          332.5,
+          3257.5,
+          338.4,
+          3374.8
+        ]
+      },
+      {
+        "id": "closure-60",
+        "kind": "steel-head-closure",
+        "rect": [
+          338.4,
+          4322.5,
+          2868.85,
+          4332.5
+        ]
+      },
+      {
+        "id": "closure-61",
+        "kind": "steel-head-closure",
+        "rect": [
+          338.4,
+          4332.5,
+          1723.5,
+          4432.5
+        ]
+      },
+      {
+        "id": "closure-62",
+        "kind": "steel-head-closure",
+        "rect": [
+          338.4,
+          4432.5,
+          417.5,
+          4459.8
+        ]
+      },
+      {
+        "id": "closure-63",
+        "kind": "steel-head-closure",
+        "rect": [
+          2817.5,
+          3120.2,
+          2868.85,
+          3237.5
+        ]
+      },
+      {
+        "id": "closure-64",
+        "kind": "steel-head-closure",
+        "rect": [
+          2817.5,
+          4332.5,
+          2868.85,
+          4459.8
+        ]
+      },
+      {
+        "id": "closure-65",
+        "kind": "steel-head-closure",
+        "rect": [
+          2868.85,
+          2680,
+          3016.15,
+          2720
+        ]
+      },
+      {
+        "id": "closure-66",
+        "kind": "steel-head-closure",
+        "rect": [
+          2868.85,
+          2720,
+          2893.85,
+          3120.2
+        ]
+      },
+      {
+        "id": "closure-67",
+        "kind": "steel-head-closure",
+        "rect": [
+          2868.85,
+          3120.2,
+          2893.85,
+          3257.5
+        ]
+      },
+      {
+        "id": "closure-68",
+        "kind": "steel-head-closure",
+        "rect": [
+          2868.85,
+          4322.5,
+          2893.85,
+          4459.8
+        ]
+      },
+      {
+        "id": "closure-69",
+        "kind": "steel-head-closure",
+        "rect": [
+          2868.85,
+          4459.8,
+          2893.85,
+          8852.5
+        ]
+      },
+      {
+        "id": "closure-70",
+        "kind": "steel-head-closure",
+        "rect": [
+          2888.85,
+          3257.5,
+          2893.85,
+          3374.8
+        ]
+      },
+      {
+        "id": "closure-71",
+        "kind": "steel-head-closure",
+        "rect": [
+          2888.85,
+          3374.8,
+          2893.85,
+          4205.2
+        ]
+      },
+      {
+        "id": "closure-72",
+        "kind": "steel-head-closure",
+        "rect": [
+          2888.85,
+          4205.2,
+          2893.85,
+          4322.5
+        ]
+      },
+      {
+        "id": "closure-73",
+        "kind": "steel-head-closure",
+        "rect": [
+          2892.5,
+          8852.5,
+          2912.5,
+          11667.5
+        ]
+      },
+      {
+        "id": "closure-74",
+        "kind": "steel-head-closure",
+        "rect": [
+          4672.7,
+          2680,
+          4885,
+          2720
+        ]
+      },
+      {
+        "id": "closure-75",
+        "kind": "steel-head-closure",
+        "rect": [
+          4790,
+          2720,
+          4885,
+          2735
+        ]
+      },
+      {
+        "id": "closure-76",
+        "kind": "steel-head-closure",
+        "rect": [
+          4790,
+          2735,
+          4810,
+          3917.5
+        ]
+      },
+      {
+        "id": "closure-77",
+        "kind": "steel-head-closure",
+        "rect": [
+          4800,
+          332.5,
+          4927.3,
+          417.5
+        ]
+      },
+      {
+        "id": "closure-78",
+        "kind": "steel-head-closure",
+        "rect": [
+          4800,
+          417.5,
+          4885,
+          2680
+        ]
+      },
+      {
+        "id": "closure-79",
+        "kind": "steel-head-closure",
+        "rect": [
+          7072.7,
+          332.5,
+          7200,
+          417.5
+        ]
+      },
+      {
+        "id": "closure-80",
+        "kind": "steel-head-closure",
+        "rect": [
+          7115,
+          417.5,
+          7200,
+          2680
+        ]
+      },
+      {
+        "id": "closure-81",
+        "kind": "steel-head-closure",
+        "rect": [
+          7115,
+          2680,
+          7327.3,
+          2720
+        ]
+      },
+      {
+        "id": "closure-82",
+        "kind": "steel-head-closure",
+        "rect": [
+          7115,
+          2720,
+          7210,
+          2735
+        ]
+      },
+      {
+        "id": "closure-83",
+        "kind": "steel-head-closure",
+        "rect": [
+          7190,
+          2735,
+          7210,
+          3917.5
+        ]
+      },
+      {
+        "id": "closure-84",
+        "kind": "steel-head-closure",
+        "rect": [
+          9330,
+          6372.7,
+          9370,
+          6490
+        ]
+      },
+      {
+        "id": "closure-85",
+        "kind": "steel-head-closure",
+        "rect": [
+          9330,
+          6490,
+          11661.6,
+          6510
+        ]
+      },
+      {
+        "id": "closure-86",
+        "kind": "steel-head-closure",
+        "rect": [
+          9330,
+          6510,
+          9370,
+          6627.3
+        ]
+      },
+      {
+        "id": "closure-87",
+        "kind": "steel-side-grouted-closure",
+        "rect": [
+          4377.5,
+          8185.4,
+          7622.5,
+          8210.4
+        ]
+      },
+      {
+        "id": "closure-88",
+        "kind": "steel-side-grouted-closure",
+        "rect": [
+          4377.5,
+          11539.6,
+          7622.5,
+          11564.6
+        ]
+      }
+    ],
+    "zMm": [
+      3470,
+      3670
+    ]
+  },
+  "geometry": {
+    "arches": [
+      {
+        "id": "south-window-0",
+        "wall": "outer-south",
+        "centre": 2100,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "south-window-1",
+        "wall": "outer-south",
+        "centre": 3900,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 800,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "south-window-2",
+        "wall": "outer-south",
+        "centre": 6000,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "south-window-3",
+        "wall": "outer-south",
+        "centre": 8100,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 800,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "south-window-4",
+        "wall": "outer-south",
+        "centre": 9900,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "east-window-0",
+        "wall": "outer-east",
+        "centre": 2100,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "east-window-1",
+        "wall": "outer-east",
+        "centre": 4600,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 800,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "east-window-2",
+        "wall": "outer-east",
+        "centre": 7400,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "fixedTransomTopBand": 490,
+        "openingLeafHeadMaximum": 2285,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted.",
+        "operation": "One southern outward rectangular manual leaf at 35 degrees with fixed northern glazing",
+        "operatingTierLocalZ": [
+          1250,
+          2285
+        ],
+        "selectedPurge": {
+          "room": "principalBath",
+          "level": "FIRST",
+          "opening": "east-window-2",
+          "wall": "east",
+          "body": [
+            11242.5,
+            7100
+          ],
+          "hands": [
+            -1
+          ],
+          "head": 2285,
+          "clearWH": [
+            350,
+            875
+          ],
+          "centre": 7400,
+          "roomAreaM2": 4.064195000000001,
+          "operatingTierLocalZ": [
+            1250,
+            2285
+          ],
+          "fixedLowerGlassToLocalZ": 1175,
+          "guardTopMaximumLocalZ": 1100,
+          "fixedCentrePost": {
+            "widthMM": 50,
+            "normalMM": [
+              301.5,
+              429.5
+            ]
+          },
+          "hingeHalfSpacingMM": 425,
+          "leaves": [
+            {
+              "hand": -1,
+              "hinge": [
+                11698.5,
+                6975,
+                4700
+              ],
+              "completeWHDepth": [
+                370,
+                1035,
+                128
+              ],
+              "maximumMassKG": 25,
+              "frames": [
+                {
+                  "angle": 0,
+                  "plan": [
+                    [
+                      11698.5,
+                      6975
+                    ],
+                    [
+                      11698.5,
+                      7345
+                    ],
+                    [
+                      11570.5,
+                      7345
+                    ],
+                    [
+                      11570.5,
+                      6975
+                    ]
+                  ]
+                },
+                {
+                  "angle": 17.5,
+                  "plan": [
+                    [
+                      11698.5,
+                      6975
+                    ],
+                    [
+                      11809.761145816581,
+                      7327.875271776844
+                    ],
+                    [
+                      11687.685376120808,
+                      7366.365614113391
+                    ],
+                    [
+                      11576.424230304227,
+                      7013.490342336547
+                    ]
+                  ]
+                },
+                {
+                  "angle": 35,
+                  "plan": [
+                    [
+                      11698.5,
+                      6975
+                    ],
+                    [
+                      11910.723281449888,
+                      7278.086256386927
+                    ],
+                    [
+                      11805.871819780896,
+                      7351.504040239861
+                    ],
+                    [
+                      11593.648538331008,
+                      7048.417783852934
+                    ]
+                  ]
+                }
+              ],
+              "gripPath": [
+                [
+                  11505.5,
+                  7245,
+                  4820
+                ],
+                [
+                  11595.623194371747,
+                  7290.539796006346,
+                  4820
+                ],
+                [
+                  11695.269293267007,
+                  7306.871304173779,
+                  4820
+                ]
+              ],
+              "maximumSampledReachMM": 498.694063947091,
+              "reachSamplingErrorMM": 0.7240651750283577,
+              "articulatedArm": {
+                "elbow": [
+                  11450,
+                  7310,
+                  4830
+                ],
+                "upperLengthMM": 295.89905373285666,
+                "maximumForearmLengthMM": 245.49300388660797,
+                "capsuleRadiusMM": 40,
+                "maximumCombinedLengthMM": 541.3920576194646,
+                "upperToPostLowerMM": 80.5,
+                "forearmToPostLowerMM": 25,
+                "handToOwnLeafMM": 25,
+                "handToPostLowerMM": 28.112971027790877,
+                "rejected350HandleToPostMM": -39.68612685456077
+              },
+              "stay": {
+                "pivot": [
+                  11784.536465452657,
+                  7097.872806643349,
+                  4640
+                ],
+                "openPeg": [
+                  11505,
+                  7206.773515925867,
+                  4640
+                ],
+                "closedPeg": [
+                  11505,
+                  7354.254770942722,
+                  4640
+                ],
+                "pivotToHoleMM": 300,
+                "completeBarSectionMM": [
+                  20,
+                  5
+                ],
+                "completeVerticalEnvelopeMM": 20,
+                "openLengthMM": 299.99999999999983,
+                "pegReachMM": 421.4875307137044
+              },
+              "scope": "Plain bronze pin-and-peg stay, positive closed catch and three butt hinges. Grip remains controlled through the complete 0–35 degree travel before the stay is seated. The two stay planes are staggered below the moving leaves."
+            }
+          ],
+          "openingAngleMinimumDegrees": 35,
+          "nominalOpeningWH": [
+            350,
+            875
+          ],
+          "nominalOpeningAreaM2": 0.30625,
+          "openingAreaMethod": "England ADF Volume1,2021 Table1.4. A hinged opening of at least30 degrees uses opening area at least floor area/20. The selected stop is35 degrees. This is the nominal opening-area method; finite leaves still occupy part of the aperture plane.",
+          "floorTwentiethM2": 0.20320975000000002,
+          "lowerBoundAreaRatio": 1.5070635144229054,
+          "minimumUnobstructedGlassM2": 0.25245,
+          "bodyRadiusMM": 300,
+          "bodyHeightMM": 2000,
+          "shoulder": [
+            11242.5,
+            7100,
+            4850
+          ],
+          "minimumFurnitureClearance": {
+            "id": "principal-WC",
+            "mm": 25.661929787797817,
+            "verticalGapMM": 0
+          },
+          "bodyToFinishedWallMM": 25,
+          "bodyToAnyMovingLeafMM": 25,
+          "completeLeafToCentrePostMM": 8.484993901893972,
+          "rejected400WideLeafToCentrePostMM": -19.980951949014013,
+          "maximumGripReachMM": 499.4181291221194,
+          "stayVerticalSeparationMM": 15,
+          "upperStayToMovingLeafMM": 15,
+          "operation": "Close the room door where its swing enters the task. Open the positive catches from the standing position. Hold each leaf through its full outward travel, then seat its bronze stay before releasing the grip. Reverse this sequence to close. Keep both stays controlled during handover.",
+          "weather": "Two-stage drained meeting rebates and cill. No inward-opening arched coupled sash or removable guard is inherited. The defined rectangular sash, hinges, catches, stays, seals, glazing and frame require joined wind, rain, cycle and whole-window Uw qualification.",
+          "materials": {
+            "frame": "Mechanically jointed solid timber and retained glass family",
+            "hardware": "Unlacquered bronze hinges, catches, stay bars and pins",
+            "unresolved": [
+              "Glazing edge materials and flexible weather seals",
+              "Lubricants and any coatings or bushings",
+              "Actual hinge, stay and catch fastener constituents"
+            ],
+            "approvedExceptions": 0
+          },
+          "hardwareComparator": "https://croft.co.uk/products/bulb-end-casement-stay",
+          "hardwareBoundary": "The 305 mm Croft family is a dimensional and material comparator. This reference requires 300 mm between the actual pivot and selected peg hole, explicit 20×5 mm bronze bars and the drawn offset mounting lugs. No unmeasured stock pivot spacing or load rating is credited."
+        },
+        "serviceHead": {
+          "level": "FIRST",
+          "wall": "outer-east",
+          "id": "east-window-2",
+          "width": 1000,
+          "along": 7400,
+          "bandBottom": 2360,
+          "border": 75,
+          "holes": [
+            {
+              "id": "principal-bath-exhaust",
+              "radius": 140,
+              "point": [
+                12000,
+                7400,
+                6054
+              ],
+              "frameGap": 25.949999999999818,
+              "faceShape": "circle",
+              "faceWidth": 284,
+              "faceGap": 26
+            },
+            {
+              "id": "principal-bath-condensate",
+              "radius": 20,
+              "point": [
+                12000,
+                7600,
+                6054
+              ],
+              "frameGap": 89.44768892688387,
+              "faceShape": "square",
+              "faceWidth": 60,
+              "faceGap": 83.74192401131853
+            }
+          ],
+          "grossHeadAreaM2": 0.403736079062664,
+          "newOpaque": false,
+          "incrementalOpaqueAreaM2": 0.01,
+          "interHoleWebMM": 40,
+          "betweenWeatherFacesMM": 28,
+          "cowl": "The main cartridge has a round284 outer face and a196-square downturned cowl within it. Its196×60 clear throat is11760mm². A2mm metal telescopic skirt with280mm internal diameter overlaps the278mm fixed receiver45mm. Nominal radial gap1mm, measured minimum0.5mm, with a drained lower exit and separate inner air seal. The insulation and247mm collar pass through the274mm clear receiver.",
+          "room": "principalBath",
+          "lowerGlass": "SOUTH RECTANGULAR LEAF plus fixed remaining glass",
+          "lowGlassHeightMM": 1460,
+          "lowGlassWidthMM": 850,
+          "partitionReturn": null,
+          "lowerGlazedFieldBeforeGlassEdgeDeductionsM2": 1.241,
+          "roomAccess": {
+            "platform": [
+              10675,
+              6725,
+              650,
+              650
+            ],
+            "body": [
+              11000,
+              7050
+            ],
+            "deckZ": 600
+          },
+          "weather": {
+            "metalFace": "316L outer and inner metal faces, mineral insulation and timber frame constituents charged to MAT.",
+            "outerProjectionMaximumMM": 100,
+            "outwardThroatMinimumAreaMM2": 11044.661672776616,
+            "headPanelUpperLapMM": 40,
+            "headPanelSideLapMM": 25,
+            "bottomDripProjectionMM": 30,
+            "drainedOuterJoint": true,
+            "principalTelescopicJoint": {
+              "receiverOD": 278,
+              "skirtOD": 284,
+              "skirtMetal": 2,
+              "nominalRadialGap": 1,
+              "minimumMeasuredRadialGap": 0.5,
+              "axialOverlap": 45,
+              "lowerDrainOpen": true
+            },
+            "innerBoundary": "Separate accessible air seal and insulated sleeve. No water path through mineral insulation or into the frame.",
+            "admission": "Actual joint constituents, pressure, wind-driven rain, thermal bridges and exhaust re-entry remain measured/product/site obligations."
+          },
+          "renewal": {
+            "method": "Fixed opaque head with individually outward-removable service cartridges",
+            "roomAccess": {
+              "platform": [
+                10675,
+                6725,
+                650,
+                650
+              ],
+              "body": [
+                11000,
+                7050
+              ],
+              "deckZ": 600
+            },
+            "roomDeckLocalZ": 600,
+            "kneelingHeightMM": 1380,
+            "bodyRadiusMM": 300,
+            "roomBodyToFurnitureMM": 75.66192978779782,
+            "roomBodyToInstalledDuctMM": 524.2145631204424,
+            "stage": {
+              "alongMM": [
+                6500,
+                8500
+              ],
+              "outwardNormalMM": [
+                250,
+                950
+              ],
+              "deckZ": 4300,
+              "completeTopZ": 6300,
+              "standingBodyRadiusMM": 300,
+              "maximumCombinedWorkerToolsAndPartKG": 300,
+              "guardTubeDiameterMM": 20,
+              "guardCentreNormalsMM": [
+                260,
+                940
+              ],
+              "guardCentreZ": 5400,
+              "feet": [
+                [
+                  6500,
+                  250,
+                  100,
+                  100
+                ],
+                [
+                  6500,
+                  850,
+                  100,
+                  100
+                ],
+                [
+                  8400,
+                  250,
+                  100,
+                  100
+                ],
+                [
+                  8400,
+                  850,
+                  100,
+                  100
+                ]
+              ],
+              "roofLowerCarrierZ": 6375,
+              "roofMovementBodyAndSettingMM": 48,
+              "roofVerticalReserveMM": 27,
+              "roofLeaderInboardFaceMM": 1000,
+              "roofLeaderNormalClearanceMM": 50,
+              "admission": "Use a tied single-width exterior access scaffold and captured cartridge cradle qualified for two workers, complete task load, anchors, the four foot fields, ground bearing, guarding and access. The ground datum and support capacity require site evidence."
+            },
+            "cartridges": [
+              {
+                "id": "principal-bath-exhaust",
+                "wallAxis": [
+                  12000,
+                  7400,
+                  6054
+                ],
+                "completeTubeOD": 247,
+                "formedDiameter": 280,
+                "fixedReceiverMaximumOD": 278,
+                "fixedReceiverMinimumID": 274,
+                "exteriorMovingBodyRoofReserveMM": 125.94999999999982,
+                "movingBodyToInboardGuardMM": 482.9499999999998,
+                "minimumRadialRunningClearanceMM": 13.5,
+                "completeAxialLengthMM": 605,
+                "outwardFallRatio": 0.01,
+                "drawVectorOutwardDown": [
+                  1,
+                  -0.01
+                ],
+                "initial": {
+                  "outwardNormalMM": [
+                    -505,
+                    100
+                  ],
+                  "alongMM": [
+                    7258,
+                    7542
+                  ],
+                  "z": [
+                    5911,
+                    6201.05
+                  ]
+                },
+                "clearanceState": {
+                  "outwardNormalMM": [
+                    145,
+                    750
+                  ],
+                  "alongMM": [
+                    7258,
+                    7542
+                  ],
+                  "z": [
+                    5904.5,
+                    6194.55
+                  ]
+                },
+                "dryRest": {
+                  "outwardNormalMM": [
+                    300,
+                    905
+                  ],
+                  "alongMM": [
+                    7258,
+                    7542
+                  ],
+                  "z": [
+                    5902.95,
+                    6193
+                  ]
+                },
+                "firstOutwardDrawMM": 650,
+                "finalOutwardDrawMM": 805,
+                "retainedOuterFaceMaximumOutwardMM": 100,
+                "after650InnerTipToRetainedFaceMM": 45,
+                "dryRestNormalMM": [
+                  275,
+                  930
+                ],
+                "dryRestAlongMM": [
+                  7233,
+                  7567
+                ],
+                "maximumCompleteMassKG": 20,
+                "roomRelease": {
+                  "body": [
+                    11000,
+                    7050
+                  ],
+                  "shoulder": [
+                    11000,
+                    7050,
+                    5100
+                  ],
+                  "hand": [
+                    11350,
+                    7300,
+                    5500
+                  ],
+                  "target": [
+                    11495,
+                    7400,
+                    5935.55
+                  ],
+                  "handReachMM": 587.3670062235365,
+                  "steelSocketExtensionMaximumMM": 500,
+                  "requiredExtensionMM": 469.81783969960117,
+                  "armToInstalledDuctMinimumMM": 405.8231394527087
+                },
+                "exterior": {
+                  "frontBody": [
+                    7400,
+                    600
+                  ],
+                  "sideBodies": [
+                    [
+                      6928,
+                      600
+                    ],
+                    [
+                      7872,
+                      600
+                    ]
+                  ],
+                  "bodyToCompleteMovingPartMM": 30,
+                  "sideHandAlongOffsetMM": 207,
+                  "sideHandOutwardMM": 600,
+                  "sideHandZ": 6054,
+                  "sideHandReachMM": 403.28773846969364,
+                  "sideToolMaximumMM": 400,
+                  "sideToolRequiredMM": 368.6109059699672,
+                  "frontHand": [
+                    7400,
+                    250,
+                    6004
+                  ],
+                  "frontHandReachMM": 432.4534657046929,
+                  "frontToolMaximumMM": 300,
+                  "frontToolRequiredMM": 232.80893453645632,
+                  "operation": "Capture the cartridge before releasing its face fasteners with the recorded tool. Both workers take the two side stations before any outward travel. A captive hand drive draws 650 mm, then a further 155 mm into the dry cradle. Each worker services the near half using the recorded hand and tool envelope. No crossing of the occupied draw lane is credited."
+                },
+                "temporaryBlank": {
+                  "normalMM": [
+                    458,
+                    478
+                  ],
+                  "maximumOD": 278,
+                  "retainedRoomDuctStartsNormalMM": 505,
+                  "gapToRoomDuctMM": 27,
+                  "minimumRoomFaceClearanceMM": 25.5,
+                  "verticalGuideTravelMM": 400,
+                  "guideMaximumAlongBeyondRadiusMM": 8,
+                  "maximumMassKG": 3,
+                  "guideNormalMM": [
+                    458,
+                    478
+                  ],
+                  "controlTarget": [
+                    11495,
+                    7400,
+                    5604
+                  ],
+                  "controlToolRequiredMM": 204.55072720476946,
+                  "controlToolMaximumMM": 500,
+                  "operation": "A captured room-side blank rises in the47mm axial gap between the fixed receiver end at458 and the retained duct at505. Its20mm body leaves27mm to the duct. Close it only after the complete cartridge has cleared. The fixed receiver falls outward and drains incidental rain back outside. Keep the inner duct separately capped."
+                },
+                "weatherClosure": "The temporary blank remains supported on its guide and fixed receiver. Isolate and close the room until the cartridge, water boundary and air/drain tests are restored. Temporary wind-driven-rain performance is an explicit qualification duty.",
+                "renewal": "The opaque window head and its lower glass stay fixed during cartridge renewal. Whole-head renewal uses the window assembly exterior replacement operation and requires independent glazing/frame support."
+              },
+              {
+                "id": "principal-bath-condensate",
+                "wallAxis": [
+                  12000,
+                  7600,
+                  6054
+                ],
+                "completeTubeOD": 28,
+                "formedDiameter": 40,
+                "fixedReceiverMaximumOD": 38,
+                "fixedReceiverMinimumID": 34,
+                "exteriorMovingBodyRoofReserveMM": 237.94999999999982,
+                "movingBodyToInboardGuardMM": 594.9499999999998,
+                "minimumRadialRunningClearanceMM": 3,
+                "completeAxialLengthMM": 605,
+                "outwardFallRatio": 0.01,
+                "drawVectorOutwardDown": [
+                  1,
+                  -0.01
+                ],
+                "initial": {
+                  "outwardNormalMM": [
+                    -505,
+                    100
+                  ],
+                  "alongMM": [
+                    7570,
+                    7630
+                  ],
+                  "z": [
+                    6023,
+                    6089.05
+                  ]
+                },
+                "clearanceState": {
+                  "outwardNormalMM": [
+                    145,
+                    750
+                  ],
+                  "alongMM": [
+                    7570,
+                    7630
+                  ],
+                  "z": [
+                    6016.5,
+                    6082.55
+                  ]
+                },
+                "dryRest": {
+                  "outwardNormalMM": [
+                    300,
+                    905
+                  ],
+                  "alongMM": [
+                    7570,
+                    7630
+                  ],
+                  "z": [
+                    6014.95,
+                    6081
+                  ]
+                },
+                "firstOutwardDrawMM": 650,
+                "finalOutwardDrawMM": 805,
+                "retainedOuterFaceMaximumOutwardMM": 100,
+                "after650InnerTipToRetainedFaceMM": 45,
+                "dryRestNormalMM": [
+                  275,
+                  930
+                ],
+                "dryRestAlongMM": [
+                  7545,
+                  7655
+                ],
+                "maximumCompleteMassKG": 3,
+                "roomRelease": {
+                  "body": [
+                    11000,
+                    7050
+                  ],
+                  "shoulder": [
+                    11000,
+                    7050,
+                    5100
+                  ],
+                  "hand": [
+                    11250,
+                    7450,
+                    5450
+                  ],
+                  "target": [
+                    11495,
+                    7600,
+                    6045.05
+                  ],
+                  "handReachMM": 587.3670062235365,
+                  "steelSocketExtensionMaximumMM": 700,
+                  "requiredExtensionMM": 660.7643320428245,
+                  "armToInstalledDuctMinimumMM": 450.30091438511226
+                },
+                "exterior": {
+                  "frontBody": [
+                    7600,
+                    600
+                  ],
+                  "sideBodies": [
+                    [
+                      7240,
+                      600
+                    ],
+                    [
+                      7960,
+                      600
+                    ]
+                  ],
+                  "bodyToCompleteMovingPartMM": 30,
+                  "sideHandAlongOffsetMM": 95,
+                  "sideHandOutwardMM": 600,
+                  "sideHandZ": 6054,
+                  "sideHandReachMM": 403.28773846969364,
+                  "sideToolMaximumMM": 400,
+                  "sideToolRequiredMM": 319.4526568992658,
+                  "frontHand": [
+                    7600,
+                    250,
+                    6004
+                  ],
+                  "frontHandReachMM": 432.4534657046929,
+                  "frontToolMaximumMM": 300,
+                  "frontToolRequiredMM": 161.86414056238644,
+                  "operation": "Capture the cartridge before releasing its face fasteners with the recorded tool. Both workers take the two side stations before any outward travel. A captive hand drive draws 650 mm, then a further 155 mm into the dry cradle. Each worker services the near half using the recorded hand and tool envelope. No crossing of the occupied draw lane is credited."
+                },
+                "temporaryBlank": {
+                  "normalMM": [
+                    458,
+                    478
+                  ],
+                  "maximumOD": 38,
+                  "retainedRoomDuctStartsNormalMM": 505,
+                  "gapToRoomDuctMM": 27,
+                  "minimumRoomFaceClearanceMM": 25.5,
+                  "verticalGuideTravelMM": 400,
+                  "guideMaximumAlongBeyondRadiusMM": 8,
+                  "maximumMassKG": 0.5,
+                  "guideNormalMM": [
+                    458,
+                    478
+                  ],
+                  "controlTarget": [
+                    11495,
+                    7600,
+                    5604
+                  ],
+                  "controlToolRequiredMM": 325.9463145979718,
+                  "controlToolMaximumMM": 500,
+                  "operation": "A captured room-side blank rises in the47mm axial gap between the fixed receiver end at458 and the retained duct at505. Its20mm body leaves27mm to the duct. Close it only after the complete cartridge has cleared. The fixed receiver falls outward and drains incidental rain back outside. Keep the inner duct separately capped."
+                },
+                "weatherClosure": "The temporary blank remains supported on its guide and fixed receiver. Isolate and close the room until the cartridge, water boundary and air/drain tests are restored. Temporary wind-driven-rain performance is an explicit qualification duty.",
+                "renewal": "The opaque window head and its lower glass stay fixed during cartridge renewal. Whole-head renewal uses the window assembly exterior replacement operation and requires independent glazing/frame support."
+              }
+            ],
+            "sequence": [
+              "Isolate the local fan or cooker, close the room and erect the qualified exterior stage. Support the retained inner duct and each complete cartridge independently.",
+              "Kneel on the room platform. Release and remove both halves of the actual flat radial collar with the recorded socket extension into the supported tray. Withdraw the tool. The exterior cradle already carries the cartridge.",
+              "Release the outer fixings from the front stance, then occupy the two side stances. Draw one cartridge 650 mm and continue to805mm into its supported dry cradle.",
+              "Install the separate temporary weather blank and retain the room-side cap. Clean or exchange that cartridge and restore it before beginning the next port. Two removed cartridges never share one rest.",
+              "Restore the collar, independent gravity drain, insulation and complete weather/air boundary. Prove fall, flow, cleanability and sealing before enabling the local service."
+            ],
+            "rejectedInteriorRig": {
+              "partOverlap": "The first tube and later elbow occupied intersecting receiver volumes before any clearing step.",
+              "supportIntersection": "The proposed panel-only lowering crossed its solid support carriage.",
+              "decision": "Delete the removable inner cassette and its interior draw/lowering rig. Retain the fixed head and replace individual cartridges from outside."
+            },
+            "cleanout": "The removable cowl and full cartridge expose the complete clear passage from outside. Clean the retained duct from this end and its separate fan or hood end. Retain access at every bend and a removable grease trap where the actual appliance requires it. The installed cleanability and weather tests remain admission conditions."
+          }
+        }
+      },
+      {
+        "id": "east-window-3",
+        "wall": "outer-east",
+        "centre": 9900,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "west-window-0",
+        "wall": "outer-west",
+        "centre": 2100,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "west-window-1",
+        "wall": "outer-west",
+        "centre": 4600,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "west-window-2",
+        "wall": "outer-west",
+        "centre": 7400,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 1,
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "west-window-3",
+        "wall": "outer-west",
+        "centre": 9900,
+        "width": 1000,
+        "kind": "window",
+        "swing": "left",
+        "hinge": "low",
+        "leaves": 0,
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted.",
+        "operation": "FIXED lower glazing and fixed service head with exterior cartridges",
+        "openingLeafHeadMaximum": null,
+        "fixedTransomTopBand": 650,
+        "serviceHead": {
+          "level": "FIRST",
+          "wall": "outer-west",
+          "id": "west-window-3",
+          "width": 1000,
+          "along": 9900,
+          "bandBottom": 2200,
+          "border": 75,
+          "holes": [
+            {
+              "id": "rear-bath-exhaust",
+              "radius": 140,
+              "point": [
+                0,
+                9900,
+                5950
+              ],
+              "frameGap": 85,
+              "faceShape": "square",
+              "faceWidth": 360,
+              "faceGap": 45
+            },
+            {
+              "id": "rear-bath-condensate",
+              "radius": 20,
+              "point": [
+                0,
+                10145,
+                5950
+              ],
+              "frameGap": 144.60483085508122,
+              "faceShape": "square",
+              "faceWidth": 60,
+              "faceGap": 122.24895668994606
+            }
+          ],
+          "grossHeadAreaM2": 0.563736079062664,
+          "interHoleWebMM": 85,
+          "betweenWeatherFacesMM": 35,
+          "newOpaque": true,
+          "room": "rearBath",
+          "lowerGlass": "FIXED",
+          "lowGlassHeightMM": 1200,
+          "lowGlassWidthMM": 850,
+          "partitionReturn": null,
+          "lowerGlazedFieldBeforeGlassEdgeDeductionsM2": 1.02,
+          "roomAccess": {
+            "platform": [
+              640,
+              9575,
+              650,
+              650
+            ],
+            "body": [
+              965,
+              9900
+            ]
+          },
+          "weather": {
+            "metalFace": "316L outer and inner metal faces, mineral insulation and timber frame constituents charged to MAT.",
+            "outerProjectionMaximumMM": 100,
+            "outwardThroatMinimumAreaMM2": 11044.661672776616,
+            "headPanelUpperLapMM": 40,
+            "headPanelSideLapMM": 25,
+            "bottomDripProjectionMM": 30,
+            "drainedOuterJoint": true,
+            "principalTelescopicJoint": null,
+            "innerBoundary": "Separate accessible air seal and insulated sleeve. No water path through mineral insulation or into the frame.",
+            "admission": "Actual joint constituents, pressure, wind-driven rain, thermal bridges and exhaust re-entry remain measured/product/site obligations."
+          },
+          "renewal": {
+            "method": "Fixed opaque head with individually outward-removable service cartridges",
+            "roomAccess": {
+              "platform": [
+                640,
+                9575,
+                650,
+                650
+              ],
+              "body": [
+                965,
+                9900
+              ]
+            },
+            "roomDeckLocalZ": 900,
+            "kneelingHeightMM": 1380,
+            "bodyRadiusMM": 300,
+            "roomBodyToFurnitureMM": 35.5,
+            "roomBodyToInstalledDuctMM": 103.13866834968996,
+            "stage": {
+              "alongMM": [
+                9000,
+                11045
+              ],
+              "outwardNormalMM": [
+                250,
+                950
+              ],
+              "deckZ": 4300,
+              "completeTopZ": 6300,
+              "standingBodyRadiusMM": 300,
+              "maximumCombinedWorkerToolsAndPartKG": 300,
+              "guardTubeDiameterMM": 20,
+              "guardCentreNormalsMM": [
+                260,
+                940
+              ],
+              "guardCentreZ": 5400,
+              "feet": [
+                [
+                  9000,
+                  250,
+                  100,
+                  100
+                ],
+                [
+                  9000,
+                  850,
+                  100,
+                  100
+                ],
+                [
+                  10945,
+                  250,
+                  100,
+                  100
+                ],
+                [
+                  10945,
+                  850,
+                  100,
+                  100
+                ]
+              ],
+              "roofLowerCarrierZ": 6375,
+              "roofMovementBodyAndSettingMM": 48,
+              "roofVerticalReserveMM": 27,
+              "roofLeaderInboardFaceMM": 1000,
+              "roofLeaderNormalClearanceMM": 50,
+              "admission": "Use a tied single-width exterior access scaffold and captured cartridge cradle qualified for two workers, complete task load, anchors, the four foot fields, ground bearing, guarding and access. The ground datum and support capacity require site evidence."
+            },
+            "cartridges": [
+              {
+                "id": "rear-bath-exhaust",
+                "wallAxis": [
+                  0,
+                  9900,
+                  5950
+                ],
+                "completeTubeOD": 247,
+                "formedDiameter": 280,
+                "fixedReceiverMaximumOD": 278,
+                "fixedReceiverMinimumID": 274,
+                "exteriorMovingBodyRoofReserveMM": 191.94999999999982,
+                "movingBodyToInboardGuardMM": 340.9499999999998,
+                "minimumRadialRunningClearanceMM": 13.5,
+                "completeAxialLengthMM": 605,
+                "outwardFallRatio": 0.01,
+                "drawVectorOutwardDown": [
+                  1,
+                  -0.01
+                ],
+                "initial": {
+                  "outwardNormalMM": [
+                    -505,
+                    100
+                  ],
+                  "alongMM": [
+                    9720,
+                    10080
+                  ],
+                  "z": [
+                    5769,
+                    6135.05
+                  ]
+                },
+                "clearanceState": {
+                  "outwardNormalMM": [
+                    145,
+                    750
+                  ],
+                  "alongMM": [
+                    9720,
+                    10080
+                  ],
+                  "z": [
+                    5762.5,
+                    6128.55
+                  ]
+                },
+                "dryRest": {
+                  "outwardNormalMM": [
+                    300,
+                    905
+                  ],
+                  "alongMM": [
+                    9720,
+                    10080
+                  ],
+                  "z": [
+                    5760.95,
+                    6127
+                  ]
+                },
+                "firstOutwardDrawMM": 650,
+                "finalOutwardDrawMM": 805,
+                "retainedOuterFaceMaximumOutwardMM": 100,
+                "after650InnerTipToRetainedFaceMM": 45,
+                "dryRestNormalMM": [
+                  275,
+                  930
+                ],
+                "dryRestAlongMM": [
+                  9695,
+                  10105
+                ],
+                "maximumCompleteMassKG": 20,
+                "roomRelease": {
+                  "body": [
+                    965,
+                    9900
+                  ],
+                  "shoulder": [
+                    965,
+                    9900,
+                    5400
+                  ],
+                  "hand": [
+                    615,
+                    9900,
+                    5610
+                  ],
+                  "target": [
+                    505,
+                    9900,
+                    5831.55
+                  ],
+                  "handReachMM": 408.166632639171,
+                  "steelSocketExtensionMaximumMM": 400,
+                  "requiredExtensionMM": 247.35481094977735,
+                  "armToInstalledDuctMinimumMM": 182.6326937979543
+                },
+                "exterior": {
+                  "frontBody": [
+                    9900,
+                    600
+                  ],
+                  "sideBodies": [
+                    [
+                      9390,
+                      600
+                    ],
+                    [
+                      10410,
+                      600
+                    ]
+                  ],
+                  "bodyToCompleteMovingPartMM": 30,
+                  "sideHandAlongOffsetMM": 245,
+                  "sideHandOutwardMM": 600,
+                  "sideHandZ": 5950,
+                  "sideHandReachMM": 332.0015060206806,
+                  "sideToolMaximumMM": 400,
+                  "sideToolRequiredMM": 391.21605284037105,
+                  "frontHand": [
+                    9900,
+                    250,
+                    5900
+                  ],
+                  "frontHandReachMM": 380.7886552931954,
+                  "frontToolMaximumMM": 300,
+                  "frontToolRequiredMM": 232.80893453645632,
+                  "operation": "Capture the cartridge before releasing its face fasteners with the recorded tool. Both workers take the two side stations before any outward travel. A captive hand drive draws 650 mm, then a further 155 mm into the dry cradle. Each worker services the near half using the recorded hand and tool envelope. No crossing of the occupied draw lane is credited."
+                },
+                "temporaryBlank": {
+                  "normalMM": [
+                    458,
+                    478
+                  ],
+                  "maximumOD": 278,
+                  "retainedRoomDuctStartsNormalMM": 505,
+                  "gapToRoomDuctMM": 27,
+                  "minimumRoomFaceClearanceMM": 25.5,
+                  "verticalGuideTravelMM": 400,
+                  "guideMaximumAlongBeyondRadiusMM": 8,
+                  "maximumMassKG": 3,
+                  "guideNormalMM": [
+                    458,
+                    478
+                  ],
+                  "controlTarget": [
+                    505,
+                    9900,
+                    5500
+                  ],
+                  "controlToolRequiredMM": 155.56349186104046,
+                  "controlToolMaximumMM": 500,
+                  "operation": "A captured room-side blank rises in the47mm axial gap between the fixed receiver end at458 and the retained duct at505. Its20mm body leaves27mm to the duct. Close it only after the complete cartridge has cleared. The fixed receiver falls outward and drains incidental rain back outside. Keep the inner duct separately capped."
+                },
+                "weatherClosure": "The temporary blank remains supported on its guide and fixed receiver. Isolate and close the room until the cartridge, water boundary and air/drain tests are restored. Temporary wind-driven-rain performance is an explicit qualification duty.",
+                "renewal": "The opaque window head and its lower glass stay fixed during cartridge renewal. Whole-head renewal uses the window assembly exterior replacement operation and requires independent glazing/frame support."
+              },
+              {
+                "id": "rear-bath-condensate",
+                "wallAxis": [
+                  0,
+                  10145,
+                  5950
+                ],
+                "completeTubeOD": 28,
+                "formedDiameter": 40,
+                "fixedReceiverMaximumOD": 38,
+                "fixedReceiverMinimumID": 34,
+                "exteriorMovingBodyRoofReserveMM": 341.9499999999998,
+                "movingBodyToInboardGuardMM": 490.9499999999998,
+                "minimumRadialRunningClearanceMM": 3,
+                "completeAxialLengthMM": 605,
+                "outwardFallRatio": 0.01,
+                "drawVectorOutwardDown": [
+                  1,
+                  -0.01
+                ],
+                "initial": {
+                  "outwardNormalMM": [
+                    -505,
+                    100
+                  ],
+                  "alongMM": [
+                    10115,
+                    10175
+                  ],
+                  "z": [
+                    5919,
+                    5985.05
+                  ]
+                },
+                "clearanceState": {
+                  "outwardNormalMM": [
+                    145,
+                    750
+                  ],
+                  "alongMM": [
+                    10115,
+                    10175
+                  ],
+                  "z": [
+                    5912.5,
+                    5978.55
+                  ]
+                },
+                "dryRest": {
+                  "outwardNormalMM": [
+                    300,
+                    905
+                  ],
+                  "alongMM": [
+                    10115,
+                    10175
+                  ],
+                  "z": [
+                    5910.95,
+                    5977
+                  ]
+                },
+                "firstOutwardDrawMM": 650,
+                "finalOutwardDrawMM": 805,
+                "retainedOuterFaceMaximumOutwardMM": 100,
+                "after650InnerTipToRetainedFaceMM": 45,
+                "dryRestNormalMM": [
+                  275,
+                  930
+                ],
+                "dryRestAlongMM": [
+                  10090,
+                  10200
+                ],
+                "maximumCompleteMassKG": 3,
+                "roomRelease": {
+                  "body": [
+                    965,
+                    9900
+                  ],
+                  "shoulder": [
+                    965,
+                    9900,
+                    5400
+                  ],
+                  "hand": [
+                    615,
+                    10145,
+                    5610
+                  ],
+                  "target": [
+                    505,
+                    10145,
+                    5941.05
+                  ],
+                  "handReachMM": 476.0514678057405,
+                  "steelSocketExtensionMaximumMM": 400,
+                  "requiredExtensionMM": 348.846818102158,
+                  "armToInstalledDuctMinimumMM": 260.5670250276817
+                },
+                "exterior": {
+                  "frontBody": [
+                    10145,
+                    600
+                  ],
+                  "sideBodies": [
+                    [
+                      9785,
+                      600
+                    ],
+                    [
+                      10505,
+                      600
+                    ]
+                  ],
+                  "bodyToCompleteMovingPartMM": 30,
+                  "sideHandAlongOffsetMM": 95,
+                  "sideHandOutwardMM": 600,
+                  "sideHandZ": 5950,
+                  "sideHandReachMM": 332.0015060206806,
+                  "sideToolMaximumMM": 400,
+                  "sideToolRequiredMM": 319.4526568992658,
+                  "frontHand": [
+                    10145,
+                    250,
+                    5900
+                  ],
+                  "frontHandReachMM": 380.7886552931954,
+                  "frontToolMaximumMM": 300,
+                  "frontToolRequiredMM": 161.86414056238644,
+                  "operation": "Capture the cartridge before releasing its face fasteners with the recorded tool. Both workers take the two side stations before any outward travel. A captive hand drive draws 650 mm, then a further 155 mm into the dry cradle. Each worker services the near half using the recorded hand and tool envelope. No crossing of the occupied draw lane is credited."
+                },
+                "temporaryBlank": {
+                  "normalMM": [
+                    458,
+                    478
+                  ],
+                  "maximumOD": 38,
+                  "retainedRoomDuctStartsNormalMM": 505,
+                  "gapToRoomDuctMM": 27,
+                  "minimumRoomFaceClearanceMM": 25.5,
+                  "verticalGuideTravelMM": 400,
+                  "guideMaximumAlongBeyondRadiusMM": 8,
+                  "maximumMassKG": 0.5,
+                  "guideNormalMM": [
+                    458,
+                    478
+                  ],
+                  "controlTarget": [
+                    505,
+                    10145,
+                    5500
+                  ],
+                  "controlToolRequiredMM": 155.56349186104046,
+                  "controlToolMaximumMM": 500,
+                  "operation": "A captured room-side blank rises in the47mm axial gap between the fixed receiver end at458 and the retained duct at505. Its20mm body leaves27mm to the duct. Close it only after the complete cartridge has cleared. The fixed receiver falls outward and drains incidental rain back outside. Keep the inner duct separately capped."
+                },
+                "weatherClosure": "The temporary blank remains supported on its guide and fixed receiver. Isolate and close the room until the cartridge, water boundary and air/drain tests are restored. Temporary wind-driven-rain performance is an explicit qualification duty.",
+                "renewal": "The opaque window head and its lower glass stay fixed during cartridge renewal. Whole-head renewal uses the window assembly exterior replacement operation and requires independent glazing/frame support."
+              }
+            ],
+            "sequence": [
+              "Isolate the local fan or cooker, close the room and erect the qualified exterior stage. Support the retained inner duct and each complete cartridge independently.",
+              "Kneel on the room platform. Release and remove both halves of the actual flat radial collar with the recorded socket extension into the supported tray. Withdraw the tool. The exterior cradle already carries the cartridge.",
+              "Release the outer fixings from the front stance, then occupy the two side stances. Draw one cartridge 650 mm and continue to805mm into its supported dry cradle.",
+              "Install the separate temporary weather blank and retain the room-side cap. Clean or exchange that cartridge and restore it before beginning the next port. Two removed cartridges never share one rest.",
+              "Restore the collar, independent gravity drain, insulation and complete weather/air boundary. Prove fall, flow, cleanability and sealing before enabling the local service."
+            ],
+            "rejectedInteriorRig": {
+              "partOverlap": "The first tube and later elbow occupied intersecting receiver volumes before any clearing step.",
+              "supportIntersection": "The proposed panel-only lowering crossed its solid support carriage.",
+              "decision": "Delete the removable inner cassette and its interior draw/lowering rig. Retain the fixed head and replace individual cartridges from outside."
+            },
+            "cleanout": "The removable cowl and full cartridge expose the complete clear passage from outside. Clean the retained duct from this end and its separate fan or hood end. Retain access at every bend and a removable grease trap where the actual appliance requires it. The installed cleanability and weather tests remain admission conditions."
+          }
+        }
+      },
+      {
+        "id": "north-window-0",
+        "wall": "outer-north",
+        "centre": 2100,
+        "width": 1000,
+        "kind": "window",
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 800,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted.",
+        "operation": "Paired outward rectangular manual purge leaves at 35 degrees",
+        "leaves": 2,
+        "operatingTierLocalZ": [
+          1250,
+          2410
+        ],
+        "openingLeafHeadMaximum": 2410,
+        "selectedPurge": {
+          "room": "rearBath",
+          "level": "FIRST",
+          "opening": "north-window-0",
+          "wall": "north",
+          "body": [
+            2100,
+            11245.5
+          ],
+          "centre": 2100,
+          "roomAreaM2": 6.721614000000001,
+          "operatingTierLocalZ": [
+            1250,
+            2410
+          ],
+          "fixedLowerGlassToLocalZ": 1175,
+          "guardTopMaximumLocalZ": 1100,
+          "fixedCentrePost": {
+            "widthMM": 50,
+            "normalMM": [
+              301.5,
+              429.5
+            ]
+          },
+          "hingeHalfSpacingMM": 425,
+          "leaves": [
+            {
+              "hand": -1,
+              "hinge": [
+                1675,
+                11698.5,
+                4700
+              ],
+              "completeWHDepth": [
+                370,
+                1160,
+                128
+              ],
+              "maximumMassKG": 25,
+              "frames": [
+                {
+                  "angle": 0,
+                  "plan": [
+                    [
+                      1675,
+                      11698.5
+                    ],
+                    [
+                      2045,
+                      11698.5
+                    ],
+                    [
+                      2045,
+                      11570.5
+                    ],
+                    [
+                      1675,
+                      11570.5
+                    ]
+                  ]
+                },
+                {
+                  "angle": 17.5,
+                  "plan": [
+                    [
+                      1675,
+                      11698.5
+                    ],
+                    [
+                      2027.8752717768439,
+                      11809.761145816581
+                    ],
+                    [
+                      2066.365614113391,
+                      11687.685376120808
+                    ],
+                    [
+                      1713.490342336547,
+                      11576.424230304227
+                    ]
+                  ]
+                },
+                {
+                  "angle": 35,
+                  "plan": [
+                    [
+                      1675,
+                      11698.5
+                    ],
+                    [
+                      1978.0862563869268,
+                      11910.723281449888
+                    ],
+                    [
+                      2051.504040239861,
+                      11805.871819780896
+                    ],
+                    [
+                      1748.417783852934,
+                      11593.648538331008
+                    ]
+                  ]
+                }
+              ],
+              "gripPath": [
+                [
+                  1945,
+                  11505.5,
+                  4820
+                ],
+                [
+                  1990.539796006346,
+                  11595.623194371747,
+                  4820
+                ],
+                [
+                  2006.8713041737797,
+                  11695.269293267007,
+                  4820
+                ]
+              ],
+              "maximumSampledReachMM": 460.28835652468507,
+              "reachSamplingErrorMM": 0.7240651750283577,
+              "articulatedArm": {
+                "elbow": [
+                  2010,
+                  11450,
+                  4830
+                ],
+                "upperLengthMM": 224.32175552094807,
+                "maximumForearmLengthMM": 245.49300388660797,
+                "capsuleRadiusMM": 40,
+                "maximumCombinedLengthMM": 469.81475940755604,
+                "upperToPostLowerMM": 80.5,
+                "forearmToPostLowerMM": 25,
+                "handToOwnLeafMM": 25,
+                "handToPostLowerMM": 28.112971027790877,
+                "rejected350HandleToPostMM": -39.68612685456077
+              },
+              "stay": {
+                "pivot": [
+                  1797.8728066433487,
+                  11784.536465452657,
+                  4640
+                ],
+                "openPeg": [
+                  1906.773515925867,
+                  11505,
+                  4640
+                ],
+                "closedPeg": [
+                  2054.254770942722,
+                  11505,
+                  4640
+                ],
+                "pivotToHoleMM": 300,
+                "completeBarSectionMM": [
+                  20,
+                  5
+                ],
+                "completeVerticalEnvelopeMM": 20,
+                "openLengthMM": 299.9999999999998,
+                "pegReachMM": 385.7158593416288
+              },
+              "scope": "Plain bronze pin-and-peg stay, positive closed catch and three butt hinges. Grip remains controlled through the complete 0–35 degree travel before the stay is seated. The two stay planes are staggered below the moving leaves."
+            },
+            {
+              "hand": 1,
+              "hinge": [
+                2525,
+                11698.5,
+                4700
+              ],
+              "completeWHDepth": [
+                370,
+                1160,
+                128
+              ],
+              "maximumMassKG": 25,
+              "frames": [
+                {
+                  "angle": 0,
+                  "plan": [
+                    [
+                      2525,
+                      11698.5
+                    ],
+                    [
+                      2155,
+                      11698.5
+                    ],
+                    [
+                      2155,
+                      11570.5
+                    ],
+                    [
+                      2525,
+                      11570.5
+                    ]
+                  ]
+                },
+                {
+                  "angle": 17.5,
+                  "plan": [
+                    [
+                      2525,
+                      11698.5
+                    ],
+                    [
+                      2172.124728223156,
+                      11809.761145816581
+                    ],
+                    [
+                      2133.634385886609,
+                      11687.685376120808
+                    ],
+                    [
+                      2486.5096576634533,
+                      11576.424230304227
+                    ]
+                  ]
+                },
+                {
+                  "angle": 35,
+                  "plan": [
+                    [
+                      2525,
+                      11698.5
+                    ],
+                    [
+                      2221.913743613073,
+                      11910.723281449888
+                    ],
+                    [
+                      2148.495959760139,
+                      11805.871819780896
+                    ],
+                    [
+                      2451.582216147066,
+                      11593.648538331008
+                    ]
+                  ]
+                }
+              ],
+              "gripPath": [
+                [
+                  2255,
+                  11505.5,
+                  4820
+                ],
+                [
+                  2209.460203993654,
+                  11595.623194371747,
+                  4820
+                ],
+                [
+                  2193.1286958262203,
+                  11695.269293267007,
+                  4820
+                ]
+              ],
+              "maximumSampledReachMM": 460.28835652468507,
+              "reachSamplingErrorMM": 0.7240651750283577,
+              "articulatedArm": {
+                "elbow": [
+                  2190,
+                  11450,
+                  4830
+                ],
+                "upperLengthMM": 224.32175552094807,
+                "maximumForearmLengthMM": 245.49300388660797,
+                "capsuleRadiusMM": 40,
+                "maximumCombinedLengthMM": 469.81475940755604,
+                "upperToPostLowerMM": 80.5,
+                "forearmToPostLowerMM": 25,
+                "handToOwnLeafMM": 25,
+                "handToPostLowerMM": 28.112971027790877,
+                "rejected350HandleToPostMM": -39.68612685456077
+              },
+              "stay": {
+                "pivot": [
+                  2402.1271933566513,
+                  11784.536465452657,
+                  4675
+                ],
+                "openPeg": [
+                  2293.226484074133,
+                  11505,
+                  4675
+                ],
+                "closedPeg": [
+                  2145.745229057278,
+                  11505,
+                  4675
+                ],
+                "pivotToHoleMM": 300,
+                "completeBarSectionMM": [
+                  20,
+                  5
+                ],
+                "completeVerticalEnvelopeMM": 20,
+                "openLengthMM": 299.9999999999997,
+                "pegReachMM": 367.83382681266716
+              },
+              "scope": "Plain bronze pin-and-peg stay, positive closed catch and three butt hinges. Grip remains controlled through the complete 0–35 degree travel before the stay is seated. The two stay planes are staggered below the moving leaves."
+            }
+          ],
+          "openingAngleMinimumDegrees": 35,
+          "nominalOpeningWH": [
+            700,
+            1000
+          ],
+          "nominalOpeningAreaM2": 0.7,
+          "openingAreaMethod": "England ADF Volume1,2021 Table1.4. A hinged opening of at least30 degrees uses opening area at least floor area/20. The selected stop is35 degrees. This is the nominal opening-area method; finite leaves still occupy part of the aperture plane.",
+          "floorTwentiethM2": 0.3360807,
+          "lowerBoundAreaRatio": 2.082833081459304,
+          "minimumUnobstructedGlassM2": 0.5724000000000001,
+          "bodyRadiusMM": 300,
+          "bodyHeightMM": 2000,
+          "shoulder": [
+            2100,
+            11245.5,
+            4850
+          ],
+          "minimumFurnitureClearance": {
+            "id": "rear-WC",
+            "mm": 510.5,
+            "verticalGapMM": 0
+          },
+          "bodyToFinishedWallMM": 25,
+          "bodyToAnyMovingLeafMM": 25,
+          "completeLeafToCentrePostMM": 8.484993901893972,
+          "rejected400WideLeafToCentrePostMM": -19.980951949014013,
+          "maximumGripReachMM": 461.01242169971346,
+          "stayVerticalSeparationMM": 15,
+          "upperStayToMovingLeafMM": 15,
+          "operation": "Close the room door where its swing enters the task. Open the positive catches from the standing position. Hold each leaf through its full outward travel, then seat its bronze stay before releasing the grip. Reverse this sequence to close. Keep both stays controlled during handover.",
+          "weather": "Two-stage drained meeting rebates and cill. No inward-opening arched coupled sash or removable guard is inherited. The defined rectangular sash, hinges, catches, stays, seals, glazing and frame require joined wind, rain, cycle and whole-window Uw qualification.",
+          "materials": {
+            "frame": "Mechanically jointed solid timber and retained glass family",
+            "hardware": "Unlacquered bronze hinges, catches, stay bars and pins",
+            "unresolved": [
+              "Glazing edge materials and flexible weather seals",
+              "Lubricants and any coatings or bushings",
+              "Actual hinge, stay and catch fastener constituents"
+            ],
+            "approvedExceptions": 0
+          },
+          "hardwareComparator": "https://croft.co.uk/products/bulb-end-casement-stay",
+          "hardwareBoundary": "The 305 mm Croft family is a dimensional and material comparator. This reference requires 300 mm between the actual pivot and selected peg hole, explicit 20×5 mm bronze bars and the drawn offset mounting lugs. No unmeasured stock pivot spacing or load rating is credited."
+        }
+      },
+      {
+        "id": "north-window-1",
+        "wall": "outer-north",
+        "centre": 3700,
+        "width": 700,
+        "kind": "window",
+        "sill": 950,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 900,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "north-window-3",
+        "wall": "outer-north",
+        "centre": 8300,
+        "width": 700,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "north-window-4",
+        "wall": "outer-north",
+        "centre": 9900,
+        "width": 1000,
+        "kind": "window",
+        "sill": 850,
+        "head": 2850,
+        "spring": 2550,
+        "cillUndersideMinimum": 800,
+        "cillDepthMaximum": 50,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-south-0",
+        "wall": "court-south",
+        "centre": 5150,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-south-1",
+        "wall": "court-south",
+        "centre": 6850,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-north-0",
+        "wall": "court-north",
+        "centre": 5150,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-north-1",
+        "wall": "court-north",
+        "centre": 6700,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-east-0",
+        "wall": "court-east",
+        "centre": 5150,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-east-1",
+        "wall": "court-east",
+        "centre": 6850,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-west-0",
+        "wall": "court-west",
+        "centre": 5150,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      },
+      {
+        "id": "court-west-1",
+        "wall": "court-west",
+        "centre": 6850,
+        "width": 1000,
+        "kind": "window",
+        "sill": 750,
+        "head": 2850,
+        "spring": 2550,
+        "radialRingTrial": 215,
+        "scope": "Actual chosen segmental geometry forjoined support/OAScheck; ring/thrust/frame/capacity not admitted."
+      }
+    ],
+    "roof": {
+      "eavesDatum": 7100,
+      "pitch": 25,
+      "ridgeInset": 2125,
+      "overhang": 200,
+      "normalLayers": [
+        [
+          "primary",
+          80
+        ],
+        [
+          "lowerBoards",
+          24
+        ],
+        [
+          "metalAVCL",
+          1
+        ],
+        [
+          "bareCellularGlass",
+          320
+        ],
+        [
+          "breather",
+          1
+        ],
+        [
+          "ventCounterrail",
+          50
+        ],
+        [
+          "openBoards",
+          24
+        ],
+        [
+          "zinc",
+          0.7
+        ]
+      ],
+      "totalNormal": 500.7,
+      "totalVertical": 552.4613240245196,
+      "rafterCentreAtOuterCore": 6746.721,
+      "tieBounds": [
+        6721.721,
+        6771.721
+      ],
+      "purlinLowest": 6658.45,
+      "protectedCeiling": {
+        "top": 6620,
+        "bottom": 6444,
+        "total": 176,
+        "scope": "Actualprotectedcirculation/stair/entrancevoid only; ordinaryprivateceilings not automatically176."
+      },
+      "purlinToCeilingTop": 38.45,
+      "scope": "One fullrecipe geometry; actual200overhang/reactions, supportjunctions, material/fire/thermal/ROFRWTqualification remainexplicit. No freeatticstorage."
+    },
+    "seats": [
+      {
+        "id": "portal-court/west",
+        "wallId": "loggia-west-weather",
+        "steelContact": [
+          4377.5,
+          7979.6,
+          4541.25,
+          8185.4
+        ],
+        "padRect": [
+          4341.25,
+          7932.5,
+          4541.25,
+          8232.5
+        ],
+        "padZ": [
+          3260,
+          3460
+        ],
+        "axis": [
+          4459.375,
+          8082.5
+        ]
+      },
+      {
+        "id": "portal-court/east",
+        "wallId": "loggia-east-weather",
+        "steelContact": [
+          7458.75,
+          7979.6,
+          7622.5,
+          8185.4
+        ],
+        "padRect": [
+          7458.75,
+          7932.5,
+          7658.75,
+          8232.5
+        ],
+        "padZ": [
+          3260,
+          3460
+        ],
+        "axis": [
+          7540.625,
+          8082.5
+        ]
+      },
+      {
+        "id": "portal-garden/west",
+        "wallId": "loggia-west-weather",
+        "steelContact": [
+          4377.5,
+          11564.6,
+          4541.25,
+          11770.4
+        ],
+        "padRect": [
+          4341.25,
+          11517.5,
+          4541.25,
+          11817.5
+        ],
+        "padZ": [
+          3260,
+          3460
+        ],
+        "axis": [
+          4459.375,
+          11667.5
+        ]
+      },
+      {
+        "id": "portal-garden/east",
+        "wallId": "loggia-east-weather",
+        "steelContact": [
+          7458.75,
+          11564.6,
+          7622.5,
+          11770.4
+        ],
+        "padRect": [
+          7458.75,
+          11517.5,
+          7658.75,
+          11817.5
+        ],
+        "padZ": [
+          3260,
+          3460
+        ],
+        "axis": [
+          7540.625,
+          11667.5
+        ]
+      }
+    ],
+    "steelZ": [
+      3470,
+      3679.6
+    ],
+    "firstFfl": 3800,
+    "groundClear": 3100
+  },
+  "identity": "8af022de665fad125844ec251bb6d8dedec8415bc422c44a4269c8b96cc16adb"
+}

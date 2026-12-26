@@ -1,0 +1,5667 @@
+{
+  "schema": "str-court-east-roof-normal-actions/1",
+  "sourceIdentity": "1bde19395bdac35868f4eb878effc95fc4b66f0d592dcdc603cbcc26c45cf1e2",
+  "candidateIdentity": "655b5c1a0fdad3c40bc0ef79ed0a1733c2283978502e6e69401d4cc7186b4aea",
+  "comparisons": [
+    {
+      "id": "unit-normal-pressure",
+      "pressure": 1,
+      "assignmentHypothesis": "all clipped inner north field to court portal and all clipped outer north field to garden portal; no actual heel split",
+      "fields": [
+        {
+          "faceId": "roof-inner-2-0",
+          "clipXMm": [
+            4459.375,
+            7540.625
+          ],
+          "pressureKnM2": 1,
+          "verticesXYZMm": [
+            [
+              7540.625,
+              9875,
+              8440.903773579372
+            ],
+            [
+              4459.375,
+              9875,
+              8440.903773579372
+            ],
+            [
+              4459.375,
+              7550,
+              7356.738468369001
+            ],
+            [
+              7540.625,
+              7550,
+              7356.738468369001
+            ]
+          ],
+          "areaM2": 7.904495969767387,
+          "areaVectorM2": [
+            0,
+            -3.340584346679456,
+            7.163906249999999
+          ],
+          "normalOutward": [
+            0,
+            -0.4226182617406992,
+            0.9063077870366499
+          ],
+          "planAreaM2": 7.163906249999999,
+          "centroidXYZMm": [
+            5999.999999999999,
+            8712.5,
+            7898.821120974186
+          ],
+          "slopeRiseMm": 1084.1653052103711,
+          "depthYMm": 2325,
+          "transferredAtXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            3.340584346679456,
+            -7.163906249999999
+          ],
+          "momentKnm": [
+            -18.607924969405712,
+            -9.313078125000006,
+            -4.342759650683296
+          ],
+          "wrenchIntegrationResidual": [
+            0,
+            0,
+            0,
+            0,
+            -3.552713678800501e-15,
+            -8.881784197001252e-16
+          ],
+          "normalResultantAligned": true,
+          "actualHeelDistributionAccepted": false
+        },
+        {
+          "faceId": "roof-outer-2-0",
+          "clipXMm": [
+            4459.375,
+            7540.625
+          ],
+          "pressureKnM2": 1,
+          "verticesXYZMm": [
+            [
+              7540.625,
+              12200,
+              7356.738468369001
+            ],
+            [
+              4459.375,
+              12200,
+              7356.738468369001
+            ],
+            [
+              4459.375,
+              9875,
+              8440.903773579372
+            ],
+            [
+              7540.625,
+              9875,
+              8440.903773579372
+            ]
+          ],
+          "areaM2": 7.904495969767387,
+          "areaVectorM2": [
+            0,
+            3.340584346679456,
+            7.163906249999999
+          ],
+          "normalOutward": [
+            0,
+            0.4226182617406992,
+            0.9063077870366499
+          ],
+          "planAreaM2": 7.163906249999999,
+          "centroidXYZMm": [
+            5999.999999999999,
+            11037.5,
+            7898.821120974186
+          ],
+          "slopeRiseMm": 1084.1653052103711,
+          "depthYMm": 2325,
+          "transferredAtXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            -3.340584346679456,
+            -7.163906249999999
+          ],
+          "momentKnm": [
+            18.607924969405712,
+            -9.313078125000006,
+            4.342759650683296
+          ],
+          "wrenchIntegrationResidual": [
+            0,
+            0,
+            0,
+            0,
+            -3.552713678800501e-15,
+            8.881784197001252e-16
+          ],
+          "normalResultantAligned": true,
+          "actualHeelDistributionAccepted": false
+        }
+      ],
+      "integrated": {
+        "id": "unit-normal-pressure",
+        "scope": "paired portal and local grid interface controls + matched G/Q stock budgets; no actual roof/grid input or compatible solved displacement",
+        "control": {
+          "id": "unit-normal-pressure",
+          "kind": "correlated-interface-control",
+          "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+          "gf": 1,
+          "qf": 1,
+          "tieKn": 1,
+          "actions": [
+            {
+              "id": "portal-court",
+              "caseId": "unit-normal-pressure",
+              "atXYZMm": [
+                7300,
+                8082.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                -7.163906249999999
+              ],
+              "momentKnm": [
+                -18.607924969405712,
+                -9.313078125000006,
+                -4.342759650683296
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "caseId": "unit-normal-pressure",
+              "atXYZMm": [
+                7300,
+                11667.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                -7.163906249999999
+              ],
+              "momentKnm": [
+                18.607924969405712,
+                -9.313078125000006,
+                4.342759650683296
+              ]
+            },
+            {
+              "id": "lower-grid",
+              "caseId": "unit-normal-pressure",
+              "atXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "forceKn": [
+                0.1,
+                0.15,
+                -0.25
+              ],
+              "momentKnm": [
+                0.02,
+                -0.01,
+                0.03
+              ]
+            }
+          ],
+          "motion": {
+            "offsetXYMm": [
+              0.1,
+              0.2
+            ],
+            "bodyRiseMm": 0,
+            "rotationRad": [
+              0.001,
+              -0.002
+            ]
+          },
+          "tieMomentKnm": [
+            0.003,
+            0.025
+          ]
+        },
+        "controlIndependence": "T, connector moment and grid action are explicit independent chosen controls in the same scenario, not a response to or sign relationship inferred from roof pressure",
+        "portal": [
+          {
+            "id": "portal-court",
+            "originXYZMm": [
+              4459.375,
+              8082.5,
+              3470
+            ],
+            "seats": [
+              {
+                "id": "portal-court/west",
+                "downKn": 12.720290614466789,
+                "atXYMm": [
+                  4459.375,
+                  8732.412962377017
+                ]
+              },
+              {
+                "id": "portal-court/east",
+                "downKn": 16.98796527130028,
+                "atXYMm": [
+                  7540.625,
+                  8731.86572099646
+                ]
+              }
+            ],
+            "finiteCourtEastContact": {
+              "nonnegativeFiniteWitness": false,
+              "reason": "resultant at/outside finite face",
+              "resistanceAccepted": false
+            },
+            "negativeSeatIds": [],
+            "otherSeatsSignOnly": true,
+            "unresolvedWrenchBeforePlaceholderKnKnm": [
+              0,
+              3.340584346679456,
+              -3.552713678800501e-15,
+              -3.552713678800501e-15,
+              -7.105427357601002e-15,
+              5.146587759103034
+            ],
+            "projectedNormalWrenchKnKnm": [
+              0,
+              0,
+              -29.708255885767066,
+              -19.298484072205408,
+              52.34416799219398,
+              0
+            ],
+            "incomingWrenchKnKnm": [
+              0,
+              3.340584346679456,
+              -29.70825588576707,
+              -19.29848407220541,
+              52.344167992193974,
+              5.146587759103034
+            ],
+            "unresolvedPort": {
+              "id": "portal-court/UNQUALIFIED horizontal+torsion/residual",
+              "atXYZMm": [
+                4459.375,
+                8082.5,
+                3470
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                -3.552713678800501e-15
+              ],
+              "momentKnm": [
+                -3.552713678800501e-15,
+                -7.105427357601002e-15,
+                5.146587759103034
+              ]
+            },
+            "unresolvedPortIsPhysicalExitOrReaction": false,
+            "wrenchResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "zeroTotalProjectionHeld": false,
+            "compressionOnlySeatProjection": false,
+            "compatibleRotationHorizontalTorsionOrOtherSeatContactAccepted": false
+          },
+          {
+            "id": "portal-garden",
+            "originXYZMm": [
+              4459.375,
+              11667.5,
+              3470
+            ],
+            "seats": [
+              {
+                "id": "portal-garden/west",
+                "downKn": 19.75990589583729,
+                "atXYMm": [
+                  4459.375,
+                  11173.374356071641
+                ]
+              },
+              {
+                "id": "portal-garden/east",
+                "downKn": 19.315401540075655,
+                "atXYMm": [
+                  7540.625,
+                  11173.374356071638
+                ]
+              }
+            ],
+            "finiteCourtEastContact": null,
+            "negativeSeatIds": [],
+            "otherSeatsSignOnly": true,
+            "unresolvedWrenchBeforePlaceholderKnKnm": [
+              0,
+              -3.340584346679456,
+              7.105427357601002e-15,
+              3.552713678800501e-14,
+              0,
+              -5.146587759103034
+            ],
+            "projectedNormalWrenchKnKnm": [
+              0,
+              0,
+              -39.07530743591295,
+              19.30811144846914,
+              59.51558099535811,
+              0
+            ],
+            "incomingWrenchKnKnm": [
+              0,
+              -3.340584346679456,
+              -39.07530743591294,
+              19.308111448469177,
+              59.51558099535811,
+              -5.146587759103034
+            ],
+            "unresolvedPort": {
+              "id": "portal-garden/UNQUALIFIED horizontal+torsion/residual",
+              "atXYZMm": [
+                4459.375,
+                11667.5,
+                3470
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                7.105427357601002e-15
+              ],
+              "momentKnm": [
+                3.552713678800501e-14,
+                0,
+                -5.146587759103034
+              ]
+            },
+            "unresolvedPortIsPhysicalExitOrReaction": false,
+            "wrenchResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "zeroTotalProjectionHeld": false,
+            "compressionOnlySeatProjection": true,
+            "compatibleRotationHorizontalTorsionOrOtherSeatContactAccepted": false
+          }
+        ],
+        "floorSeats": [
+          {
+            "id": "P1 loggia east",
+            "downKn": 4.9827342075368435,
+            "atXYMm": [
+              7736.25,
+              8104.019753259144
+            ]
+          },
+          {
+            "id": "P1 service spine",
+            "downKn": 3.0177198471700812,
+            "atXYMm": [
+              9280,
+              8119.6919122702775
+            ]
+          }
+        ],
+        "stemContact": [
+          {
+            "id": "south",
+            "nominal": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7581.486687994794,
+                    7675
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.021387329323643865,
+                  "centroidMm": 7643.828895998265
+                },
+                {
+                  "extentMm": [
+                    8245,
+                    8287.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.023529411764705882,
+                  "maxPerMm": 0.023529411764705882,
+                  "centroidMm": 8266.25
+                }
+              ],
+              "peakMpa": 2.1245415006382773,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "adverse": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7611.486687994794,
+                    7675
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.03148946160823838,
+                  "centroidMm": 7653.828895998265
+                },
+                {
+                  "extentMm": [
+                    8245,
+                    8287.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.023529411764705882,
+                  "maxPerMm": 0.023529411764705882,
+                  "centroidMm": 8266.25
+                }
+              ],
+              "peakMpa": 3.1280515209301503,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "independentCornerSettings": [
+              {
+                "shiftMm": [
+                  -10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7675
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.0033584239465226295,
+                      "maxPerMm": 0.01568919510109642,
+                      "centroidMm": 7633.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8245,
+                        8278.75
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8256.25
+                    }
+                  ],
+                  "peakMpa": 3.9251338798767392,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  -10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7675
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.0033584239465226295,
+                      "maxPerMm": 0.01568919510109642,
+                      "centroidMm": 7633.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8253.75,
+                        8287.5
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8276.25
+                    }
+                  ],
+                  "peakMpa": 3.9251338798767392,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7611.486687994794,
+                        7675
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.03148946160823838,
+                      "centroidMm": 7653.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8245,
+                        8278.75
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8256.25
+                    }
+                  ],
+                  "peakMpa": 7.878055682342601,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7611.486687994794,
+                        7675
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.03148946160823838,
+                      "centroidMm": 7653.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8253.75,
+                        8287.5
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8276.25
+                    }
+                  ],
+                  "peakMpa": 7.878055682342601,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              }
+            ]
+          },
+          {
+            "id": "north",
+            "nominal": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7570,
+                    7610
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.025,
+                  "maxPerMm": 0.025,
+                  "centroidMm": 7590
+                },
+                {
+                  "extentMm": [
+                    8287.5,
+                    8407.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.008333333333333333,
+                  "maxPerMm": 0.008333333333333333,
+                  "centroidMm": 8347.5
+                }
+              ],
+              "peakMpa": 0.3924917948717895,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "adverse": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7580,
+                    7610
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.06666666666666667,
+                  "centroidMm": 7600
+                },
+                {
+                  "extentMm": [
+                    8287.5,
+                    8407.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.008333333333333333,
+                  "maxPerMm": 0.008333333333333333,
+                  "centroidMm": 8347.5
+                }
+              ],
+              "peakMpa": 1.0466447863247719,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "independentCornerSettings": [
+              {
+                "shiftMm": [
+                  -10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7600
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7580
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8337.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  -10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7600
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7580
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8357.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7580,
+                        7610
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7600
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8337.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7580,
+                        7610
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7600
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8357.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              }
+            ]
+          }
+        ],
+        "lowerStockContained": true,
+        "lower": {
+          "originXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "incomingWrenchKnKnm": [
+            0.1,
+            0.15,
+            -27.326459478837123,
+            -13.276619660425027,
+            -13.204501657260007,
+            0.03
+          ],
+          "heads": [
+            {
+              "id": "P30",
+              "downKn": 15.890932293253787,
+              "atXYMm": [
+                7500,
+                8050
+              ]
+            },
+            {
+              "id": "P37-relocated",
+              "downKn": 4.160667097679213,
+              "atXYMm": [
+                8070,
+                8050
+              ]
+            },
+            {
+              "id": "P31",
+              "downKn": 7.274860087904124,
+              "atXYMm": [
+                7500,
+                9875
+              ]
+            }
+          ],
+          "negativeHeadIds": [],
+          "unresolvedWrenchBeforePlaceholderKnKnm": [
+            0.1,
+            0.15,
+            0,
+            0,
+            1.7763568394002505e-15,
+            0.03
+          ],
+          "projectedNormalWrenchKnKnm": [
+            0,
+            0,
+            -27.326459478837123,
+            -13.276619660425027,
+            -13.204501657260009,
+            0
+          ],
+          "unresolvedPort": {
+            "id": "grid UNQUALIFIED horizontal/torsion",
+            "atXYZMm": [
+              8070,
+              8050,
+              -180
+            ],
+            "forceKn": [
+              0.1,
+              0.15,
+              0
+            ],
+            "momentKnm": [
+              0,
+              1.7763568394002505e-15,
+              0.03
+            ]
+          },
+          "unresolvedPortIsPhysicalExitOrReaction": false,
+          "wrenchResidual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "compatibleGridOrSiteResistanceAccepted": false
+        },
+        "retainedOtherExits": [
+          {
+            "id": "portal-court/west",
+            "downKn": 12.720290614466789,
+            "atXYMm": [
+              4459.375,
+              8732.412962377017
+            ]
+          },
+          {
+            "id": "portal-garden/west",
+            "downKn": 19.75990589583729,
+            "atXYMm": [
+              4459.375,
+              11173.374356071641
+            ]
+          },
+          {
+            "id": "portal-garden/east",
+            "downKn": 19.315401540075655,
+            "atXYMm": [
+              7540.625,
+              11173.374356071638
+            ]
+          },
+          {
+            "id": "P1 service spine",
+            "downKn": 3.0177198471700812,
+            "atXYMm": [
+              9280,
+              8119.6919122702775
+            ]
+          }
+        ],
+        "beforeUnqualifiedPlaceholders": {
+          "incomingWrenchKnKnm": [
+            0.1,
+            0.15,
+            -82.13977737638695,
+            -805.412442608646,
+            525.7980425699641,
+            0.4354999999999998
+          ],
+          "projectedNormalAllocationWrenchKnKnm": [
+            0,
+            0,
+            -82.13977737638693,
+            -805.439442608646,
+            525.8160425699641,
+            0
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            0.1,
+            0.15,
+            -1.4210854715202004e-14,
+            0.027000000000043656,
+            -0.018000000000029104,
+            0.4354999999999998
+          ],
+          "placeholderAccountingResidual": [
+            0,
+            0,
+            -1.7763568394002505e-14,
+            -4.3385434134179945e-14,
+            -7.934625179117916e-15,
+            0
+          ],
+          "allPhysicalExitsOrReactionsQualified": false,
+          "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+        },
+        "fullWrenchResidual": [
+          0,
+          0,
+          -2.842170943040401e-14,
+          -1.1368683772161603e-13,
+          0,
+          0
+        ],
+        "fullWrenchResidualIsAccountingOnly": true,
+        "internalPairResidual": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "upperLocalConnectorWrench": [
+          0,
+          0,
+          -1,
+          0.003,
+          0.325,
+          0
+        ],
+        "upperBoltCentroidXYZMm": [
+          7580,
+          8082.5,
+          3575
+        ],
+        "lowerLocalConnectorWrench": [
+          0,
+          0,
+          1,
+          0.029500000000000002,
+          0.165,
+          0
+        ],
+        "activePlateFace": "top",
+        "plateContact": {
+          "netConcreteFaceAreaMm2": 8320.769515458673,
+          "idealNutFaceUpperBoundMm2": 659.0977734569615,
+          "centroidXYMm": [
+            7880,
+            8082.5
+          ],
+          "axisPlayMm": 1,
+          "relativeOffsetMm": [
+            0,
+            0
+          ],
+          "netSecondMomentsMm4": [
+            6231397.459621556,
+            8349877.459621556,
+            0
+          ],
+          "cornerMpa": [
+            -0.041673251477793036,
+            -0.079039069300722,
+            0.31940145360716343,
+            0.2820356357842345
+          ],
+          "minimumMpa": -0.079039069300722,
+          "maximumMpa": 0.31940145360716343,
+          "finiteFaceFit": true,
+          "fullFaceCompressionComparison": false,
+          "exactForceAndFirstMomentResidual": [
+            0,
+            3.637978807091713e-12,
+            -4.547473508864641e-13
+          ],
+          "compressionAndLocalBearingResistanceAccepted": false
+        },
+        "upperContact": {
+          "areaMm2": 1980,
+          "netCentroidXYMm": [
+            7880,
+            8082.5
+          ],
+          "loadCentroidXYMm": [
+            7905,
+            8079.5
+          ],
+          "firstMomentsKnm": [
+            0.025,
+            -0.003
+          ],
+          "normalKn": 1,
+          "secondMomentsMm4": [
+            708180.0000000001,
+            708180.0000000001,
+            0
+          ],
+          "minimumMPa": -0.6020126709781879,
+          "maximumMPa": 1.612113681079198,
+          "forceAndMomentResidual": [
+            0,
+            0,
+            4.547473508864641e-19
+          ],
+          "fullFaceCompressionComparison": false,
+          "partialContactRequired": true,
+          "resultantOutsideEnvelope": false,
+          "actualPressureOrResistanceAccepted": false
+        },
+        "normalContactComparison": {
+          "resultantXYMm": [
+            7905,
+            8079.5
+          ],
+          "firstMomentsKnm": [
+            0.025,
+            -0.003
+          ],
+          "upperPartial": {
+            "nonnegativeFiniteWitness": true,
+            "sweptHexBox": [
+              7863,
+              8065.5,
+              7897,
+              8099.5
+            ],
+            "patches": [
+              {
+                "box": [
+                  7852,
+                  8054.5,
+                  7853.5,
+                  8056
+                ],
+                "atXYMm": [
+                  7852.75,
+                  8055.25
+                ],
+                "normalKn": 0.022914737816682084,
+                "pressureMpa": 10.184327918525371
+              },
+              {
+                "box": [
+                  7852,
+                  8109,
+                  7853.5,
+                  8110.5
+                ],
+                "atXYMm": [
+                  7852.75,
+                  8109.75
+                ],
+                "normalKn": 0.01836966585304266,
+                "pressureMpa": 8.164295934685628
+              },
+              {
+                "box": [
+                  7906.5,
+                  8054.5,
+                  7908,
+                  8056
+                ],
+                "atXYMm": [
+                  7907.25,
+                  8055.25
+                ],
+                "normalKn": 0.532131133742951,
+                "pressureMpa": 236.50272610797822
+              },
+              {
+                "box": [
+                  7906.5,
+                  8109,
+                  7908,
+                  8110.5
+                ],
+                "atXYMm": [
+                  7907.25,
+                  8109.75
+                ],
+                "normalKn": 0.4265844625873243,
+                "pressureMpa": 189.59309448325524
+              }
+            ],
+            "peakMpa": 236.50272610797822,
+            "residual": [
+              0,
+              0,
+              0
+            ],
+            "resistanceAccepted": false
+          },
+          "lowerPartial": {
+            "nonnegativeFiniteWitness": true,
+            "sweptHexBox": [
+              7860,
+              8062.5,
+              7900,
+              8102.5
+            ],
+            "patches": [
+              {
+                "box": [
+                  7835,
+                  8030.5,
+                  7845,
+                  8040.5
+                ],
+                "atXYMm": [
+                  7840,
+                  8035.5
+                ],
+                "normalKn": 0.09973404255319149,
+                "pressureMpa": 0.9973404255319148
+              },
+              {
+                "box": [
+                  7835,
+                  8124.5,
+                  7845,
+                  8134.5
+                ],
+                "atXYMm": [
+                  7840,
+                  8129.5
+                ],
+                "normalKn": 0.08776595744680851,
+                "pressureMpa": 0.8776595744680852
+              },
+              {
+                "box": [
+                  7915,
+                  8030.5,
+                  7925,
+                  8040.5
+                ],
+                "atXYMm": [
+                  7920,
+                  8035.5
+                ],
+                "normalKn": 0.43218085106382975,
+                "pressureMpa": 4.321808510638298
+              },
+              {
+                "box": [
+                  7915,
+                  8124.5,
+                  7925,
+                  8134.5
+                ],
+                "atXYMm": [
+                  7920,
+                  8129.5
+                ],
+                "normalKn": 0.38031914893617025,
+                "pressureMpa": 3.8031914893617023
+              }
+            ],
+            "peakMpa": 4.321808510638298,
+            "residual": [
+              0,
+              0,
+              0
+            ],
+            "resistanceAccepted": false
+          },
+          "unsupportedMomentWithoutNormal": false,
+          "axialOnlyCompatibilityAccepted": false,
+          "nominalAlignedFacesOnly": true,
+          "simultaneousYawTiltAndPressureAccepted": false,
+          "normalContactGeometryPossible": true
+        },
+        "axialMotion": {
+          "offsetXYMm": [
+            0.1,
+            0.2
+          ],
+          "bodyRiseMm": 0,
+          "rotationRad": [
+            0.001,
+            -0.002
+          ],
+          "bodyRiseNearNominalActiveStop": true,
+          "neckEnvelopeFits": true,
+          "neckEnvelopeDemandMm": 0.21000000333333468,
+          "neckEnvelopeFitsIsNominalAlignedOnly": true,
+          "minimumShopKeyInsertionMarginMm": 0.75,
+          "alignedShopToleranceEnvelopeFits": true,
+          "unmodelledCombinedYawAndTiltHeld": true,
+          "rotationFaceDifferentialMm": 0.08400008400012321,
+          "allToleranceContactAndReleaseLawAccepted": false,
+          "rotationOrSlipLawAccepted": false,
+          "grossRodSlendernessFreeLengthOverRadius": 612.92,
+          "compressionStabilityAccepted": false
+        },
+        "actualCombinedDemandAccepted": false,
+        "fullSignedStructuralPathAccepted": false
+      },
+      "allFourNativeSeatContacts": [
+        {
+          "portalId": "portal-court",
+          "normalResultantKn": 29.708255885767066,
+          "contacts": [
+            {
+              "id": "portal-court/west",
+              "atXYMm": [
+                4459.375,
+                8732.412962377017
+              ],
+              "forceKn": 12.720290614466789,
+              "contactRectXYXYMm": [
+                4377.5,
+                7979.6,
+                4541.25,
+                8185.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            },
+            {
+              "id": "portal-court/east",
+              "atXYMm": [
+                7540.625,
+                8731.86572099646
+              ],
+              "forceKn": 16.98796527130028,
+              "contactRectXYXYMm": [
+                7458.75,
+                7979.6,
+                7622.5,
+                8185.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            }
+          ],
+          "demandedFirstYAboutStationKnm": 19.298484072205408,
+          "possibleNormalFirstYBoundsKnm": [
+            -3.0569795306454206,
+            3.0569795306454206
+          ],
+          "minimumMissingTransverseMomentKnm": 16.241504541559987,
+          "bothFiniteWitnesses": false,
+          "actualTransverseRestraintAccepted": false
+        },
+        {
+          "portalId": "portal-garden",
+          "normalResultantKn": 39.07530743591295,
+          "contacts": [
+            {
+              "id": "portal-garden/west",
+              "atXYMm": [
+                4459.375,
+                11173.374356071641
+              ],
+              "forceKn": 19.75990589583729,
+              "contactRectXYXYMm": [
+                4377.5,
+                11564.6,
+                4541.25,
+                11770.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            },
+            {
+              "id": "portal-garden/east",
+              "atXYMm": [
+                7540.625,
+                11173.374356071638
+              ],
+              "forceKn": 19.315401540075655,
+              "contactRectXYXYMm": [
+                7458.75,
+                11564.6,
+                7622.5,
+                11770.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            }
+          ],
+          "demandedFirstYAboutStationKnm": -19.30811144846914,
+          "possibleNormalFirstYBoundsKnm": [
+            -4.020849135155428,
+            4.020849135155428
+          ],
+          "minimumMissingTransverseMomentKnm": 15.287262313313713,
+          "bothFiniteWitnesses": false,
+          "actualTransverseRestraintAccepted": false
+        }
+      ],
+      "rollTransfer": {
+        "signConvention": "+C free Mx court, -C garden; independently imposed self-balanced pair, not actual roof response",
+        "portalIntervals": [
+          {
+            "portalId": "portal-court",
+            "aggregateNecessaryInterval": [
+              16.241504541559987,
+              22.35546360285083
+            ],
+            "commonShiftInterval": [
+              16.250801059127898,
+              22.34850253345389
+            ]
+          },
+          {
+            "portalId": "portal-garden",
+            "aggregateNecessaryInterval": [
+              15.287262313313713,
+              23.32896058362457
+            ],
+            "commonShiftInterval": [
+              15.287262313313787,
+              23.328960583624504
+            ]
+          }
+        ],
+        "aggregateOverlap": [
+          16.241504541559987,
+          22.35546360285083
+        ],
+        "allocationOverlap": [
+          16.250801059127898,
+          22.34850253345389
+        ],
+        "endpointPressureHeld": true,
+        "trials": [
+          {
+            "role": "aggregate-closest-boundary",
+            "transferredRollCoupleKnm": 16.241504541559987,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-pressure-aggregate-closest-boundary",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": 1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-pressure-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -2.366420427845725,
+                    -9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-pressure-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    2.366420427845725,
+                    -9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-pressure-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    0.1,
+                    0.15,
+                    -0.25
+                  ],
+                  "momentKnm": [
+                    0.02,
+                    -0.01,
+                    0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                0.003,
+                0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 29.708255885767066,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      8185.712927073324
+                    ],
+                    "forceKn": 12.720290614466789,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": false,
+                      "reason": "resultant at/outside finite face",
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      8185.1656856927675
+                    ],
+                    "forceKn": 16.98796527130028,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            8184.697057078303,
+                            8185.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 2.8451812206508915,
+                          "centroidMm": 8185.1656856927675
+                        }
+                      ],
+                      "peakMpa": 295.1684871265532,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": 3.056979530645412,
+                "possibleNormalFirstYBoundsKnm": [
+                  -3.0569795306454206,
+                  3.0569795306454206
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": false,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 39.07530743591295,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11589.020594254092
+                    ],
+                    "forceKn": 19.75990589583729,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11637.861782762277
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.02729936297741632,
+                          "centroidMm": 11589.020594254092
+                        }
+                      ],
+                      "peakMpa": 3.2942463722140514,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11589.020594254089
+                    ],
+                    "forceKn": 19.315401540075655,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11637.861782762266
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.02729936297742039,
+                          "centroidMm": 11589.020594254089
+                        }
+                      ],
+                      "peakMpa": 3.220141421051298,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -3.0666069069091613,
+                "possibleNormalFirstYBoundsKnm": [
+                  -4.020849135155428,
+                  4.020849135155428
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": false,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -27.326459478837123,
+                -3.989298446867257,
+                -13.204501657260007,
+                0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 20.979875423970373,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.160667097679213,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 2.1859169571875383,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0.1,
+                0.15,
+                0,
+                0,
+                1.7763568394002505e-15,
+                0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -27.326459478837123,
+                -3.989298446867257,
+                -13.204501657260009,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  0.1,
+                  0.15,
+                  0
+                ],
+                "momentKnm": [
+                  0,
+                  1.7763568394002505e-15,
+                  0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  -1.4654943925052066e-14,
+                  -7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  7.105427357601002e-15,
+                  3.1530333899354446e-14,
+                  0,
+                  -5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -82.13977737638695,
+                -805.4124426086458,
+                525.7980425699641,
+                0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -82.13977737638693,
+                -805.4394426086459,
+                525.8160425699641,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                0.1,
+                0.15,
+                -1.4210854715202004e-14,
+                0.027000000000043656,
+                -0.018000000000029104,
+                0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -1.7763568394002505e-14,
+                -2.917457941897794e-14,
+                -7.934625179117916e-15,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -2.842170943040401e-14,
+              -1.1368683772161603e-13,
+              0,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          },
+          {
+            "role": "common-shift-closest-boundary",
+            "transferredRollCoupleKnm": 16.250801059127898,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-pressure-common-shift-closest-boundary",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": 1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-pressure-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -2.3571239102778136,
+                    -9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-pressure-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    2.3571239102778136,
+                    -9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-pressure-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    0.1,
+                    0.15,
+                    -0.25
+                  ],
+                  "momentKnm": [
+                    0.02,
+                    -0.01,
+                    0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                0.003,
+                0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 29.708255885767066,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      8185.4
+                    ],
+                    "forceKn": 12.720290614466789,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": false,
+                      "reason": "resultant at/outside finite face",
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      8184.852758619443
+                    ],
+                    "forceKn": 16.98796527130028,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            8183.75827585833,
+                            8185.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 1.2182314612041774,
+                          "centroidMm": 8184.852758619443
+                        }
+                      ],
+                      "peakMpa": 126.38335117766083,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": 3.0476830130775094,
+                "possibleNormalFirstYBoundsKnm": [
+                  -3.0569795306454206,
+                  3.0569795306454206
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": false,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 39.07530743591295,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11589.25850709926
+                    ],
+                    "forceKn": 19.75990589583729,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11638.575521297782
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.027035970344151894,
+                          "centroidMm": 11589.25850709926
+                        }
+                      ],
+                      "peakMpa": 3.2624624720799336,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11589.258507099257
+                    ],
+                    "forceKn": 19.315401540075655,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11638.575521297771
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.02703597034415588,
+                          "centroidMm": 11589.258507099257
+                        }
+                      ],
+                      "peakMpa": 3.1890725082317446,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -3.0573103893412505,
+                "possibleNormalFirstYBoundsKnm": [
+                  -4.020849135155428,
+                  4.020849135155428
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": false,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -27.326459478837123,
+                -3.9839824526131733,
+                -13.204501657260007,
+                0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 20.982788297534253,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.160667097679213,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 2.183004083623657,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0.1,
+                0.15,
+                0,
+                4.440892098500626e-16,
+                0,
+                0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -27.326459478837123,
+                -3.9839824526131737,
+                -13.204501657260007,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  0.1,
+                  0.15,
+                  0
+                ],
+                "momentKnm": [
+                  4.440892098500626e-16,
+                  0,
+                  0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  -6.661338147750939e-15,
+                  -7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  7.105427357601002e-15,
+                  3.108624468950438e-14,
+                  0,
+                  -5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -82.13977737638695,
+                -805.4124426086458,
+                525.7980425699641,
+                0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -82.13977737638693,
+                -805.4394426086459,
+                525.8160425699641,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                0.1,
+                0.15,
+                -1.4210854715202004e-14,
+                0.027000000000043656,
+                -0.018000000000029104,
+                0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -1.7763568394002505e-14,
+                -3.6724095986429006e-14,
+                -6.158268339717665e-15,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -2.842170943040401e-14,
+              -1.1368683772161603e-13,
+              0,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          },
+          {
+            "role": "strict-interior",
+            "transferredRollCoupleKnm": 19.299651796290895,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-pressure-strict-interior",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": 1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-pressure-strict-interior",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    0.6917268268851835,
+                    -9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-pressure-strict-interior",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    -7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -0.6917268268851835,
+                    -9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-pressure-strict-interior",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    0.1,
+                    0.15,
+                    -0.25
+                  ],
+                  "momentKnm": [
+                    0.02,
+                    -0.01,
+                    0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                0.003,
+                0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 29.708255885767066,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      8082.773620690277
+                    ],
+                    "forceKn": 12.720290614466789,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            8185.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004820324200194762,
+                          "maxPerMm": 0.004897848783284379,
+                          "centroidMm": 8082.773620690277
+                        }
+                      ],
+                      "peakMpa": 0.38047059486467094,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      8082.226379309721
+                    ],
+                    "forceKn": 16.98796527130028,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            8185.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004820324200194503,
+                          "maxPerMm": 0.0048978487832846375,
+                          "centroidMm": 8082.226379309721
+                        }
+                      ],
+                      "peakMpa": 0.5081189925772199,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -0.001167724085512671,
+                "possibleNormalFirstYBoundsKnm": [
+                  -3.0569795306454206,
+                  3.0569795306454206
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 39.07530743591295,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11667.283503886896
+                    ],
+                    "forceKn": 19.75990589583729,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11770.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004828416715101171,
+                          "maxPerMm": 0.0048897562683779695,
+                          "centroidMm": 11667.283503886896
+                        }
+                      ],
+                      "peakMpa": 0.5900526639189568,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11667.283503886893
+                    ],
+                    "forceKn": 19.315401540075655,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11770.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004828416715100656,
+                          "maxPerMm": 0.004889756268378485,
+                          "centroidMm": 11667.283503886893
+                        }
+                      ],
+                      "peakMpa": 0.5767792717974496,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -0.008459652178283705,
+                "possibleNormalFirstYBoundsKnm": [
+                  -4.020849135155428,
+                  4.020849135155428
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": true,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -27.326459478837123,
+                -2.2405690849803213,
+                -13.204501657260007,
+                0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 21.93808329349746,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.160667097679213,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 1.22770908766045,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                0.1,
+                0.15,
+                0,
+                0,
+                0,
+                0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -27.326459478837123,
+                -2.2405690849803213,
+                -13.204501657260007,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  0.1,
+                  0.15,
+                  0
+                ],
+                "momentKnm": [
+                  0,
+                  0,
+                  0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  -3.107280058256556e-14,
+                  -7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  7.105427357601002e-15,
+                  7.320533068622126e-16,
+                  0,
+                  -5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                0.1,
+                0.15,
+                -82.13977737638695,
+                -805.4124426086458,
+                525.7980425699641,
+                0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -82.13977737638692,
+                -805.4394426086459,
+                525.8160425699641,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                0.1,
+                0.15,
+                -2.842170943040401e-14,
+                0.027000000000043656,
+                -0.018000000000029104,
+                0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -3.197442310920451e-14,
+                1.878705524482882e-14,
+                -6.158268339717665e-15,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -2.842170943040401e-14,
+              -1.1368683772161603e-13,
+              0,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          }
+        ],
+        "realTransferCouplePathAccepted": false,
+        "structuralAcceptance": false
+      },
+      "controlBasis": "unit-correlated-down",
+      "independentControlBasis": "selected grid vector, T sign/magnitude and connector couple are independent chosen controls, never induced from roof pressure",
+      "actualPressureCoefficientAndHeelDemandAvailable": false
+    },
+    {
+      "id": "unit-normal-suction",
+      "pressure": -1,
+      "assignmentHypothesis": "all clipped inner north field to court portal and all clipped outer north field to garden portal; no actual heel split",
+      "fields": [
+        {
+          "faceId": "roof-inner-2-0",
+          "clipXMm": [
+            4459.375,
+            7540.625
+          ],
+          "pressureKnM2": -1,
+          "verticesXYZMm": [
+            [
+              7540.625,
+              9875,
+              8440.903773579372
+            ],
+            [
+              4459.375,
+              9875,
+              8440.903773579372
+            ],
+            [
+              4459.375,
+              7550,
+              7356.738468369001
+            ],
+            [
+              7540.625,
+              7550,
+              7356.738468369001
+            ]
+          ],
+          "areaM2": 7.904495969767387,
+          "areaVectorM2": [
+            0,
+            -3.340584346679456,
+            7.163906249999999
+          ],
+          "normalOutward": [
+            0,
+            -0.4226182617406992,
+            0.9063077870366499
+          ],
+          "planAreaM2": 7.163906249999999,
+          "centroidXYZMm": [
+            5999.999999999999,
+            8712.5,
+            7898.821120974186
+          ],
+          "slopeRiseMm": 1084.1653052103711,
+          "depthYMm": 2325,
+          "transferredAtXYZMm": [
+            7300,
+            8082.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            -3.340584346679456,
+            7.163906249999999
+          ],
+          "momentKnm": [
+            18.607924969405712,
+            9.313078125000006,
+            4.342759650683296
+          ],
+          "wrenchIntegrationResidual": [
+            0,
+            0,
+            0,
+            0,
+            3.552713678800501e-15,
+            8.881784197001252e-16
+          ],
+          "normalResultantAligned": true,
+          "actualHeelDistributionAccepted": false
+        },
+        {
+          "faceId": "roof-outer-2-0",
+          "clipXMm": [
+            4459.375,
+            7540.625
+          ],
+          "pressureKnM2": -1,
+          "verticesXYZMm": [
+            [
+              7540.625,
+              12200,
+              7356.738468369001
+            ],
+            [
+              4459.375,
+              12200,
+              7356.738468369001
+            ],
+            [
+              4459.375,
+              9875,
+              8440.903773579372
+            ],
+            [
+              7540.625,
+              9875,
+              8440.903773579372
+            ]
+          ],
+          "areaM2": 7.904495969767387,
+          "areaVectorM2": [
+            0,
+            3.340584346679456,
+            7.163906249999999
+          ],
+          "normalOutward": [
+            0,
+            0.4226182617406992,
+            0.9063077870366499
+          ],
+          "planAreaM2": 7.163906249999999,
+          "centroidXYZMm": [
+            5999.999999999999,
+            11037.5,
+            7898.821120974186
+          ],
+          "slopeRiseMm": 1084.1653052103711,
+          "depthYMm": 2325,
+          "transferredAtXYZMm": [
+            7300,
+            11667.5,
+            3679.6
+          ],
+          "forceKn": [
+            0,
+            3.340584346679456,
+            7.163906249999999
+          ],
+          "momentKnm": [
+            -18.607924969405712,
+            9.313078125000006,
+            -4.342759650683296
+          ],
+          "wrenchIntegrationResidual": [
+            0,
+            0,
+            0,
+            0,
+            3.552713678800501e-15,
+            -8.881784197001252e-16
+          ],
+          "normalResultantAligned": true,
+          "actualHeelDistributionAccepted": false
+        }
+      ],
+      "integrated": {
+        "id": "unit-normal-suction",
+        "scope": "paired portal and local grid interface controls + matched G/Q stock budgets; no actual roof/grid input or compatible solved displacement",
+        "control": {
+          "id": "unit-normal-suction",
+          "kind": "correlated-interface-control",
+          "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+          "gf": 1,
+          "qf": 1,
+          "tieKn": -1,
+          "actions": [
+            {
+              "id": "portal-court",
+              "caseId": "unit-normal-suction",
+              "atXYZMm": [
+                7300,
+                8082.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                7.163906249999999
+              ],
+              "momentKnm": [
+                18.607924969405712,
+                9.313078125000006,
+                4.342759650683296
+              ]
+            },
+            {
+              "id": "portal-garden",
+              "caseId": "unit-normal-suction",
+              "atXYZMm": [
+                7300,
+                11667.5,
+                3679.6
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                7.163906249999999
+              ],
+              "momentKnm": [
+                -18.607924969405712,
+                9.313078125000006,
+                -4.342759650683296
+              ]
+            },
+            {
+              "id": "lower-grid",
+              "caseId": "unit-normal-suction",
+              "atXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "forceKn": [
+                -0.1,
+                -0.15,
+                0.25
+              ],
+              "momentKnm": [
+                -0.02,
+                0.01,
+                -0.03
+              ]
+            }
+          ],
+          "motion": {
+            "offsetXYMm": [
+              0.1,
+              0.2
+            ],
+            "bodyRiseMm": 0.5,
+            "rotationRad": [
+              0.001,
+              -0.002
+            ]
+          },
+          "tieMomentKnm": [
+            -0.003,
+            -0.025
+          ]
+        },
+        "controlIndependence": "T, connector moment and grid action are explicit independent chosen controls in the same scenario, not a response to or sign relationship inferred from roof pressure",
+        "portal": [
+          {
+            "id": "portal-court",
+            "originXYZMm": [
+              4459.375,
+              8082.5,
+              3470
+            ],
+            "seats": [
+              {
+                "id": "portal-court/west",
+                "downKn": 5.792895520653399,
+                "atXYMm": [
+                  4459.375,
+                  6639.529386253148
+                ]
+              },
+              {
+                "id": "portal-court/east",
+                "downKn": 7.58754786511367,
+                "atXYMm": [
+                  7540.625,
+                  6638.982144872592
+                ]
+              }
+            ],
+            "finiteCourtEastContact": {
+              "nonnegativeFiniteWitness": false,
+              "reason": "resultant at/outside finite face",
+              "resistanceAccepted": false
+            },
+            "negativeSeatIds": [],
+            "otherSeatsSignOnly": true,
+            "unresolvedWrenchBeforePlaceholderKnKnm": [
+              0,
+              -3.340584346679456,
+              0,
+              -2.1316282072803006e-14,
+              -7.105427357601002e-15,
+              -5.146587759103034
+            ],
+            "projectedNormalWrenchKnKnm": [
+              0,
+              0,
+              -13.38044338576707,
+              19.311738824734057,
+              23.379131859381495,
+              0
+            ],
+            "incomingWrenchKnKnm": [
+              0,
+              -3.340584346679456,
+              -13.38044338576707,
+              19.311738824734036,
+              23.379131859381488,
+              -5.146587759103034
+            ],
+            "unresolvedPort": {
+              "id": "portal-court/UNQUALIFIED horizontal+torsion/residual",
+              "atXYZMm": [
+                4459.375,
+                8082.5,
+                3470
+              ],
+              "forceKn": [
+                0,
+                -3.340584346679456,
+                0
+              ],
+              "momentKnm": [
+                -2.1316282072803006e-14,
+                -7.105427357601002e-15,
+                -5.146587759103034
+              ]
+            },
+            "unresolvedPortIsPhysicalExitOrReaction": false,
+            "wrenchResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "zeroTotalProjectionHeld": false,
+            "compressionOnlySeatProjection": false,
+            "compatibleRotationHorizontalTorsionOrOtherSeatContactAccepted": false
+          },
+          {
+            "id": "portal-garden",
+            "originXYZMm": [
+              4459.375,
+              11667.5,
+              3470
+            ],
+            "seats": [
+              {
+                "id": "portal-garden/west",
+                "downKn": 12.595999645837285,
+                "atXYMm": [
+                  4459.375,
+                  12447.704683280928
+                ]
+              },
+              {
+                "id": "portal-garden/east",
+                "downKn": 12.151495290075657,
+                "atXYMm": [
+                  7540.625,
+                  12447.704683280925
+                ]
+              }
+            ],
+            "finiteCourtEastContact": null,
+            "negativeSeatIds": [],
+            "otherSeatsSignOnly": true,
+            "unresolvedWrenchBeforePlaceholderKnKnm": [
+              0,
+              3.340584346679456,
+              -3.552713678800501e-15,
+              1.7763568394002505e-14,
+              7.105427357601002e-15,
+              5.146587759103034
+            ],
+            "projectedNormalWrenchKnKnm": [
+              0,
+              0,
+              -24.74749493591294,
+              -19.30811144847029,
+              37.44179486254561,
+              0
+            ],
+            "incomingWrenchKnKnm": [
+              0,
+              3.340584346679456,
+              -24.747494935912943,
+              -19.30811144847027,
+              37.44179486254562,
+              5.146587759103034
+            ],
+            "unresolvedPort": {
+              "id": "portal-garden/UNQUALIFIED horizontal+torsion/residual",
+              "atXYZMm": [
+                4459.375,
+                11667.5,
+                3470
+              ],
+              "forceKn": [
+                0,
+                3.340584346679456,
+                -3.552713678800501e-15
+              ],
+              "momentKnm": [
+                1.7763568394002505e-14,
+                7.105427357601002e-15,
+                5.146587759103034
+              ]
+            },
+            "unresolvedPortIsPhysicalExitOrReaction": false,
+            "wrenchResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "zeroTotalProjectionHeld": false,
+            "compressionOnlySeatProjection": true,
+            "compatibleRotationHorizontalTorsionOrOtherSeatContactAccepted": false
+          }
+        ],
+        "floorSeats": [
+          {
+            "id": "P1 loggia east",
+            "downKn": 4.9827342075368435,
+            "atXYMm": [
+              7736.25,
+              8104.019753259144
+            ]
+          },
+          {
+            "id": "P1 service spine",
+            "downKn": 3.0177198471700812,
+            "atXYMm": [
+              9280,
+              8119.6919122702775
+            ]
+          }
+        ],
+        "stemContact": [
+          {
+            "id": "south",
+            "nominal": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7581.486687994794,
+                    7675
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.021387329323643865,
+                  "centroidMm": 7643.828895998265
+                },
+                {
+                  "extentMm": [
+                    8245,
+                    8287.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.023529411764705882,
+                  "maxPerMm": 0.023529411764705882,
+                  "centroidMm": 8266.25
+                }
+              ],
+              "peakMpa": 2.1245415006382773,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "adverse": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7611.486687994794,
+                    7675
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.03148946160823838,
+                  "centroidMm": 7653.828895998265
+                },
+                {
+                  "extentMm": [
+                    8245,
+                    8287.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.023529411764705882,
+                  "maxPerMm": 0.023529411764705882,
+                  "centroidMm": 8266.25
+                }
+              ],
+              "peakMpa": 3.1280515209301503,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "independentCornerSettings": [
+              {
+                "shiftMm": [
+                  -10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7675
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.0033584239465226295,
+                      "maxPerMm": 0.01568919510109642,
+                      "centroidMm": 7633.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8245,
+                        8278.75
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8256.25
+                    }
+                  ],
+                  "peakMpa": 3.9251338798767392,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  -10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7675
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.0033584239465226295,
+                      "maxPerMm": 0.01568919510109642,
+                      "centroidMm": 7633.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8253.75,
+                        8287.5
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8276.25
+                    }
+                  ],
+                  "peakMpa": 3.9251338798767392,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7611.486687994794,
+                        7675
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.03148946160823838,
+                      "centroidMm": 7653.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8245,
+                        8278.75
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8256.25
+                    }
+                  ],
+                  "peakMpa": 7.878055682342601,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7611.486687994794,
+                        7675
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.03148946160823838,
+                      "centroidMm": 7653.828895998265
+                    },
+                    {
+                      "extentMm": [
+                        8253.75,
+                        8287.5
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.05925925925925926,
+                      "centroidMm": 8276.25
+                    }
+                  ],
+                  "peakMpa": 7.878055682342601,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              }
+            ]
+          },
+          {
+            "id": "north",
+            "nominal": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7570,
+                    7610
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.025,
+                  "maxPerMm": 0.025,
+                  "centroidMm": 7590
+                },
+                {
+                  "extentMm": [
+                    8287.5,
+                    8407.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.008333333333333333,
+                  "maxPerMm": 0.008333333333333333,
+                  "centroidMm": 8347.5
+                }
+              ],
+              "peakMpa": 0.3924917948717895,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "adverse": {
+              "nonnegativeFiniteWitness": true,
+              "axes": [
+                {
+                  "extentMm": [
+                    7580,
+                    7610
+                  ],
+                  "shape": "triangular-partial",
+                  "minPerMm": 0,
+                  "maxPerMm": 0.06666666666666667,
+                  "centroidMm": 7600
+                },
+                {
+                  "extentMm": [
+                    8287.5,
+                    8407.5
+                  ],
+                  "shape": "linear",
+                  "minPerMm": 0.008333333333333333,
+                  "maxPerMm": 0.008333333333333333,
+                  "centroidMm": 8347.5
+                }
+              ],
+              "peakMpa": 1.0466447863247719,
+              "residual": [
+                0,
+                0,
+                0
+              ],
+              "resistanceAccepted": false
+            },
+            "independentCornerSettings": [
+              {
+                "shiftMm": [
+                  -10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7600
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7580
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8337.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  -10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7570,
+                        7600
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7580
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8357.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  -10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7580,
+                        7610
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7600
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8337.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              },
+              {
+                "shiftMm": [
+                  10,
+                  10
+                ],
+                "contact": {
+                  "nonnegativeFiniteWitness": true,
+                  "axes": [
+                    {
+                      "extentMm": [
+                        7580,
+                        7610
+                      ],
+                      "shape": "triangular-partial",
+                      "minPerMm": 0,
+                      "maxPerMm": 0.06666666666666667,
+                      "centroidMm": 7600
+                    },
+                    {
+                      "extentMm": [
+                        8287.5,
+                        8407.5
+                      ],
+                      "shape": "linear",
+                      "minPerMm": 0.004166666666666667,
+                      "maxPerMm": 0.0125,
+                      "centroidMm": 8357.5
+                    }
+                  ],
+                  "peakMpa": 1.5699671794871577,
+                  "residual": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "resistanceAccepted": false
+                }
+              }
+            ]
+          }
+        ],
+        "lowerStockContained": false,
+        "lower": {
+          "originXYZMm": [
+            8070,
+            8050,
+            -180
+          ],
+          "incomingWrenchKnKnm": [
+            -0.1,
+            -0.15,
+            -19.42604207265051,
+            8.914057041862204,
+            -8.53815569285997,
+            -0.03
+          ],
+          "heads": [
+            {
+              "id": "P30",
+              "downKn": 19.86363533124816,
+              "atXYMm": [
+                7500,
+                8050
+              ]
+            },
+            {
+              "id": "P37-relocated",
+              "downKn": 4.446821558861088,
+              "atXYMm": [
+                8070,
+                8050
+              ]
+            },
+            {
+              "id": "P31",
+              "downKn": -4.884414817458742,
+              "atXYMm": [
+                7500,
+                9875
+              ]
+            }
+          ],
+          "negativeHeadIds": [
+            "P31"
+          ],
+          "unresolvedWrenchBeforePlaceholderKnKnm": [
+            -0.1,
+            -0.15,
+            0,
+            0,
+            -1.7763568394002505e-15,
+            -0.03
+          ],
+          "projectedNormalWrenchKnKnm": [
+            0,
+            0,
+            -19.42604207265051,
+            8.914057041862204,
+            -8.538155692859968,
+            0
+          ],
+          "unresolvedPort": {
+            "id": "grid UNQUALIFIED horizontal/torsion",
+            "atXYZMm": [
+              8070,
+              8050,
+              -180
+            ],
+            "forceKn": [
+              -0.1,
+              -0.15,
+              0
+            ],
+            "momentKnm": [
+              0,
+              -1.7763568394002505e-15,
+              -0.03
+            ]
+          },
+          "unresolvedPortIsPhysicalExitOrReaction": false,
+          "wrenchResidual": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "compatibleGridOrSiteResistanceAccepted": false
+        },
+        "retainedOtherExits": [
+          {
+            "id": "portal-court/west",
+            "downKn": 5.792895520653399,
+            "atXYMm": [
+              4459.375,
+              6639.529386253148
+            ]
+          },
+          {
+            "id": "portal-garden/west",
+            "downKn": 12.595999645837285,
+            "atXYMm": [
+              4459.375,
+              12447.704683280928
+            ]
+          },
+          {
+            "id": "portal-garden/east",
+            "downKn": 12.151495290075657,
+            "atXYMm": [
+              7540.625,
+              12447.704683280925
+            ]
+          },
+          {
+            "id": "P1 service spine",
+            "downKn": 3.0177198471700812,
+            "atXYMm": [
+              9280,
+              8119.6919122702775
+            ]
+          }
+        ],
+        "beforeUnqualifiedPlaceholders": {
+          "incomingWrenchKnKnm": [
+            -0.1,
+            -0.15,
+            -52.98415237638696,
+            -518.5071457336458,
+            349.8852925699641,
+            -0.4354999999999998
+          ],
+          "projectedNormalAllocationWrenchKnKnm": [
+            0,
+            0,
+            -52.98415237638694,
+            -518.4801457336458,
+            349.86729256996415,
+            0
+          ],
+          "actualUnresolvedWrenchKnKnm": [
+            -0.1,
+            -0.15,
+            -2.1316282072803006e-14,
+            -0.02699999999992997,
+            0.01799999999997226,
+            -0.4354999999999998
+          ],
+          "placeholderAccountingResidual": [
+            0,
+            0,
+            -1.7763568394002505e-14,
+            1.1443970771018996e-13,
+            -4.18033663240891e-14,
+            0
+          ],
+          "allPhysicalExitsOrReactionsQualified": false,
+          "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+        },
+        "fullWrenchResidual": [
+          0,
+          0,
+          -1.4210854715202004e-14,
+          2.2737367544323206e-13,
+          0,
+          0
+        ],
+        "fullWrenchResidualIsAccountingOnly": true,
+        "internalPairResidual": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "upperLocalConnectorWrench": [
+          0,
+          0,
+          1,
+          -0.003,
+          -0.325,
+          0
+        ],
+        "upperBoltCentroidXYZMm": [
+          7580,
+          8082.5,
+          3575
+        ],
+        "lowerLocalConnectorWrench": [
+          0,
+          0,
+          -1,
+          -0.029500000000000002,
+          -0.165,
+          0
+        ],
+        "activePlateFace": "bottom",
+        "plateContact": {
+          "netConcreteFaceAreaMm2": 8320.769515458673,
+          "idealNutFaceUpperBoundMm2": 659.0977734569615,
+          "centroidXYMm": [
+            7880,
+            8082.5
+          ],
+          "axisPlayMm": 1,
+          "relativeOffsetMm": [
+            0,
+            0
+          ],
+          "netSecondMomentsMm4": [
+            6231397.459621556,
+            8349877.459621556,
+            0
+          ],
+          "cornerMpa": [
+            -0.041673251477793036,
+            -0.079039069300722,
+            0.31940145360716343,
+            0.2820356357842345
+          ],
+          "minimumMpa": -0.079039069300722,
+          "maximumMpa": 0.31940145360716343,
+          "finiteFaceFit": true,
+          "fullFaceCompressionComparison": false,
+          "exactForceAndFirstMomentResidual": [
+            0,
+            3.637978807091713e-12,
+            -4.547473508864641e-13
+          ],
+          "compressionAndLocalBearingResistanceAccepted": false
+        },
+        "upperContact": {
+          "areaMm2": 1980,
+          "netCentroidXYMm": [
+            7880,
+            8082.5
+          ],
+          "loadCentroidXYMm": [
+            7905,
+            8079.5
+          ],
+          "firstMomentsKnm": [
+            0.025,
+            -0.003
+          ],
+          "normalKn": 1,
+          "secondMomentsMm4": [
+            708180.0000000001,
+            708180.0000000001,
+            0
+          ],
+          "minimumMPa": -0.6020126709781879,
+          "maximumMPa": 1.612113681079198,
+          "forceAndMomentResidual": [
+            0,
+            0,
+            4.547473508864641e-19
+          ],
+          "fullFaceCompressionComparison": false,
+          "partialContactRequired": true,
+          "resultantOutsideEnvelope": false,
+          "actualPressureOrResistanceAccepted": false
+        },
+        "normalContactComparison": {
+          "resultantXYMm": [
+            7905,
+            8079.5
+          ],
+          "firstMomentsKnm": [
+            0.025,
+            -0.003
+          ],
+          "upperPartial": {
+            "nonnegativeFiniteWitness": true,
+            "sweptHexBox": [
+              7863,
+              8065.5,
+              7897,
+              8099.5
+            ],
+            "patches": [
+              {
+                "box": [
+                  7852,
+                  8054.5,
+                  7853.5,
+                  8056
+                ],
+                "atXYMm": [
+                  7852.75,
+                  8055.25
+                ],
+                "normalKn": 0.022914737816682084,
+                "pressureMpa": 10.184327918525371
+              },
+              {
+                "box": [
+                  7852,
+                  8109,
+                  7853.5,
+                  8110.5
+                ],
+                "atXYMm": [
+                  7852.75,
+                  8109.75
+                ],
+                "normalKn": 0.01836966585304266,
+                "pressureMpa": 8.164295934685628
+              },
+              {
+                "box": [
+                  7906.5,
+                  8054.5,
+                  7908,
+                  8056
+                ],
+                "atXYMm": [
+                  7907.25,
+                  8055.25
+                ],
+                "normalKn": 0.532131133742951,
+                "pressureMpa": 236.50272610797822
+              },
+              {
+                "box": [
+                  7906.5,
+                  8109,
+                  7908,
+                  8110.5
+                ],
+                "atXYMm": [
+                  7907.25,
+                  8109.75
+                ],
+                "normalKn": 0.4265844625873243,
+                "pressureMpa": 189.59309448325524
+              }
+            ],
+            "peakMpa": 236.50272610797822,
+            "residual": [
+              0,
+              0,
+              0
+            ],
+            "resistanceAccepted": false
+          },
+          "lowerPartial": {
+            "nonnegativeFiniteWitness": true,
+            "sweptHexBox": [
+              7860,
+              8062.5,
+              7900,
+              8102.5
+            ],
+            "patches": [
+              {
+                "box": [
+                  7835,
+                  8030.5,
+                  7845,
+                  8040.5
+                ],
+                "atXYMm": [
+                  7840,
+                  8035.5
+                ],
+                "normalKn": 0.09973404255319149,
+                "pressureMpa": 0.9973404255319148
+              },
+              {
+                "box": [
+                  7835,
+                  8124.5,
+                  7845,
+                  8134.5
+                ],
+                "atXYMm": [
+                  7840,
+                  8129.5
+                ],
+                "normalKn": 0.08776595744680851,
+                "pressureMpa": 0.8776595744680852
+              },
+              {
+                "box": [
+                  7915,
+                  8030.5,
+                  7925,
+                  8040.5
+                ],
+                "atXYMm": [
+                  7920,
+                  8035.5
+                ],
+                "normalKn": 0.43218085106382975,
+                "pressureMpa": 4.321808510638298
+              },
+              {
+                "box": [
+                  7915,
+                  8124.5,
+                  7925,
+                  8134.5
+                ],
+                "atXYMm": [
+                  7920,
+                  8129.5
+                ],
+                "normalKn": 0.38031914893617025,
+                "pressureMpa": 3.8031914893617023
+              }
+            ],
+            "peakMpa": 4.321808510638298,
+            "residual": [
+              0,
+              0,
+              0
+            ],
+            "resistanceAccepted": false
+          },
+          "unsupportedMomentWithoutNormal": false,
+          "axialOnlyCompatibilityAccepted": false,
+          "nominalAlignedFacesOnly": true,
+          "simultaneousYawTiltAndPressureAccepted": false,
+          "normalContactGeometryPossible": true
+        },
+        "axialMotion": {
+          "offsetXYMm": [
+            0.1,
+            0.2
+          ],
+          "bodyRiseMm": 0.5,
+          "rotationRad": [
+            0.001,
+            -0.002
+          ],
+          "bodyRiseNearNominalActiveStop": true,
+          "neckEnvelopeFits": true,
+          "neckEnvelopeDemandMm": 0.21000000333333468,
+          "neckEnvelopeFitsIsNominalAlignedOnly": true,
+          "minimumShopKeyInsertionMarginMm": 0.75,
+          "alignedShopToleranceEnvelopeFits": true,
+          "unmodelledCombinedYawAndTiltHeld": true,
+          "rotationFaceDifferentialMm": 0.08400008400012321,
+          "allToleranceContactAndReleaseLawAccepted": false,
+          "rotationOrSlipLawAccepted": false,
+          "grossRodSlendernessFreeLengthOverRadius": 612.92,
+          "compressionStabilityAccepted": false
+        },
+        "actualCombinedDemandAccepted": false,
+        "fullSignedStructuralPathAccepted": false
+      },
+      "allFourNativeSeatContacts": [
+        {
+          "portalId": "portal-court",
+          "normalResultantKn": 13.38044338576707,
+          "contacts": [
+            {
+              "id": "portal-court/west",
+              "atXYMm": [
+                4459.375,
+                6639.529386253148
+              ],
+              "forceKn": 5.792895520653399,
+              "contactRectXYXYMm": [
+                4377.5,
+                7979.6,
+                4541.25,
+                8185.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            },
+            {
+              "id": "portal-court/east",
+              "atXYMm": [
+                7540.625,
+                6638.982144872592
+              ],
+              "forceKn": 7.58754786511367,
+              "contactRectXYXYMm": [
+                7458.75,
+                7979.6,
+                7622.5,
+                8185.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            }
+          ],
+          "demandedFirstYAboutStationKnm": -19.311738824734057,
+          "possibleNormalFirstYBoundsKnm": [
+            -1.3768476243954266,
+            1.3768476243954266
+          ],
+          "minimumMissingTransverseMomentKnm": 17.93489120033863,
+          "bothFiniteWitnesses": false,
+          "actualTransverseRestraintAccepted": false
+        },
+        {
+          "portalId": "portal-garden",
+          "normalResultantKn": 24.74749493591294,
+          "contacts": [
+            {
+              "id": "portal-garden/west",
+              "atXYMm": [
+                4459.375,
+                12447.704683280928
+              ],
+              "forceKn": 12.595999645837285,
+              "contactRectXYXYMm": [
+                4377.5,
+                11564.6,
+                4541.25,
+                11770.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            },
+            {
+              "id": "portal-garden/east",
+              "atXYMm": [
+                7540.625,
+                12447.704683280925
+              ],
+              "forceKn": 12.151495290075657,
+              "contactRectXYXYMm": [
+                7458.75,
+                11564.6,
+                7622.5,
+                11770.4
+              ],
+              "contact": {
+                "nonnegativeFiniteWitness": false,
+                "reason": "resultant at/outside finite face",
+                "resistanceAccepted": false
+              }
+            }
+          ],
+          "demandedFirstYAboutStationKnm": 19.308111448470292,
+          "possibleNormalFirstYBoundsKnm": [
+            -2.5465172289054325,
+            2.5465172289054325
+          ],
+          "minimumMissingTransverseMomentKnm": 16.76159421956486,
+          "bothFiniteWitnesses": false,
+          "actualTransverseRestraintAccepted": false
+        }
+      ],
+      "rollTransfer": {
+        "signConvention": "+C free Mx court, -C garden; independently imposed self-balanced pair, not actual roof response",
+        "portalIntervals": [
+          {
+            "portalId": "portal-court",
+            "aggregateNecessaryInterval": [
+              -20.688586449129485,
+              -17.93489120033863
+            ],
+            "commonShiftInterval": [
+              -20.68443422896074,
+              -17.938061312480773
+            ]
+          },
+          {
+            "portalId": "portal-garden",
+            "aggregateNecessaryInterval": [
+              -21.854628677375725,
+              -16.76159421956486
+            ],
+            "commonShiftInterval": [
+              -21.854628677375672,
+              -16.761594219564902
+            ]
+          }
+        ],
+        "aggregateOverlap": [
+          -20.688586449129485,
+          -17.93489120033863
+        ],
+        "allocationOverlap": [
+          -20.68443422896074,
+          -17.938061312480773
+        ],
+        "endpointPressureHeld": true,
+        "trials": [
+          {
+            "role": "aggregate-closest-boundary",
+            "transferredRollCoupleKnm": -17.93489120033863,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-suction-aggregate-closest-boundary",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": -1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-suction-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    0.6730337690670822,
+                    9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-suction-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -0.6730337690670822,
+                    9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-suction-aggregate-closest-boundary",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    -0.1,
+                    -0.15,
+                    0.25
+                  ],
+                  "momentKnm": [
+                    -0.02,
+                    0.01,
+                    -0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0.5,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                -0.003,
+                -0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 13.38044338576707,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      7979.910320073038
+                    ],
+                    "forceKn": 5.792895520653399,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            7980.530960219113
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 2.1483195081169018,
+                          "centroidMm": 7979.910320073038
+                        }
+                      ],
+                      "peakMpa": 75.99994171299367,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      7979.363078692481
+                    ],
+                    "forceKn": 7.58754786511367,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": false,
+                      "reason": "resultant at/outside finite face",
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -1.3768476243954244,
+                "possibleNormalFirstYBoundsKnm": [
+                  -1.3768476243954266,
+                  1.3768476243954266
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": false,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 24.74749493591294,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11722.989262718827
+                    ],
+                    "forceKn": 12.595999645837285,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11628.167788156483,
+                            11770.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.01406151232605727,
+                          "centroidMm": 11722.989262718827
+                        }
+                      ],
+                      "peakMpa": 1.0816415528485739,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11722.989262718824
+                    ],
+                    "forceKn": 12.151495290075657,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11628.167788156472,
+                            11770.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.01406151232605619,
+                          "centroidMm": 11722.989262718824
+                        }
+                      ],
+                      "peakMpa": 1.0434711499322906,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": 1.373220248131679,
+                "possibleNormalFirstYBoundsKnm": [
+                  -2.5465172289054325,
+                  2.5465172289054325
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": false,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -19.42604207265051,
+                -1.2561474509819681,
+                -8.53815569285997,
+                -0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 14.290920540648617,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.446821558861088,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 0.6882999731408045,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                -0.1,
+                -0.15,
+                0,
+                0,
+                0,
+                -0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -19.42604207265051,
+                -1.2561474509819681,
+                -8.53815569285997,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  -0.1,
+                  -0.15,
+                  0
+                ],
+                "momentKnm": [
+                  0,
+                  0,
+                  -0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  0,
+                  -1.6653345369377348e-14,
+                  -7.105427357601002e-15,
+                  -5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  3.730349362740526e-14,
+                  7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -52.98415237638696,
+                -518.5071457336459,
+                349.8852925699641,
+                -0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -52.98415237638694,
+                -518.4801457336458,
+                349.86729256996415,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -2.1316282072803006e-14,
+                -0.027000000000043656,
+                0.01799999999997226,
+                -0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -1.7763568394002505e-14,
+                -2.4116125763029572e-14,
+                -4.357972316348935e-14,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -1.4210854715202004e-14,
+              0,
+              0,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          },
+          {
+            "role": "common-shift-closest-boundary",
+            "transferredRollCoupleKnm": -17.938061312480773,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-suction-common-shift-closest-boundary",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": -1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-suction-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    0.6698636569249388,
+                    9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-suction-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -0.6698636569249388,
+                    9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-suction-common-shift-closest-boundary",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    -0.1,
+                    -0.15,
+                    0.25
+                  ],
+                  "momentKnm": [
+                    -0.02,
+                    0.01,
+                    -0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0.5,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                -0.003,
+                -0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 13.38044338576707,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      7980.147241380557
+                    ],
+                    "forceKn": 5.792895520653399,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            7981.24172414167
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 1.2182314612041774,
+                          "centroidMm": 7980.147241380557
+                        }
+                      ],
+                      "peakMpa": 43.096718013610534,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      7979.6
+                    ],
+                    "forceKn": 7.58754786511367,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": false,
+                      "reason": "resultant at/outside finite face",
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -1.373677512253285,
+                "possibleNormalFirstYBoundsKnm": [
+                  -1.3768476243954266,
+                  1.3768476243954266
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": false,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 24.74749493591294,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11722.861164414318
+                    ],
+                    "forceKn": 12.595999645837285,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11627.783493242956,
+                            11770.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.014023622128167306,
+                          "centroidMm": 11722.861164414318
+                        }
+                      ],
+                      "peakMpa": 1.0787269579221452,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11722.861164414315
+                    ],
+                    "forceKn": 12.151495290075657,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11627.783493242945,
+                            11770.4
+                          ],
+                          "shape": "triangular-partial",
+                          "minPerMm": 0,
+                          "maxPerMm": 0.014023622128166234,
+                          "centroidMm": 11722.861164414315
+                        }
+                      ],
+                      "peakMpa": 1.040659409100536,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": 1.3700501359895445,
+                "possibleNormalFirstYBoundsKnm": [
+                  -2.5465172289054325,
+                  2.5465172289054325
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": false,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -19.42604207265051,
+                -1.2579451027430337,
+                -8.53815569285997,
+                -0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 14.289935525985019,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.446821558861088,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 0.6892849878044021,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                -0.1,
+                -0.15,
+                0,
+                0,
+                0,
+                -0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -19.42604207265051,
+                -1.2579451027430337,
+                -8.53815569285997,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  -0.1,
+                  -0.15,
+                  0
+                ],
+                "momentKnm": [
+                  0,
+                  0,
+                  -0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  0,
+                  -2.0650148258027912e-14,
+                  -7.105427357601002e-15,
+                  -5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  4.618527782440651e-14,
+                  7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -52.98415237638696,
+                -518.5071457336459,
+                349.8852925699641,
+                -0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -52.98415237638693,
+                -518.4801457336458,
+                349.8672925699641,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -2.842170943040401e-14,
+                -0.027000000000043656,
+                0.018000000000029104,
+                -0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -2.4868995751603507e-14,
+                -2.7668839441830073e-14,
+                1.3263695697318667e-14,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -2.842170943040401e-14,
+              0,
+              5.684341886080802e-14,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          },
+          {
+            "role": "strict-interior",
+            "transferredRollCoupleKnm": -19.311247770720755,
+            "transferPairResidual": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "control": {
+              "id": "unit-normal-suction-strict-interior",
+              "kind": "correlated-interface-control",
+              "sourceIdentity": "435864596cab376576c59b2167243bda18d6c616b56e6413f6f4b6edbcacc0fe",
+              "gf": 1,
+              "qf": 1,
+              "tieKn": -1,
+              "actions": [
+                {
+                  "id": "portal-court",
+                  "caseId": "unit-normal-suction-strict-interior",
+                  "atXYZMm": [
+                    7300,
+                    8082.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    -3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    -0.7033228013150428,
+                    9.313078125000006,
+                    4.342759650683296
+                  ]
+                },
+                {
+                  "id": "portal-garden",
+                  "caseId": "unit-normal-suction-strict-interior",
+                  "atXYZMm": [
+                    7300,
+                    11667.5,
+                    3679.6
+                  ],
+                  "forceKn": [
+                    0,
+                    3.340584346679456,
+                    7.163906249999999
+                  ],
+                  "momentKnm": [
+                    0.7033228013150428,
+                    9.313078125000006,
+                    -4.342759650683296
+                  ]
+                },
+                {
+                  "id": "lower-grid",
+                  "caseId": "unit-normal-suction-strict-interior",
+                  "atXYZMm": [
+                    8070,
+                    8050,
+                    -180
+                  ],
+                  "forceKn": [
+                    -0.1,
+                    -0.15,
+                    0.25
+                  ],
+                  "momentKnm": [
+                    -0.02,
+                    0.01,
+                    -0.03
+                  ]
+                }
+              ],
+              "motion": {
+                "offsetXYMm": [
+                  0.1,
+                  0.2
+                ],
+                "bodyRiseMm": 0.5,
+                "rotationRad": [
+                  0.001,
+                  -0.002
+                ]
+              },
+              "tieMomentKnm": [
+                -0.003,
+                -0.025
+              ]
+            },
+            "finiteNativeSeats": [
+              {
+                "portalId": "portal-court",
+                "normalResultantKn": 13.38044338576707,
+                "contacts": [
+                  {
+                    "id": "portal-court/west",
+                    "atXYMm": [
+                      4459.375,
+                      8082.773620690278
+                    ],
+                    "forceKn": 5.792895520653399,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      7979.6,
+                      4541.25,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            8185.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0048203242001946325,
+                          "maxPerMm": 0.004897848783284508,
+                          "centroidMm": 8082.773620690278
+                        }
+                      ],
+                      "peakMpa": 0.17326855742000935,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-court/east",
+                    "atXYMm": [
+                      7540.625,
+                      8082.226379309722
+                    ],
+                    "forceKn": 7.58754786511367,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      7979.6,
+                      7622.5,
+                      8185.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            7979.6,
+                            8185.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0048203242001946325,
+                          "maxPerMm": 0.004897848783284508,
+                          "centroidMm": 8082.226379309722
+                        }
+                      ],
+                      "peakMpa": 0.22694755468250352,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -0.000491054013300648,
+                "possibleNormalFirstYBoundsKnm": [
+                  -1.3768476243954266,
+                  1.3768476243954266
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              },
+              {
+                "portalId": "portal-garden",
+                "normalResultantKn": 24.74749493591294,
+                "contacts": [
+                  {
+                    "id": "portal-garden/west",
+                    "atXYMm": [
+                      4459.375,
+                      11667.373267081839
+                    ],
+                    "forceKn": 12.595999645837285,
+                    "contactRectXYXYMm": [
+                      4377.5,
+                      11564.6,
+                      4541.25,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            4377.5,
+                            4541.25
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 4459.375
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11770.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004841132957900071,
+                          "maxPerMm": 0.00487704002557907,
+                          "centroidMm": 11667.373267081839
+                        }
+                      ],
+                      "peakMpa": 0.3751523324270426,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  },
+                  {
+                    "id": "portal-garden/east",
+                    "atXYMm": [
+                      7540.625,
+                      11667.373267081835
+                    ],
+                    "forceKn": 12.151495290075657,
+                    "contactRectXYXYMm": [
+                      7458.75,
+                      11564.6,
+                      7622.5,
+                      11770.4
+                    ],
+                    "contact": {
+                      "nonnegativeFiniteWitness": true,
+                      "axes": [
+                        {
+                          "extentMm": [
+                            7458.75,
+                            7622.5
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.0061068702290076335,
+                          "maxPerMm": 0.0061068702290076335,
+                          "centroidMm": 7540.625
+                        },
+                        {
+                          "extentMm": [
+                            11564.6,
+                            11770.4
+                          ],
+                          "shape": "linear",
+                          "minPerMm": 0.004841132957899555,
+                          "maxPerMm": 0.004877040025579585,
+                          "centroidMm": 11667.373267081835
+                        }
+                      ],
+                      "peakMpa": 0.36191345893337884,
+                      "residual": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "resistanceAccepted": false
+                    }
+                  }
+                ],
+                "demandedFirstYAboutStationKnm": -0.0031363222504469405,
+                "possibleNormalFirstYBoundsKnm": [
+                  -2.5465172289054325,
+                  2.5465172289054325
+                ],
+                "minimumMissingTransverseMomentKnm": 0,
+                "bothFiniteWitnesses": true,
+                "actualTransverseRestraintAccepted": false
+              }
+            ],
+            "allFourFiniteGeometry": true,
+            "lowerProjection": {
+              "originXYZMm": [
+                8070,
+                8050,
+                -180
+              ],
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -19.42604207265051,
+                -2.036627667978856,
+                -8.53815569285997,
+                -0.03
+              ],
+              "heads": [
+                {
+                  "id": "P30",
+                  "downKn": 13.86326014777361,
+                  "atXYMm": [
+                    7500,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P37-relocated",
+                  "downKn": 4.446821558861088,
+                  "atXYMm": [
+                    8070,
+                    8050
+                  ]
+                },
+                {
+                  "id": "P31",
+                  "downKn": 1.1159603660158115,
+                  "atXYMm": [
+                    7500,
+                    9875
+                  ]
+                }
+              ],
+              "negativeHeadIds": [],
+              "unresolvedWrenchBeforePlaceholderKnKnm": [
+                -0.1,
+                -0.15,
+                0,
+                0,
+                0,
+                -0.03
+              ],
+              "projectedNormalWrenchKnKnm": [
+                0,
+                0,
+                -19.42604207265051,
+                -2.036627667978856,
+                -8.53815569285997,
+                0
+              ],
+              "unresolvedPort": {
+                "id": "grid UNQUALIFIED horizontal/torsion",
+                "atXYZMm": [
+                  8070,
+                  8050,
+                  -180
+                ],
+                "forceKn": [
+                  -0.1,
+                  -0.15,
+                  0
+                ],
+                "momentKnm": [
+                  0,
+                  0,
+                  -0.03
+                ]
+              },
+              "unresolvedPortIsPhysicalExitOrReaction": false,
+              "wrenchResidual": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "compatibleGridOrSiteResistanceAccepted": false
+            },
+            "lowerStockContained": true,
+            "unqualifiedLocalPortalWrenches": [
+              {
+                "id": "portal-court",
+                "unresolved": [
+                  0,
+                  -3.340584346679456,
+                  0,
+                  -1.800404443585979e-14,
+                  -7.105427357601002e-15,
+                  -5.146587759103034
+                ]
+              },
+              {
+                "id": "portal-garden",
+                "unresolved": [
+                  0,
+                  3.340584346679456,
+                  -3.552713678800501e-15,
+                  3.644870863461769e-14,
+                  7.105427357601002e-15,
+                  5.146587759103034
+                ]
+              }
+            ],
+            "beforeUnqualifiedPlaceholders": {
+              "incomingWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -52.98415237638696,
+                -518.5071457336459,
+                349.8852925699641,
+                -0.4354999999999998
+              ],
+              "projectedNormalAllocationWrenchKnKnm": [
+                0,
+                0,
+                -52.98415237638694,
+                -518.4801457336458,
+                349.8672925699641,
+                0
+              ],
+              "actualUnresolvedWrenchKnKnm": [
+                -0.1,
+                -0.15,
+                -2.1316282072803006e-14,
+                -0.027000000000043656,
+                0.018000000000029104,
+                -0.4354999999999998
+              ],
+              "placeholderAccountingResidual": [
+                0,
+                0,
+                -1.7763568394002505e-14,
+                -2.2339768923629322e-14,
+                1.3263695697318667e-14,
+                0
+              ],
+              "allPhysicalExitsOrReactionsQualified": false,
+              "note": "Unresolved local obligations remain even if global vector sum cancels. Adding named placeholders checks algebra only; it cannot close a physical path."
+            },
+            "accountingResidual": [
+              0,
+              0,
+              -1.4210854715202004e-14,
+              0,
+              5.684341886080802e-14,
+              0
+            ],
+            "actualTransferCouplePathAccepted": false,
+            "physicalClosureAccepted": false
+          }
+        ],
+        "realTransferCouplePathAccepted": false,
+        "structuralAcceptance": false
+      },
+      "controlBasis": "unit-correlated-up",
+      "independentControlBasis": "selected grid vector, T sign/magnitude and connector couple are independent chosen controls, never induced from roof pressure",
+      "actualPressureCoefficientAndHeelDemandAvailable": false
+    }
+  ],
+  "receipts": {
+    "roofDependent": "326e28baba1c65c8f87c299e8a9d75ec2e584e65ea6e8d2697842249aefc1112",
+    "nativeGravity": "473d70392c4f13a8beb1f52ec7bb9abf9cda602ae93ae5059fb2bdb9e30cbe54",
+    "unrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    }
+  },
+  "holds": [
+    "real roof pressure field/coefficients and load combinations absent",
+    "actual roof-to-heel/portal distribution and restraint, movement and compatible action unresolved",
+    "other unclipped fields and whole-house responses not represented",
+    "no tensile pad, rod compression, foundation or material capacity credit"
+  ],
+  "completeSignedPathAccepted": false,
+  "actualRoofActionsAvailable": false,
+  "constructionReadiness": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "str-court-east-upper-reverse/1",
+  "id": "portal-court/east/keyed-upper-reverse-capture",
+  "units": "mm",
+  "scope": "shop geometry trial, not weld, mechanical product or tie resistance",
+  "collar": {
+    "enabled": true,
+    "squareMm": 56,
+    "depthMm": 7,
+    "holeSquareMm": 34,
+    "axialGapMm": 0.5,
+    "assembledGapToleranceMm": 0.25,
+    "centeringToleranceEachMm": 0.25,
+    "clockingToleranceDeg": 0.25,
+    "grooveMouthSquareMm": 42,
+    "grooveDepthMm": 4,
+    "closedSeam": true,
+    "flushWeldProjectionMm": 0
+  },
+  "shopSizeToleranceMm": 0.25,
+  "pairedArmToP1SetoutMaxMm": 10,
+  "captureTrialNormalKn": 1
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "str-court-east-collector-loaded-choice/1",
+  "preferredMastVariant": "strengthening",
+  "headerDiaphragmThicknessMm": 12,
+  "anchorRodDiameterMm": 20,
+  "anchorHoleDiameterMm": 22,
+  "anchorNutCircumMm": 40,
+  "anchorDuctDiameterMm": 40,
+  "anchorDuctSettingMm": 20,
+  "anchorToolRadiusMm": 28.7,
+  "anchorRowOffsetMm": 65,
+  "braceOuterWidthMm": 40,
+  "braceOuterDepthMm": 40,
+  "braceWallMm": 4
+}

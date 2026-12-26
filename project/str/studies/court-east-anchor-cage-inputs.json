@@ -1,0 +1,8 @@
+{
+  "schema": "str-court-east-anchor-cage-case/1",
+  "units": "mm",
+  "datum": "native /10 ground FFL",
+  "id": "portal-court/east/anchor-cage",
+  "sourceIdentity": "38a990a6db7062acdac4136ee9e9dc75b93d78f475e237cd236454d8674156a0",
+  "previousMechanicalIdentity": "7540d9fef9d91f9410bf31aa7cc34c19e3e2a53821c847922836e7393d9bc2ae"
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "str-court-east-joined-base-case/1",
+  "units": "mm",
+  "datum": "native /10 ground FFL",
+  "id": "portal-court/east/joined-upper-base",
+  "sourceIdentity": "23f28acb0a22ab78c1df27396d6c4a4cbdf17b6a6d02de9f0362163c70423df1",
+  "previousComparisonIdentity": "8783fc255bf5bbfcbb9d95e8c3e2c6369791bca16fcfc14dcde403eadf1d59e1",
+  "relativeSettingMm": 10,
+  "main": {
+    "id": "court-north-arm",
+    "box": [
+      7520,
+      7992.5,
+      3750,
+      8172.5,
+      8172.5,
+      3790
+    ]
+  },
+  "stem": {
+    "id": "joined-divider-rear-east-stem",
+    "box": [
+      7532.5,
+      8172.5,
+      3750,
+      7712.5,
+      8417.5,
+      3790
+    ]
+  },
+  "seats": [
+    {
+      "id": "west",
+      "kind": "steel",
+      "supportId": "portal-court/east",
+      "box": [
+        7520,
+        7992.5,
+        3679.6,
+        7600,
+        8172.5,
+        3750
+      ]
+    },
+    {
+      "id": "east",
+      "kind": "plank",
+      "supportId": "east-gallery-north/P1",
+      "box": [
+        7950,
+        7992.5,
+        3670,
+        8172.5,
+        8172.5,
+        3750
+      ]
+    },
+    {
+      "id": "south",
+      "kind": "direct-wall-trial",
+      "supportId": "loggia-east-weather",
+      "box": [
+        7570,
+        8245,
+        3460,
+        7675,
+        8287.5,
+        3750
+      ]
+    },
+    {
+      "id": "north",
+      "kind": "direct-wall-trial",
+      "supportId": "loggia-east-weather",
+      "box": [
+        7570,
+        8287.5,
+        3460,
+        7610,
+        8407.5,
+        3750
+      ]
+    }
+  ]
+}

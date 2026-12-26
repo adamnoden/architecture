@@ -1,0 +1,33 @@
+{
+  "schema": "str-court-east-collector-choice/1",
+  "sourceIdentity": "7117ad9de1cb4d010ed0602f3d9cdb75b86d8afc56682306c60536c4ffbad079",
+  "settingMm": 20,
+  "shopRelativeMm": 1,
+  "weldToeMm": 4,
+  "joinedClosureRelativeMm": 5,
+  "plateOutboardInsetMm": 20,
+  "gardenEastPlateInsetMm": 26,
+  "plateInboardEndMm": 140,
+  "plateHalfWidthYMm": 60,
+  "seatTopZMm": 3790,
+  "mastInsetMm": 44,
+  "gardenEastMastInsetMm": 52.5,
+  "mastWidthXMm": 32,
+  "mastWidthYMm": 90,
+  "mastWallMm": 6,
+  "roof": {
+    "raiseRailMm": 130,
+    "headerHalfWidthYMm": 60,
+    "headerOuterReachMm": 40,
+    "headerEndToeMm": 6,
+    "headerWallMm": 8,
+    "lowerBottomZMm": 6660,
+    "lowerDepthMm": 40,
+    "lowerWidthMm": 60,
+    "lowerWallMm": 6,
+    "lowerEndInsetMm": 120,
+    "webThicknessMm": 12
+  },
+  "courtWestMastInsetMm": 42.5,
+  "movementScreenMm": 3
+}

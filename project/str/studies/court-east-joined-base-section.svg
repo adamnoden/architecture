@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1680 1188" role="img" aria-labelledby="title desc"><title id="title">Court-east joined upper T-base and captive restraint detail</title><desc id="desc">Dimensioned architectural plan and sections from current native source and proposed joined seat and captive tie geometry. No construction acceptance.</desc>
+<defs><pattern id="concrete" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#eee8dc"/><path d="M2 2l2 1 M8 7l-1 2" stroke="#aa9c83" stroke-width="1"/></pattern><pattern id="masonry" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ebede7"/><path d="M0 0V8" stroke="#adbaa9" stroke-width="1"/></pattern><pattern id="new" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#dcebe7"/><path d="M0 0V9" stroke="#74aba2" stroke-width="1.25"/></pattern></defs>
+<style>text{font-family:Arial,sans-serif;fill:#23332e}.heading{font-size:31px;font-weight:600}.sub{font-size:16px;fill:#516b63}.section{font-size:21px;font-weight:600}.label{font-size:14px}.small,.note{font-size:12px}.key{font-size:14px;font-weight:bold}.dimtxt{font-size:12px;fill:#386967}.hold{font-size:13px;fill:#9b4034;font-weight:bold}.rule{stroke:#c8d1c9;stroke-width:1;fill:none}.line,.leader,.dim{stroke:#63796f;stroke-width:1.2;fill:none}.axis,.projection,.reserve,.reject{fill:none;stroke-width:1.4;stroke-dasharray:6 4;stroke:#6a7d76}.axis,.reserve{stroke:#28716c}.reject{stroke:#a34b3f}.existing{fill:#efebe2;stroke:#766e5e;stroke-width:1.5}.steel{fill:#718f91;stroke:#31575a;stroke-width:1.5}.concrete{fill:url(#concrete);stroke:#817764;stroke-width:1.4}.masonry{fill:url(#masonry);stroke:#6d8177;stroke-width:1.4}.new{fill:url(#new);stroke:#28716c;stroke-width:1.6}.proposed,.metal{fill:#b8d7cd;stroke:#28716c;stroke-width:1.8}.outline{fill:none;stroke:#28716c;stroke-width:1.8}.void{fill:#faf9f5;stroke:#28716c;stroke-width:1.3}.bearing{fill:#c6c9ab;stroke:#7f875f;stroke-width:1.4}</style><rect width="1680" height="1188" fill="#faf9f5"/>
+<text x="54" y="54" class="heading" text-anchor="start">Court-east portal · integral upper T-base and captive restraint</text>
+<text x="55" y="84" class="sub" text-anchor="start">Pre-site geometry and load-path comparison · common mm datum · all connection and seat duties held</text>
+<text x="1625" y="54" class="key" text-anchor="end">STR  /  COURT-EAST</text>
+<text x="1625" y="84" class="sub" text-anchor="end">Ground 3100 clear · FIRST target 2750 · no loft</text>
+<polyline class="rule" points="54,101 1626,101"/>
+<rect x="56" y="115" width="25" height="16" class="concrete"/>
+<text x="90" y="128" class="small" text-anchor="start">Existing floor / pad</text>
+<rect x="262" y="115" width="25" height="16" class="steel"/>
+<text x="296" y="128" class="small" text-anchor="start">Existing steel</text>
+<rect x="443" y="115" width="25" height="16" class="new"/>
+<text x="477" y="128" class="small" text-anchor="start">New collector / seats</text>
+<rect x="683" y="115" width="25" height="16" class="projection"/>
+<text x="717" y="128" class="small" text-anchor="start">Upper wall projection</text>
+<rect x="928" y="115" width="25" height="16" class="metal"/>
+<text x="962" y="128" class="small" text-anchor="start">Mechanical trial</text>
+<rect x="1110" y="115" width="25" height="16" class="reject"/>
+<text x="1144" y="128" class="small" text-anchor="start">Rejected trial</text>
+<text x="1625" y="128" class="hold" text-anchor="end">No capacity or construction acceptance</text>
+<polyline class="rule" points="54,144 1626,144"/>
+<polyline class="rule" points="827,155 827,1110"/>
+<polyline class="rule" points="54,623 1626,623"/>
+<text x="56" y="174" class="section" text-anchor="start">A   Joined court / divider / rear-east collector</text>
+<text x="56" y="198" class="note" text-anchor="start">1:6 at A3 · north ↑ · wall projections and seat footprints superimposed</text>
+<rect x="103.833" y="225" width="218.333" height="340" class="masonry"/>
+<rect x="499.667" y="551.667" width="105" height="13.333" class="concrete"/>
+<rect x="255.5" y="341.667" width="349.167" height="203.333" class="concrete"/>
+<rect x="78" y="225" width="92.5" height="166.4" class="concrete"/>
+<rect x="216.333" y="225" width="388.333" height="108.333" class="concrete"/>
+<rect x="213" y="225" width="3.333" height="108.333" class="bearing"/>
+<rect x="255.5" y="545" width="349.167" height="3.333" class="bearing"/>
+<rect x="255.5" y="338.333" width="349.167" height="3.333" class="bearing"/>
+<rect x="499.667" y="548.333" width="105" height="3.333" class="bearing"/>
+<rect x="78" y="391.4" width="135" height="16.667" class="bearing"/>
+<rect x="103.833" y="376.667" width="133.333" height="188.333" class="concrete"/>
+<rect x="103.833" y="408.067" width="109.167" height="137.2" class="steel"/>
+<rect x="255.5" y="440" width="165.833" height="73.333" class="reserve"/>
+<rect x="348" y="440" width="73.333" height="73.333" class="void"/>
+<rect x="213" y="450" width="198.333" height="53.333" class="metal"/>
+<rect x="213" y="450" width="13.333" height="53.333" class="metal"/>
+<rect x="144.667" y="416.667" width="53.333" height="120" class="new"/>
+<rect x="431.333" y="416.667" width="148.333" height="120" class="new"/>
+<rect x="178" y="340" width="70" height="28.333" class="new"/>
+<rect x="178" y="260" width="26.667" height="80" class="new"/>
+<rect x="78" y="430" width="488.333" height="93.333" class="projection"/>
+<rect x="473" y="523.333" width="93.333" height="41.667" class="projection"/>
+<rect x="166.333" y="225" width="93.333" height="195" class="projection"/>
+<rect x="166.333" y="266.667" width="438.333" height="143.333" class="projection"/>
+<polyline class="outline" points="144.667,536.667 579.667,536.667 579.667,416.667 273,416.667 273,253.333 153,253.333 153,416.667 144.667,416.667 144.667,536.667"/>
+<polyline class="axis" points="78,476.667 604.667,476.667"/>
+<text x="65" y="471.667" class="key" text-anchor="start">B</text>
+<polyline class="axis" points="191.333,565 191.333,225"/>
+<text x="197.333" y="237" class="key" text-anchor="start">C</text>
+<circle cx="384.667" cy="476.667" r="13.333" class="metal"/>
+<polyline class="dim" points="153,209 153,219"/>
+<polyline class="dim" points="273,209 273,219"/>
+<polyline class="dim" points="153,214 273,214"/>
+<text x="213" y="208" class="dimtxt" text-anchor="middle">180 stem</text>
+<polyline class="dim" points="144.667,578 144.667,588"/>
+<polyline class="dim" points="579.667,578 579.667,588"/>
+<polyline class="dim" points="144.667,583 579.667,583"/>
+<text x="362.167" y="577" class="dimtxt" text-anchor="middle">652.5 main arm</text>
+<polyline class="dim" points="283,253.333 293,253.333"/>
+<polyline class="dim" points="283,416.667 293,416.667"/>
+<polyline class="dim" points="288,253.333 288,416.667"/>
+<text x="296" y="331" class="dimtxt" text-anchor="start">245</text>
+<polyline class="dim" points="80,604 80,614"/>
+<polyline class="dim" points="146.667,604 146.667,614"/>
+<polyline class="dim" points="80,609 146.667,609"/>
+<text x="113.333" y="603" class="dimtxt" text-anchor="middle">100 mm</text>
+<text x="620" y="246" class="key" text-anchor="start">Joined T · continuous plan</text>
+<text x="620" y="265" class="small" text-anchor="start">40 deep · Z3750–3790</text>
+<polyline class="leader" points="614,252 263,260"/>
+<text x="620" y="300" class="key" text-anchor="start">South / north wall seats</text>
+<text x="620" y="319" class="small" text-anchor="start">105×42.5 / 40×120</text>
+<polyline class="leader" points="614,306 244.667,343.333"/>
+<text x="620" y="354" class="key" text-anchor="start">Rear-east / divider crossing</text>
+<text x="620" y="373" class="small" text-anchor="start">Gross overlap reconciled</text>
+<polyline class="leader" points="614,360 259.667,400"/>
+<text x="620" y="408" class="key" text-anchor="start">east-gallery-north/P1</text>
+<text x="620" y="427" class="small" text-anchor="start">Native units / closures shown</text>
+<polyline class="leader" points="614,414 458,496.667"/>
+<text x="620" y="462" class="key" text-anchor="start">Portal end / cleat</text>
+<text x="620" y="481" class="small" text-anchor="start">X7880 / Y8082.5</text>
+<polyline class="leader" points="614,468 384.667,476.667"/>
+<text x="620" y="516" class="hold" text-anchor="start">Bedding / setting held</text>
+<text x="620" y="535" class="small" text-anchor="start">Wall and plank edge margins</text>
+<polyline class="leader" points="614,522 573,524.667"/>
+<text x="851" y="174" class="section" text-anchor="start">B   Court floor edge / X–Z cut</text>
+<text x="851" y="198" class="note" text-anchor="start">1:8 at A3 · Y8082.5 · through P1 aperture and captive tie</text>
+<rect x="892.375" y="530" width="163.75" height="60" class="masonry"/>
+<rect x="892.375" y="430" width="100" height="100" class="concrete"/>
+<rect x="892.375" y="320.2" width="81.875" height="104.8" class="steel"/>
+<rect x="1006.125" y="325" width="276.875" height="100" class="concrete"/>
+<rect x="1006.125" y="325" width="124.375" height="37.5" class="void"/>
+<rect x="1075.5" y="325" width="55" height="100" class="void"/>
+<rect x="974.25" y="320.2" width="148.75" height="10" class="metal"/>
+<rect x="974.25" y="330.2" width="10" height="84.8" class="metal"/>
+<rect x="1093" y="320.2" width="20" height="269.8" class="reserve"/>
+<rect x="1095" y="320.2" width="16" height="10" class="metal"/>
+<rect x="1089" y="316.2" width="28" height="4" class="metal"/>
+<rect x="1095" y="330.2" width="16" height="22.5" class="metal"/>
+<rect x="1098" y="337.7" width="10" height="252.3" class="steel"/>
+<rect x="923" y="285" width="40" height="35.2" class="new"/>
+<rect x="1138" y="285" width="111.25" height="40" class="new"/>
+<rect x="923" y="265" width="326.25" height="20" class="proposed"/>
+<rect x="923" y="260" width="326.25" height="5" class="bearing"/>
+<rect x="873" y="225" width="366.25" height="35" class="masonry"/>
+<rect x="1169.25" y="225" width="70" height="35" class="masonry"/>
+<polyline class="projection" points="873,260 1283,260"/>
+<polyline class="dim" points="1138,606 1138,616"/>
+<polyline class="dim" points="1249.25,606 1249.25,616"/>
+<polyline class="dim" points="1138,611 1249.25,611"/>
+<text x="1193.625" y="605" class="dimtxt" text-anchor="middle">222.5 east seat</text>
+<text x="1310" y="241" class="key" text-anchor="start">FIRST FFL +3800</text>
+<polyline class="leader" points="1304,238 1244.25,260"/>
+<text x="1310" y="284" class="key" text-anchor="start">Joined collector vs tie</text>
+<text x="1310" y="303" class="small" text-anchor="start">62.4 gap to flange; 12.4 after setting</text>
+<polyline class="leader" points="1304,290 1121,316.2"/>
+<text x="1310" y="346" class="key" text-anchor="start">Retained P1 · 200 deep</text>
+<text x="1310" y="365" class="small" text-anchor="start">75 top recess / 110 aperture</text>
+<polyline class="leader" points="1304,350 1140.5,347.5"/>
+<text x="1310" y="408" class="key" text-anchor="start">Continuous dry tie reservation</text>
+<text x="1310" y="427" class="small" text-anchor="start">No gravity load assigned to cleat</text>
+<polyline class="leader" points="1304,411 1103,460"/>
+<text x="1310" y="471" class="key" text-anchor="start">Native lower wall / pad</text>
+<text x="1310" y="490" class="small" text-anchor="start">No raised C seat reinstated</text>
+<polyline class="leader" points="1304,477 984.875,520"/>
+<text x="1310" y="540" class="hold" text-anchor="start">Local bearing / transfer held</text>
+<text x="1310" y="560" class="small" text-anchor="start">Fire, seal, movement / capacity held</text>
+<polyline class="dim" points="874,604 874,614"/>
+<polyline class="dim" points="924,604 924,614"/>
+<polyline class="dim" points="874,609 924,609"/>
+<text x="899" y="603" class="dimtxt" text-anchor="middle">100 mm</text>
+<text x="56" y="655" class="section" text-anchor="start">C   Joined stem / Y–Z cut through both direct seats</text>
+<text x="56" y="679" class="note" text-anchor="start">1:6 at A3 · X7590 · pad and 40-wide north seat retained</text>
+<rect x="79" y="972.667" width="386.667" height="133.333" class="masonry"/>
+<rect x="100.667" y="972.667" width="200" height="133.333" class="concrete"/>
+<rect x="132.067" y="826.267" width="137.2" height="139.733" class="steel"/>
+<rect x="269.267" y="832.667" width="16.667" height="133.333" class="bearing"/>
+<rect x="140.667" y="779.333" width="120" height="46.933" class="new"/>
+<rect x="309" y="779.333" width="28.333" height="193.333" class="new"/>
+<rect x="337.333" y="779.333" width="80" height="193.333" class="new"/>
+<rect x="140.667" y="752.667" width="120" height="26.667" class="proposed"/>
+<rect x="260.667" y="752.667" width="163.333" height="26.667" class="proposed"/>
+<rect x="140.667" y="746" width="283.333" height="6.667" class="bearing"/>
+<rect x="154" y="706" width="93.333" height="40" class="masonry"/>
+<rect x="257.333" y="706" width="208.333" height="40" class="masonry"/>
+<rect x="267.333" y="706" width="143.333" height="40" class="masonry"/>
+<polyline class="projection" points="79,746 465.667,746"/>
+<polyline class="dim" points="300.667,980.667 309,980.667"/>
+<polyline class="leader" points="480,967 304.833,980.667"/>
+<text x="485" y="968" class="key" text-anchor="start">12.5 pad gap nominal</text>
+<text x="485" y="987" class="small" text-anchor="start">2.5 after one 10 shift;</text>
+<text x="485" y="1004" class="hold" text-anchor="start">Opposing 20 fails (held)</text>
+<text x="485" y="732" class="key" text-anchor="start">Continuous collector Z3750–3790</text>
+<text x="485" y="751" class="small" text-anchor="start">Divider / rear-east joined at stem</text>
+<text x="485" y="769" class="small" text-anchor="start">North overhang 10; 10 bed above</text>
+<polyline class="leader" points="479,739 418.667,752.667"/>
+<text x="485" y="803" class="key" text-anchor="start">South and north seat blocks</text>
+<text x="485" y="822" class="small" text-anchor="start">Common Z3460–3750; local width 40</text>
+<polyline class="leader" points="479,808 374,862.667"/>
+<text x="485" y="874" class="key" text-anchor="start">Existing portal pad ends</text>
+<text x="485" y="893" class="small" text-anchor="start">Y8232.5; no assumed new bearing</text>
+<polyline class="leader" points="479,879 297.333,992.667"/>
+<polyline class="dim" points="337.333,1093 337.333,1103"/>
+<polyline class="dim" points="417.333,1093 417.333,1103"/>
+<polyline class="dim" points="337.333,1098 417.333,1098"/>
+<text x="377.333" y="1092" class="dimtxt" text-anchor="middle">120 north seat</text>
+<polyline class="dim" points="80,1118 80,1128"/>
+<polyline class="dim" points="146.667,1118 146.667,1128"/>
+<polyline class="dim" points="80,1123 146.667,1123"/>
+<text x="113.333" y="1117" class="dimtxt" text-anchor="middle">100 mm</text>
+<text x="485" y="1042" class="hold" text-anchor="start">South seat resultant outside kern</text>
+<text x="485" y="1060" class="hold" text-anchor="start">Compression distribution / strength held</text>
+<text x="851" y="655" class="section" text-anchor="start">D   Captive mechanical restraint / local cuts</text>
+<text x="851" y="679" class="note" text-anchor="start">Upper and lower receiver details · both cut on dry tie axis · not fabrication detail</text>
+<text x="851" y="708" class="key" text-anchor="start">D1 • upper connection  1:5</text>
+<rect x="859" y="744.32" width="98" height="167.68" class="steel"/>
+<rect x="1008" y="752" width="203" height="160" class="concrete"/>
+<rect x="1008" y="752" width="199" height="60" class="void"/>
+<rect x="1119" y="752" width="88" height="160" class="void"/>
+<rect x="957" y="760.32" width="16" height="135.68" class="metal"/>
+<rect x="957" y="744.32" width="238" height="16" class="metal"/>
+<rect x="875" y="772" width="82" height="112" class="projection"/>
+<rect x="875" y="772" width="82" height="112" class="projection"/>
+<circle cx="907" cy="860" r="7.2" class="void"/>
+<circle cx="907" cy="860" r="6.4" class="steel"/>
+<circle cx="907" cy="796" r="7.2" class="void"/>
+<circle cx="907" cy="796" r="6.4" class="steel"/>
+<circle cx="939" cy="860" r="7.2" class="void"/>
+<circle cx="939" cy="860" r="6.4" class="steel"/>
+<circle cx="939" cy="796" r="7.2" class="void"/>
+<circle cx="939" cy="796" r="6.4" class="steel"/>
+<rect x="1149.4" y="744.32" width="27.2" height="16" class="void"/>
+<rect x="1150.2" y="744.32" width="25.6" height="16" class="metal"/>
+<rect x="1140.6" y="737.92" width="44.8" height="6.4" class="metal"/>
+<rect x="1150.2" y="760.32" width="25.6" height="36" class="metal"/>
+<rect x="1155" y="772.32" width="16" height="139.68" class="steel"/>
+<text x="1320" y="725" class="key" text-anchor="start">Paired web cheeks / four holes</text>
+<text x="1320" y="742" class="small" text-anchor="start">2 × 12 cheek; 4 × Ø18 / Ø16 trial</text>
+<polyline class="leader" points="1314,733 939,796"/>
+<text x="1320" y="766" class="key" text-anchor="start">Captive keyed receiver</text>
+<text x="1320" y="783" class="small" text-anchor="start">32 sq neck / 56 sq flange</text>
+<text x="1320" y="800" class="small" text-anchor="start">Rod Ø20; 30 engagement</text>
+<polyline class="leader" points="1314,774 1171,764.32"/>
+<text x="1320" y="817" class="small" text-anchor="start">34 square cut; flange 8 deep</text>
+<text x="1320" y="850" class="hold" text-anchor="start">Shop weld / bolt / movement held</text>
+<text x="1320" y="867" class="small" text-anchor="start">No field drilling or renewal assumed</text>
+<text x="1320" y="884" class="small" text-anchor="start">1 each shop insertion clearance</text>
+<text x="851" y="944" class="key" text-anchor="start">D2a • anchor 1:5</text>
+<text x="1023" y="944" class="key" text-anchor="start">D2b • translated ring 1:5</text>
+<text x="1330" y="944" class="key" text-anchor="start">D3 • sleeve  1:4</text>
+<rect x="858" y="956" width="144" height="148" class="concrete"/>
+<rect x="894" y="956" width="64" height="28" class="void"/>
+<rect x="914" y="984" width="44" height="16" class="void"/>
+<rect x="886" y="1060" width="72" height="16" class="metal"/>
+<rect x="922" y="1076" width="32" height="16" class="steel"/>
+<rect x="930" y="956" width="16" height="140" class="steel"/>
+<polyline class="dim" points="846,1000 856,1000"/>
+<polyline class="dim" points="846,1060 856,1060"/>
+<polyline class="dim" points="851,1000 851,1060"/>
+<text x="843" y="1026" class="dimtxt" text-anchor="end">75</text>
+<text x="858" y="1116" class="small" text-anchor="start">Z-495…-475 · 75 ligament</text>
+<text x="858" y="1131" class="small" text-anchor="start">230 beam / 350 cap below cut</text>
+<rect x="1035" y="974" width="120" height="120" class="projection"/>
+<rect x="1027" y="966" width="104" height="136" class="reserve"/>
+<rect x="1043" y="982" width="72" height="104" class="metal"/>
+<rect x="1051" y="990" width="64" height="88" class="projection"/>
+<rect x="1071" y="1010" width="44" height="48" class="reserve"/>
+<rect x="1043" y="982" width="104" height="104" class="reject"/>
+<rect x="1051" y="990" width="88" height="88" class="reject"/>
+<circle cx="1095" cy="1034" r="16" class="outline"/>
+<circle cx="1095" cy="1034" r="8" class="steel"/>
+<circle cx="1142.786" cy="1016.833" r="8.8" class="steel"/>
+<text x="1152.786" y="1021.833" class="small" text-anchor="start">H22</text>
+<circle cx="1142.786" cy="1103.167" r="8.8" class="steel"/>
+<text x="1152.786" y="1108.167" class="small" text-anchor="start">H22</text>
+<polyline class="leader" points="1187,1058 1142.786,1016.833"/>
+<text x="1192" y="972" class="key" text-anchor="start">90×130 plate</text>
+<text x="1192" y="989" class="small" text-anchor="start">80×110 formed duct</text>
+<text x="1192" y="1006" class="small" text-anchor="start">55×60 lower neck</text>
+<text x="1192" y="1023" class="small" text-anchor="start">110 shaft above</text>
+<text x="1192" y="1040" class="small" text-anchor="start">Nut edge 5; e20.672</text>
+<text x="1192" y="1057" class="hold" text-anchor="start">Old 130 / 110 clash</text>
+<text x="1192" y="1074" class="small" text-anchor="start">3.733 bar spare (20)</text>
+<text x="1192" y="1091" class="small" text-anchor="start">Rod 5 / -5 (10/20)</text>
+<text x="1192" y="1108" class="hold" text-anchor="start">Opp.20 deficit 1.267</text>
+<text x="1192" y="1125" class="hold" text-anchor="start">Co-jig / pressure held</text>
+<text x="1023" y="1131" class="small" text-anchor="start">Dashed teal: +20 envelope</text>
+<rect x="1350" y="976" width="40" height="110" class="metal"/>
+<rect x="1350" y="1086" width="40" height="10" class="steel"/>
+<rect x="1350" y="966" width="40" height="10" class="steel"/>
+<rect x="1360" y="956" width="20" height="50" class="steel"/>
+<rect x="1360" y="1056" width="20" height="45" class="steel"/>
+<text x="1450" y="978" class="key" text-anchor="start">110 long sleeve</text>
+<text x="1450" y="995" class="small" text-anchor="start">30 each; gap 50</text>
+<polyline class="leader" points="1444,1000 1390,1006"/>
+<text x="1450" y="1014" class="small" text-anchor="start">80 run-on from park</text>
+<text x="1450" y="1033" class="small" text-anchor="start">311.483 east sweep incl nut</text>
+<text x="1450" y="1052" class="small" text-anchor="start">22.311 aperture tilt reserve</text>
+<text x="1450" y="1071" class="hold" text-anchor="start">First fix only; renewal held</text>
+<text x="1450" y="1088" class="small" text-anchor="start">5° east first-fix tilt</text>
+<text x="1450" y="1105" class="small" text-anchor="start">Open panel Z350…630</text>
+<text x="1450" y="1122" class="small" text-anchor="start">5 pivot/stub gap after setting</text>
+<polyline class="rule" points="54,1140 1626,1140"/>
+<text x="56" y="1161" class="note" text-anchor="start">Native /10 geometry · joined-base + restraint + mechanical replays · translated historical H22 screen only · no capacity, movement, fire or ground acceptance.</text>
+<text x="1625" y="1161" class="note" text-anchor="end">STR-CE / d4c46188aaa3 / A3</text>
+</svg>

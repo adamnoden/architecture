@@ -1,0 +1,247 @@
+{
+  "schema": "str-court-east-loaded-had-timeout-diagnostic/1",
+  "scope": "Two actual local executions of the unchanged HAD source-auth test during G122. First ordinary isolated run failed. Second instrumented run passed. No test, checker, generator or CI gate changes; no claim of ordinary subsequently passing or of physical HAD acceptance.",
+  "verifiedSourceAtCapture": {
+    "freshMain": "0d9940a84ae897f5909cb67131e751c83dec3f4a",
+    "exactG121ReviewBase": "78fea21d1f9d22fc6316e734786ae17282d65254",
+    "integrationBranch": "work/str-court-east-loaded-20261225",
+    "workingTreeNodeVersionAtEvidenceCapture": "v24.24.0",
+    "nodeVersionDuringRunsNotLoggedSeparately": true,
+    "sources": {
+      "project/control/had-services-source-auth.test.ts": {
+        "workingTreeGitBlobSha1": "6b70a7aa0e2b083ece69b4862820590daff14fd7",
+        "freshMainGitBlobSha1": "6b70a7aa0e2b083ece69b4862820590daff14fd7",
+        "exactG121BaseGitBlobSha1": "6b70a7aa0e2b083ece69b4862820590daff14fd7"
+      },
+      "project/had/studies/check-services-source-auth.mjs": {
+        "workingTreeGitBlobSha1": "e9e9fb08faaab198c845a70cf1a07d7de1da7d64",
+        "freshMainGitBlobSha1": "e9e9fb08faaab198c845a70cf1a07d7de1da7d64",
+        "exactG121BaseGitBlobSha1": "e9e9fb08faaab198c845a70cf1a07d7de1da7d64"
+      },
+      "project/had/studies/open-north-loggia.mjs": {
+        "workingTreeGitBlobSha1": "88b2589aef8c5bc4816e08b911eafa845909f43b",
+        "freshMainGitBlobSha1": "88b2589aef8c5bc4816e08b911eafa845909f43b",
+        "exactG121BaseGitBlobSha1": "88b2589aef8c5bc4816e08b911eafa845909f43b"
+      },
+      "project/had/studies/fixtures/services-9476-prose-successor.json": {
+        "workingTreeGitBlobSha1": "2d8f7243fb87d350763f2bca3d103b89b9d14b7d",
+        "freshMainGitBlobSha1": "2d8f7243fb87d350763f2bca3d103b89b9d14b7d",
+        "exactG121BaseGitBlobSha1": "2d8f7243fb87d350763f2bca3d103b89b9d14b7d"
+      },
+      "project/had/studies/open-north-loggia.json": {
+        "workingTreeGitBlobSha1": "25faad2c4d40df2b7da7212f73808843a88d2f52",
+        "freshMainGitBlobSha1": "25faad2c4d40df2b7da7212f73808843a88d2f52",
+        "exactG121BaseGitBlobSha1": "25faad2c4d40df2b7da7212f73808843a88d2f52"
+      }
+    }
+  },
+  "unchangedLimitsMs": {
+    "nodeTest": 180000,
+    "outerCheckerSpawnSync": 150000,
+    "eachGeneratorSpawnSync": 120000
+  },
+  "ordinaryIsolatedRun": {
+    "sourceRawLog": "str-loaded-had-auth.log",
+    "instrumented": false,
+    "testPasses": 0,
+    "testFailures": 1,
+    "testElapsedMs": 150134.189707,
+    "runnerElapsedMs": 151074.414059,
+    "shellWallSeconds": 151.286,
+    "shellUserSeconds": 96.711,
+    "shellSystemSeconds": 2.756,
+    "observedOuterRunStatus": null,
+    "assertedExpectedOuterRunStatus": 0,
+    "outerSignal": null,
+    "outerSignalObserved": false,
+    "outerSpawnErrorCode": null,
+    "outerSpawnErrorObserved": false,
+    "childPhaseAtFailure": null,
+    "childExitStatusesAvailable": false,
+    "interpretation": "Elapsed time and null outer status are consistent with the unchanged 150000 ms outer timeout; signal/error and exact child phase were not logged. Do not identify an inner generator timeout or cumulative positive phase as established for this run."
+  },
+  "instrumentedRun": {
+    "sourceRawLogs": [
+      "str-loaded-had-trace.jsonl",
+      "str-loaded-had-trace-test.log"
+    ],
+    "instrumented": true,
+    "testPasses": 1,
+    "testFailures": 0,
+    "testElapsedMs": 119847.692928,
+    "runnerElapsedMs": 120110.068653,
+    "startedAt": "2026-12-25T15:57:24.022Z",
+    "finishedAt": "2026-12-25T15:59:23.861Z",
+    "outerChecker": {
+      "elapsedMs": 119839.073906,
+      "status": 0,
+      "signal": null,
+      "errorCode": null,
+      "stdoutLengthAsLogged": 194,
+      "stderrLengthAsLogged": 0,
+      "remainingToUnchangedLimitMs": 30160.926093999995
+    },
+    "children": [
+      {
+        "case": "defaultCurrent",
+        "startedAt": "2026-12-25T15:57:24.133Z",
+        "finishedAt": "2026-12-25T15:58:21.266Z",
+        "pid": 21,
+        "argsAsLogged": [
+          "--import",
+          "tsx",
+          "/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs",
+          "--check",
+          "--require-fit"
+        ],
+        "limitMs": 120000,
+        "elapsedMs": 57132.823322,
+        "status": 0,
+        "signal": null,
+        "errorCode": null,
+        "stdoutLengthAsLogged": 405,
+        "stderrLengthAsLogged": 0,
+        "expectedByUnchangedChecker": "pass"
+      },
+      {
+        "case": "exactHistoricalOverride",
+        "startedAt": "2026-12-25T15:58:21.270Z",
+        "finishedAt": "2026-12-25T15:59:21.908Z",
+        "pid": 21,
+        "argsAsLogged": [
+          "--import",
+          "tsx",
+          "/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs",
+          "--check",
+          "--require-fit",
+          "--services-contract=/tmp/had-services-auth-pz5n0J/selected.json"
+        ],
+        "limitMs": 120000,
+        "elapsedMs": 60637.205412999996,
+        "status": 0,
+        "signal": null,
+        "errorCode": null,
+        "stdoutLengthAsLogged": 405,
+        "stderrLengthAsLogged": 0,
+        "expectedByUnchangedChecker": "pass"
+      },
+      {
+        "case": "unknownProse",
+        "startedAt": "2026-12-25T15:59:21.930Z",
+        "finishedAt": "2026-12-25T15:59:22.410Z",
+        "pid": 21,
+        "argsAsLogged": [
+          "--import",
+          "tsx",
+          "/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs",
+          "--check",
+          "--require-fit",
+          "--services-current=/tmp/had-services-auth-pz5n0J/prose.json"
+        ],
+        "limitMs": 120000,
+        "elapsedMs": 480.02546799999254,
+        "status": 1,
+        "signal": null,
+        "errorCode": null,
+        "stdoutLengthAsLogged": 0,
+        "stderrLengthAsLogged": 672,
+        "expectedByUnchangedChecker": "rejection"
+      },
+      {
+        "case": "numericMutation",
+        "startedAt": "2026-12-25T15:59:22.411Z",
+        "finishedAt": "2026-12-25T15:59:22.938Z",
+        "pid": 21,
+        "argsAsLogged": [
+          "--import",
+          "tsx",
+          "/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs",
+          "--check",
+          "--require-fit",
+          "--services-current=/tmp/had-services-auth-pz5n0J/numeric.json"
+        ],
+        "limitMs": 120000,
+        "elapsedMs": 526.723994999993,
+        "status": 1,
+        "signal": null,
+        "errorCode": null,
+        "stdoutLengthAsLogged": 0,
+        "stderrLengthAsLogged": 672,
+        "expectedByUnchangedChecker": "rejection"
+      },
+      {
+        "case": "historicalOverrideMutation",
+        "startedAt": "2026-12-25T15:59:22.943Z",
+        "finishedAt": "2026-12-25T15:59:23.837Z",
+        "pid": 21,
+        "argsAsLogged": [
+          "--import",
+          "tsx",
+          "/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs",
+          "--check",
+          "--require-fit",
+          "--services-contract=/tmp/had-services-auth-pz5n0J/old-mutation.json"
+        ],
+        "limitMs": 120000,
+        "elapsedMs": 893.7103020000068,
+        "status": 1,
+        "signal": null,
+        "errorCode": null,
+        "stdoutLengthAsLogged": 0,
+        "stderrLengthAsLogged": 1412,
+        "expectedByUnchangedChecker": "rejection"
+      }
+    ],
+    "positiveGeneratorElapsedSumMs": 117770.028735,
+    "threeAdverseGeneratorElapsedSumMs": 1900.4597649999923,
+    "expectedCheckerAssertionOutcomeFromUnchangedPassedTest": {
+      "defaultCurrent": "pass",
+      "exactHistoricalOverride": "pass",
+      "unknownProse": "rejected",
+      "numericMutation": "rejected",
+      "historicalOverrideMutation": "rejected",
+      "generatedFiles": "unchanged by --check"
+    },
+    "originalLoggerLengthSemantics": "The original diagnostic preload recorded .length for stdout/stderr; these field values are retained verbatim, not independently verified byte counts. The test passed its exact checker-output assertion but raw checker stdout/stderr content was not separately recorded.",
+    "ordinaryUninstrumentedPassEstablished": false
+  },
+  "diagnosticPreload": {
+    "archivedOriginalRawLogKey": "str-loaded-had-trace.mjs",
+    "durablePath": "project/str/studies/court-east-loaded-had-trace.mjs",
+    "durableSha256": "de85405348f9216c00582adefc62d21bd909b531aa215c96c1c85540f9d2f8e5",
+    "changesFromObservedPreload": "Only env-configurable absolute log path, explicit byte length for strings, expanded formatting and narrowed catch around the original call; no changes to spawned arguments, timeouts, result, source, checker or test."
+  },
+  "reproduction": {
+    "cwd": "repository root with ordinary dependency setup",
+    "ordinaryCommand": "time node --import tsx --test project/control/had-services-source-auth.test.ts",
+    "instrumentedCommand": "(trace=\"$(mktemp)\"; preload=\"$(node -p 'require(\"node:url\").pathToFileURL(process.cwd()+\"/project/str/studies/court-east-loaded-had-trace.mjs\").href')\"; STR_HAD_TRACE_LOG=\"$trace\" NODE_OPTIONS=\"${NODE_OPTIONS:+$NODE_OPTIONS }--import=$preload\" node --import tsx --test project/control/had-services-source-auth.test.ts; status=$?; printf 'trace=%s status=%s\\n' \"$trace\" \"$status\"; exit \"$status\")",
+    "note": "Run separately to avoid duplicate protected work and resource contention. The preload is diagnostic only; preserve the original 120/150/180 s limits and exact assertions. Result may differ by runner and instrumentation. These commands are reproduction instructions; no further run was performed while archiving."
+  },
+  "adverseInterpretation": "Two successful positive generators in the traced run consumed about 117.77s, leaving about 30.16s at outer checker completion. This supports sensitivity to cumulative runtime, but the first failed run has no per-child trace. No timeout waiver, CI parallelization, permission bypass, or ordinary uninstrumented pass claimed. The negative checker accepts nonzero or null status if its stderr includes the expected string; it could incorrectly accept a timeout after emitting that text. In THIS traced run all three negatives exited status 1 with null signal/error, not a timeout; separate owner review should explicitly reject spawn errors, signals and null/noninteger status before diagnostics.",
+  "rawArtifacts": {
+    "str-loaded-had-auth.log": {
+      "sha256": "d5851711c89f1cad964f8c7d65a4afde4ec305013227cb60887da1cb6cec4c82",
+      "bytes": 1098,
+      "rawUtf8": "✖ selected HAD services source reproduces from corrected current MAT and rejects drift (150134.189707ms)\nℹ tests 1\nℹ suites 0\nℹ pass 0\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 151074.414059\n\n✖ failing tests:\n\ntest at project/control/had-services-source-auth.test.ts:1:110\n✖ selected HAD services source reproduces from corrected current MAT and rejects drift (150134.189707ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  \n  null !== 0\n  \n      at TestContext.<anonymous> (/workspace/scratch/e7fc770f72c3/architecture/project/control/had-services-source-auth.test.ts:9:10)\n      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)\n      at Test.run (node:internal/test_runner/test:1432:25)\n      at Test.start (node:internal/test_runner/test:1292:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: null,\n    expected: 0,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n\nreal\t2m31.286s\nuser\t1m36.711s\nsys\t0m2.756s\n"
+    },
+    "str-loaded-had-trace.jsonl": {
+      "sha256": "54c94b5d1efc8d9e92493983bba4017e35d313a3bca1175d96ad602e246d8169",
+      "bytes": 3503,
+      "rawUtf8": "{\"at\":\"2026-12-25T15:57:24.022Z\",\"pid\":13,\"phase\":\"start\",\"args\":[\"project/had/studies/check-services-source-auth.mjs\"],\"timeout\":150000}\n{\"at\":\"2026-12-25T15:57:24.133Z\",\"pid\":21,\"phase\":\"start\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\"],\"timeout\":120000}\n{\"at\":\"2026-12-25T15:58:21.266Z\",\"pid\":21,\"phase\":\"finish\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\"],\"elapsedMs\":57132.823322,\"status\":0,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":405,\"stderrBytes\":0}\n{\"at\":\"2026-12-25T15:58:21.270Z\",\"pid\":21,\"phase\":\"start\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-contract=/tmp/had-services-auth-pz5n0J/selected.json\"],\"timeout\":120000}\n{\"at\":\"2026-12-25T15:59:21.908Z\",\"pid\":21,\"phase\":\"finish\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-contract=/tmp/had-services-auth-pz5n0J/selected.json\"],\"elapsedMs\":60637.205412999996,\"status\":0,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":405,\"stderrBytes\":0}\n{\"at\":\"2026-12-25T15:59:21.930Z\",\"pid\":21,\"phase\":\"start\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-current=/tmp/had-services-auth-pz5n0J/prose.json\"],\"timeout\":120000}\n{\"at\":\"2026-12-25T15:59:22.410Z\",\"pid\":21,\"phase\":\"finish\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-current=/tmp/had-services-auth-pz5n0J/prose.json\"],\"elapsedMs\":480.02546799999254,\"status\":1,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":0,\"stderrBytes\":672}\n{\"at\":\"2026-12-25T15:59:22.411Z\",\"pid\":21,\"phase\":\"start\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-current=/tmp/had-services-auth-pz5n0J/numeric.json\"],\"timeout\":120000}\n{\"at\":\"2026-12-25T15:59:22.938Z\",\"pid\":21,\"phase\":\"finish\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-current=/tmp/had-services-auth-pz5n0J/numeric.json\"],\"elapsedMs\":526.723994999993,\"status\":1,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":0,\"stderrBytes\":672}\n{\"at\":\"2026-12-25T15:59:22.943Z\",\"pid\":21,\"phase\":\"start\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-contract=/tmp/had-services-auth-pz5n0J/old-mutation.json\"],\"timeout\":120000}\n{\"at\":\"2026-12-25T15:59:23.837Z\",\"pid\":21,\"phase\":\"finish\",\"args\":[\"--import\",\"tsx\",\"/workspace/scratch/e7fc770f72c3/architecture/project/had/studies/open-north-loggia.mjs\",\"--check\",\"--require-fit\",\"--services-contract=/tmp/had-services-auth-pz5n0J/old-mutation.json\"],\"elapsedMs\":893.7103020000068,\"status\":1,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":0,\"stderrBytes\":1412}\n{\"at\":\"2026-12-25T15:59:23.861Z\",\"pid\":13,\"phase\":\"finish\",\"args\":[\"project/had/studies/check-services-source-auth.mjs\"],\"elapsedMs\":119839.073906,\"status\":0,\"signal\":null,\"errorCode\":null,\"stdoutBytes\":194,\"stderrBytes\":0}\n"
+    },
+    "str-loaded-had-trace-test.log": {
+      "sha256": "8dd0a7a4648a65c3a28b3620d7bf4032c8c86c8f8d7e02b615e97784bc1d4b29",
+      "bytes": 225,
+      "rawUtf8": "✔ selected HAD services source reproduces from corrected current MAT and rejects drift (119847.692928ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 120110.068653\n"
+    },
+    "str-loaded-had-trace.mjs": {
+      "sha256": "99958cb1f7695905660b22b02f985f9ff30a950579a2c58efd173e9452298e81",
+      "bytes": 1023,
+      "rawUtf8": "import cp from 'node:child_process';import {syncBuiltinESMExports} from 'node:module';import {appendFileSync} from 'node:fs';import {performance} from 'node:perf_hooks'\nconst original=cp.spawnSync\nconst file='/tmp/str-loaded-had-trace.jsonl'\nconst log=x=>appendFileSync(file,JSON.stringify({at:new Date().toISOString(),pid:process.pid,...x})+'\\n')\ncp.spawnSync=function(cmd,args,options){\n const tracked=Array.isArray(args)&&args.some(a=>typeof a==='string'&&/check-services-source-auth\\.mjs|open-north-loggia\\.mjs/.test(a))\n if(!tracked)return original.apply(this,arguments)\n const t=performance.now()\n log({phase:'start',args,timeout:options?.timeout})\n try{const run=original.apply(this,arguments);log({phase:'finish',args,elapsedMs:performance.now()-t,status:run.status,signal:run.signal,errorCode:run.error?.code??null,stdoutBytes:run.stdout?.length??0,stderrBytes:run.stderr?.length??0});return run}\n catch(e){log({phase:'throw',args,elapsedMs:performance.now()-t,error:String(e)});throw e}\n}\nsyncBuiltinESMExports()\n"
+    }
+  },
+  "ordinaryUninstrumentedPassEstablished": false,
+  "HADApproval": false,
+  "ciGateChanged": false,
+  "constructionReadiness": false
+}
