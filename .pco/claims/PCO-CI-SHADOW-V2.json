@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW-V2",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "62d33f54-58aa-4ba1-8280-7552877dc099",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T09:00:55.898Z",
-  "heartbeatAt": "2026-12-26T10:37:02.000Z",
-  "expiresAt": "2026-12-26T13:37:02.000Z",
+  "heartbeatAt": "2026-12-26T10:37:05.000Z",
+  "expiresAt": "2026-12-26T10:37:05.000Z",
   "checkpoint": {
     "evidence": "Registry-only #1888 merged f3119c03c23e12c000ce24281ccf506b1690e64c at 10:36:38 UTC. Exact tree a6030a16712f40ae3922b492bccb41a38fd72bd3 verified. 8 protected jobs green, independent PASS 8089455965. PCO-CI-SHADOW-V2 planned manual.",
     "next": "Only after separate explicit PCO assignment and a fresh ordinary lease, qualify the bounded shadow scope. No implementation or trial under G1."
   },
   "branch": "work/pco-ci-shadow-v2-registry-g1-20261226",
   "note": "#1887 owner-directed exceptional registry only, absent from main 53d7ddd6. Temporary fail-closed dispatch acknowledged. No implementation or trial.",
-  "pr": 1888
+  "pr": 1888,
+  "releasedAt": "2026-12-26T10:37:05.000Z",
+  "releaseReason": "handoff"
 }
