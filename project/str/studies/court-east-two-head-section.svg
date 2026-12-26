@@ -1,0 +1,450 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841mm" height="594mm" viewBox="0 0 841 594" font-family="Arial,Helvetica,sans-serif"><rect x="0" y="0" width="841" height="594" fill="white" stroke="none" stroke-width="0.35" stroke-dasharray=""/>
+<text x="10" y="12" font-size="5" fill="#26383c" font-weight="600" text-anchor="start">OVID’S HOUSE  /  STRUCTURE</text>
+<text x="10" y="22" font-size="6.5" fill="#26383c" font-weight="600" text-anchor="start">COURT PORTAL  ·  INDEPENDENT TWO-HEAD SUPPORT</text>
+<text x="831" y="12" font-size="4.6" fill="#aa382b" font-weight="600" text-anchor="end">G124  /  FINITE ALTERNATIVES</text>
+<text x="831" y="22" font-size="3.4" fill="#65767a" font-weight="400" text-anchor="end">A1 · mm / kN · NOT RELEASED FOR CONSTRUCTION</text>
+<line x1="10" y1="28" x2="831" y2="28" stroke="#26383c" stroke-width="0.6" stroke-dasharray=""/>
+<line x1="260" y1="32" x2="260" y2="559" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<line x1="520" y1="32" x2="520" y2="559" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<line x1="265" y1="300" x2="831" y2="300" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<text x="10" y="38" font-size="4.2" fill="#26383c" font-weight="600" text-anchor="start">A  SPLIT RECEIVER / Y–Z SECTION</text>
+<text x="10" y="43.2" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">1:20 · projected spatial bars; actual P28 / P29 retained</text>
+<rect x="36" y="244" width="132" height="10" fill="#dfddd4" stroke="#65767a" stroke-width="0.25" stroke-dasharray=""/>
+<line x1="36" y1="427.5" x2="168" y2="427.5" stroke="#65767a" stroke-width="0.25" stroke-dasharray="2 1"/>
+<text x="169" y="428.3" font-size="2.7" fill="#65767a" font-weight="400" text-anchor="start">GROUND FFL</text>
+<line x1="36" y1="272.5" x2="168" y2="272.5" stroke="#65767a" stroke-width="0.25" stroke-dasharray="2 1"/>
+<text x="169" y="273.3" font-size="2.7" fill="#65767a" font-weight="400" text-anchor="start">GROUND CEILING</text>
+<line x1="36" y1="237.5" x2="168" y2="237.5" stroke="#65767a" stroke-width="0.25" stroke-dasharray="2 1"/>
+<text x="169" y="238.3" font-size="2.7" fill="#65767a" font-weight="400" text-anchor="start">FIRST FFL</text>
+<line x1="36" y1="96.5" x2="168" y2="96.5" stroke="#65767a" stroke-width="0.25" stroke-dasharray="2 1"/>
+<text x="169" y="97.3" font-size="2.7" fill="#65767a" font-weight="400" text-anchor="start">UPPER CEILING TOP</text>
+<rect x="46" y="436.5" width="30" height="28.5" fill="#dfddd4" stroke="#26383c" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="51" y="465" width="20" height="10" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray="2 1"/>
+<text x="61" y="480" font-size="3.5" fill="#26383c" font-weight="600" text-anchor="middle">P28</text>
+<line x1="61" y1="476.5" x2="61" y2="82.5" stroke="#65767a" stroke-width="0.22" stroke-dasharray="2 2"/>
+<rect x="137.25" y="436.5" width="30" height="28.5" fill="#dfddd4" stroke="#26383c" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="142.25" y="465" width="20" height="10" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray="2 1"/>
+<text x="152.25" y="480" font-size="3.5" fill="#26383c" font-weight="600" text-anchor="middle">P29</text>
+<line x1="152.25" y1="476.5" x2="152.25" y2="82.5" stroke="#65767a" stroke-width="0.22" stroke-dasharray="2 2"/>
+<line x1="61" y1="436.5" x2="106.625" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="152.25" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="106.625" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="152.25" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="61" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="106.625" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="152.25" y1="436.5" x2="152.25" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="106.625" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="152.25" y2="436.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="56.842" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="152.25" y1="436.5" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="56.842" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="152.25" y1="436.5" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="56.842" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="152.25" y1="436.5" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="61" y1="436.5" x2="56.842" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106.625" y1="436.5" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="152.25" y1="436.5" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="56.842" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="137.262" y1="375" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="97.052" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="137.262" y2="375" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="137.262" y1="375" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="137.262" y1="375" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="137.262" y1="375" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56.842" y1="375" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="97.052" y1="375" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="137.262" y1="375" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="124.467" y1="322.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="50.926" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="124.467" y1="322.5" x2="115.937" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="50.926" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="124.467" y1="322.5" x2="115.937" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="124.467" y1="322.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.292" y1="322.5" x2="50.926" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="88.88" y1="322.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="124.467" y1="322.5" x2="115.937" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="83.432" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="50.691" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="50.691" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="50.691" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="80.604" y1="219.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="161.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="56" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="161.5" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="56" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="161.5" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="161.5" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="56" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="53.38" y1="161.5" x2="56" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="72.109" y1="161.5" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="161.5" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="56" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="105" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="62.625" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="113.5" y2="105" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="56" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="105" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="56" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="105" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="56" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="105" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="105" x2="56" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="105" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="105" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="56" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="93.5" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="62.625" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="113.5" y2="93.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="56" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="93.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="56" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="93.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="93.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="56" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="93.5" x2="56" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="93.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="93.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="85.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="85.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="85.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="85.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="85.5" x2="56" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="85.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="113.5" y1="85.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="56" y1="85.5" x2="62.625" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="62.625" y1="85.5" x2="113.5" y2="85.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.426" y1="287.5" x2="53.292" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="53.38" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="58.191" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="88.88" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="83.432" y2="287.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="108.437" y1="287.5" x2="124.467" y2="322.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="113.5" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="72.109" y2="161.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<line x1="106" y1="219.5" x2="80.604" y2="219.5" stroke="#235c76" stroke-width="1.05" stroke-dasharray=""/>
+<rect x="45.75" y="277" width="14.444" height="12.268" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="45.75" y="217.732" width="14.208" height="11.768" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="106.669" y="277" width="11.331" height="12.268" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="104.232" y="217.732" width="13.768" height="11.768" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="48.75" y="259" width="3" height="18.5" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="52.25" y="268.25" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">100×60</text>
+<rect x="48.75" y="239" width="3" height="20" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="52.25" y="249" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">100×60</text>
+<rect x="48.75" y="229" width="3" height="10" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="52.25" y="234" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">100×60</text>
+<rect x="109.5" y="259" width="8" height="18.5" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="115.5" y="268.25" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">100×160</text>
+<rect x="109.5" y="239" width="8" height="20" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="115.5" y="249" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">60×160</text>
+<rect x="109.5" y="229" width="8" height="10" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<text x="115.5" y="234" font-size="3" fill="#aa382b" font-weight="600" text-anchor="start">100×160</text>
+<rect x="45.75" y="277" width="9" height="1" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="45.75" y="228.5" width="9" height="1" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="109" y="277" width="9" height="1" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="109" y="228.5" width="9" height="1" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<line x1="64.625" y1="93.5" x2="143.5" y2="93.5" stroke="#235c76" stroke-width="0.25" stroke-dasharray=""/>
+<text x="144.5" y="94.3" font-size="3" fill="#235c76" font-weight="400" text-anchor="start">guide 1 @6680</text>
+<line x1="64.625" y1="85.5" x2="143.5" y2="85.5" stroke="#235c76" stroke-width="0.25" stroke-dasharray=""/>
+<text x="144.5" y="86.3" font-size="3" fill="#235c76" font-weight="400" text-anchor="start">guide 2 @6840</text>
+<line x1="61" y1="489" x2="152.25" y2="489" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="60" y1="490" x2="62" y2="488" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="151.25" y1="490" x2="153.25" y2="488" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="106.625" y="487.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">1825 head centres</text>
+<line x1="29" y1="277.5" x2="29" y2="229" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="28" y1="278.5" x2="30" y2="276.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="28" y1="230" x2="30" y2="228" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="27.3" y="253.25" transform="rotate(-90 27.3 253.25)" font-size="2.8" fill="#65767a" text-anchor="middle">970 through-carrier</text>
+<text x="171" y="286" font-size="3.2" fill="#26383c" font-weight="600" text-anchor="start">A2  EXTERNAL INSPECTION · 1:10</text>
+<rect x="232.952" y="304" width="18.112" height="24.536" fill="#a5c1ce" stroke="#235c76" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="195" y="302.13" width="40" height="5.74" fill="none" stroke="#aa382b" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="178.252" y="305.93" width="44.7" height="20.14" fill="none" stroke="#47736c" stroke-width="0.35" stroke-dasharray="2 1"/>
+<rect x="222.952" y="305.93" width="10" height="20.14" fill="none" stroke="#47736c" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="222.352" y="311.5" width="0.6" height="9" fill="#47736c" stroke="#47736c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="171" y1="295" x2="255" y2="295" stroke="#65767a" stroke-width="0.3" stroke-dasharray="2 1"/>
+<line x1="222.952" y1="333" x2="232.952" y2="333" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="221.952" y1="334" x2="223.952" y2="332" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="231.952" y1="334" x2="233.952" y2="332" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="227.952" y="331.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">100</text>
+<line x1="170" y1="326.07" x2="170" y2="305.93" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="169" y1="327.07" x2="171" y2="325.07" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="169" y1="306.93" x2="171" y2="304.93" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="168.3" y="316" transform="rotate(-90 168.3 316)" font-size="2.8" fill="#65767a" text-anchor="middle">201.4</text>
+<text x="171" y="351" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">Red: rejected original socket.</text>
+<text x="171" y="355.8" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">Green: non-load inspection only.</text>
+<text x="171" y="360.6" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">Lower Z2890 +109.3 headroom.</text>
+<text x="171" y="365.4" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">Permanent box never unbolted.</text>
+<text x="171" y="370.2" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">East seat: separate loaded witness held.</text>
+<text x="12" y="504" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Bare frame 1160.73 kg; guide link 72.30 mm.</text>
+<text x="12" y="509.2" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Existing south reserve 63.00; north old -32.00 mm.</text>
+<text x="12" y="514.4" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Closed boxes shown blue; neither row may be released.</text>
+<text x="12" y="519.6" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">New north floor reserve 4.50 mm (4 movement).</text>
+<text x="12" y="524.8" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Load and rotation go to both heads; no floor support credit.</text>
+<text x="12" y="530" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Connection, shaft, whole-house and release holds retained.</text>
+<text x="270" y="38" font-size="4.2" fill="#26383c" font-weight="600" text-anchor="start">B  FLOOR / SPLIT TOOL APPROACH</text>
+<text x="270" y="43.2" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">1:10 · native stock, wall core and access plan</text>
+<rect x="284" y="263" width="14.75" height="31" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="175.25" width="51.375" height="86.75" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="55.25" width="51.375" height="119" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="45" width="51.375" height="9.25" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="348.125" y="45" width="33.875" height="73.96" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="262.5" width="14.75" height="0.5" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="262" width="51.375" height="0.5" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="174.75" width="51.375" height="0.5" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="174.25" width="51.375" height="0.5" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="284" y="54.25" width="51.375" height="1" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="348.125" y="118.96" width="33.875" height="1" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="341.75" y="238.96" width="40.25" height="2.5" fill="#a5c1ce" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="334.75" y="174.75" width="14" height="84" fill="none" stroke="#26383c" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="324" y="225" width="58" height="60" fill="none" stroke="#47736c" stroke-width="0.33" stroke-dasharray="2 2"/>
+<circle cx="354" cy="255" r="20" fill="none" stroke="#47736c" stroke-width="0.3" stroke-dasharray="2 2"/>
+<rect x="324" y="45" width="58" height="57.5" fill="none" stroke="#47736c" stroke-width="0.33" stroke-dasharray="2 2"/>
+<circle cx="354" cy="72.5" r="20" fill="none" stroke="#47736c" stroke-width="0.3" stroke-dasharray="2 2"/>
+<rect x="325.952" y="256.612" width="18.112" height="28.888" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="319.964" y="257.083" width="20.036" height="28.417" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="333.931" y="141" width="18.112" height="22.661" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="319.964" y="141" width="29.661" height="27.536" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="329" y="273.5" width="10" height="6" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="328" y="267.5" width="12" height="18" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="328" y="267.5" width="12" height="18" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="288" y="273.63" width="40" height="5.74" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="288" y="273.63" width="40" height="5.74" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="340.625" y="142" width="6" height="16" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="337.625" y="141" width="12" height="18" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="337.625" y="141" width="12" height="18" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="297.625" y="147.13" width="40" height="5.74" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="297.625" y="147.13" width="40" height="5.74" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="348.125" y="174.25" width="33.875" height="64.71" fill="#dfddd4" stroke="#47736c" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="358" y="119.96" width="24" height="53.29" fill="#dfddd4" stroke="#47736c" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="348.125" y="173.25" width="33.875" height="1" fill="#a5c1ce" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="358" y="119.96" width="10" height="53.29" fill="none" stroke="#47736c" stroke-width="0.33" stroke-dasharray="2 1"/>
+<line x1="348.125" y1="173.25" x2="348.125" y2="119.96" stroke="#aa382b" stroke-width="0.32" stroke-dasharray="1 1"/>
+<line x1="335.375" y1="130" x2="358" y2="130" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="334.375" y1="131" x2="336.375" y2="129" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="357" y1="131" x2="359" y2="129" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="346.688" y="128.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">226.25 throat</text>
+<line x1="281" y1="119.96" x2="281" y2="173.25" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="280" y1="120.96" x2="282" y2="118.96" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="280" y1="174.25" x2="282" y2="172.25" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="279.3" y="146.605" transform="rotate(-90 279.3 146.605)" font-size="2.8" fill="#65767a" text-anchor="middle">532.9 new north panel</text>
+<text x="390" y="80" font-size="3.2" fill="#47736c" font-weight="400" text-anchor="start">X4540 north bearing face</text>
+<text x="390" y="84.8" font-size="3.2" fill="#47736c" font-weight="400" text-anchor="start">100 new strip to grid</text>
+<text x="390" y="89.6" font-size="3.2" fill="#47736c" font-weight="400" text-anchor="start">X4441.25 old face dotted</text>
+<text x="390" y="94.4" font-size="3.2" fill="#47736c" font-weight="400" text-anchor="start">10 transverse field joint</text>
+<text x="390" y="56" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Grey  native floor</text>
+<text x="390" y="60.8" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Blue  formed closures</text>
+<text x="390" y="65.6" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Dashed  tool / head</text>
+<text x="390" y="70.4" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Red  finite carriers</text>
+<text x="390" y="100" font-size="2.9" fill="#aa382b" font-weight="400" text-anchor="start">Old north crossing −32.00 mm</text>
+<text x="390" y="108" font-size="3.4" fill="#26383c" font-weight="600" text-anchor="start">B2  NORTH NECK / X–Z · 1:5</text>
+<rect x="392" y="137" width="14.75" height="40" fill="#dfddd4" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="452" y="137" width="48" height="40" fill="#dfddd4" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="452" y="177" width="20" height="54" fill="none" stroke="#47736c" stroke-width="0.3" stroke-dasharray="2 1"/>
+<rect x="417.25" y="117" width="12" height="80" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.3" stroke-dasharray=""/>
+<line x1="432.25" y1="131" x2="432.25" y2="183" stroke="#aa382b" stroke-width="0.3" stroke-dasharray="1 1"/>
+<line x1="406.75" y1="118" x2="452" y2="118" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="405.75" y1="119" x2="407.75" y2="117" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="451" y1="119" x2="453" y2="117" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="429.375" y="116.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">throat 226.25</text>
+<line x1="452" y1="209" x2="472" y2="209" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="451" y1="210" x2="453" y2="208" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="471" y1="210" x2="473" y2="208" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="462" y="207.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">100 ledge</text>
+<line x1="406.75" y1="187" x2="417.25" y2="187" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="405.75" y1="188" x2="407.75" y2="186" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="416.25" y1="188" x2="418.25" y2="186" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="412" y="185.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">52.5</text>
+<text x="390" y="241" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">West edge retained. X4540 new rib.</text>
+<text x="390" y="245.8" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">4.5 mm after 2 settings, 4 motion and toe.</text>
+<text x="390" y="250.6" font-size="2.9" fill="#65767a" font-weight="400" text-anchor="start">Lower rib and wall replacement unqualified.</text>
+<text x="390" y="267" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">Ø57.4 socket sweep projected.</text>
+<text x="390" y="271.8" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">Blue dashed = closed box footprint.</text>
+<text x="530" y="38" font-size="4.2" fill="#26383c" font-weight="600" text-anchor="start">C  COURTYARD RELOCATION / PLAN</text>
+<text x="530" y="43.2" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">1:20 · rejected receiving territory</text>
+<rect x="555" y="79" width="175" height="175" fill="none" stroke="#26383c" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="555" y="99" width="175" height="17.5" fill="#c4dce5" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="567.5" y="96.5" width="150" height="140" fill="none" stroke="#47736c" stroke-width="0.33" stroke-dasharray="2 1"/>
+<rect x="557.5" y="94" width="62.5" height="85" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="557.5" y="227.5" width="30" height="24" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<circle cx="572.5" cy="239.5" r="10" fill="none" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="561.25" y="238" width="4" height="8" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="559.25" y="236.5" width="19.75" height="11" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="567.25" y="240.25" width="3.5" height="3.5" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="567.565" y="240.565" width="2.87" height="2.87" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="573.25" y="240.25" width="3.5" height="3.5" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="573.565" y="240.565" width="2.87" height="2.87" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<text x="574.5" y="241.5" font-size="3" fill="#26383c" font-weight="600" text-anchor="start">CW-J1</text>
+<rect x="557.5" y="81.5" width="30" height="24" fill="#dfddd4" stroke="#65767a" stroke-width="0.33" stroke-dasharray=""/>
+<circle cx="572.5" cy="93.5" r="10" fill="none" stroke="#65767a" stroke-width="0.3" stroke-dasharray=""/>
+<rect x="561.25" y="87" width="4" height="8" fill="#f2d9d2" stroke="#aa382b" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="559.25" y="85.5" width="19.75" height="11" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="567.25" y="89.25" width="3.5" height="3.5" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="567.565" y="89.565" width="2.87" height="2.87" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<rect x="573.25" y="89.25" width="3.5" height="3.5" fill="none" stroke="#235c76" stroke-width="0.33" stroke-dasharray=""/>
+<rect x="573.565" y="89.565" width="2.87" height="2.87" fill="none" stroke="#aa382b" stroke-width="0.33" stroke-dasharray="1 1"/>
+<text x="574.5" y="95.5" font-size="3" fill="#26383c" font-weight="600" text-anchor="start">CW-J2</text>
+<line x1="545" y1="239.5" x2="545" y2="93.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="544" y1="240.5" x2="546" y2="238.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="544" y1="94.5" x2="546" y2="92.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="543.3" y="166.5" transform="rotate(-90 543.3 166.5)" font-size="2.8" fill="#65767a" text-anchor="middle">2920 head centres</text>
+<text x="741" y="85" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">RWT inlet / deck</text>
+<text x="741" y="89.8" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Dashed green: dry stage</text>
+<text x="741" y="94.6" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Dashed red: cover renewal</text>
+<text x="741" y="99.4" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">Red posts and access</text>
+<text x="741" y="104.2" font-size="3.1" fill="#65767a" font-weight="400" text-anchor="start">No adopted obstruction</text>
+<text x="530" y="267" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">Lowered caps clear inlet vertically only; new pedestals penetrate occupied deck.</text>
+<text x="530" y="271.8" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">North leg / cover sweep and roof link still fail.</text>
+<text x="270" y="310" font-size="4.2" fill="#26383c" font-weight="600" text-anchor="start">D  COURTYARD TRANSFER / Y–Z SECTION</text>
+<text x="270" y="315.2" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">1:5 · two signed guide rows; transferred roof plane</text>
+<polyline points="419.5,388.731 367,413.212 366.4,413.492 353,419.741 326.4,432.145 313,432.145 305,432.145" fill="none" stroke="#65767a" stroke-width="1" stroke-dasharray=""/>
+<polyline points="419.5,457 305,457" fill="none" stroke="#aa382b" stroke-width="1" stroke-dasharray="2 1"/>
+<polyline points="419.5,425 305,425" fill="none" stroke="#aa382b" stroke-width="1" stroke-dasharray="2 1"/>
+<polyline points="419.5,457 347,457 313,479 305,479" fill="none" stroke="#235c76" stroke-width="8" stroke-dasharray=""/>
+<polyline points="419.5,425 367,425 313,451 305,451" fill="none" stroke="#235c76" stroke-width="8" stroke-dasharray=""/>
+<line x1="287" y1="469" x2="429" y2="469" stroke="#65767a" stroke-width="0.35" stroke-dasharray="2 1"/>
+<line x1="353" y1="497" x2="353" y2="381" stroke="#65767a" stroke-width="0.3" stroke-dasharray="2 1"/>
+<line x1="305" y1="509" x2="419.5" y2="509" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="304" y1="510" x2="306" y2="508" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="418.5" y1="510" x2="420.5" y2="508" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="362.25" y="507.75" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">572.5 guide offset</text>
+<line x1="438" y1="457" x2="438" y2="425" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="437" y1="458" x2="439" y2="456" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="437" y1="426" x2="439" y2="424" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="436.3" y="441" transform="rotate(-90 436.3 441)" font-size="2.8" fill="#65767a" text-anchor="middle">160 mast rows</text>
+<line x1="280" y1="479" x2="280" y2="451" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="279" y1="480" x2="281" y2="478" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="279" y1="452" x2="281" y2="450" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="278.3" y="465" transform="rotate(-90 278.3 465)" font-size="2.8" fill="#65767a" text-anchor="middle">140 receiver rows</text>
+<text x="270" y="521" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">Straight upper link: −102.72 mm adverse.</text>
+<text x="270" y="525.8" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">Stepped 40 stock: −8.06 mm north roof reserve.</text>
+<text x="270" y="530.6" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">Larger resisting stock worsens roof / ceiling.</text>
+<text x="270" y="535.4" font-size="3.1" fill="#aa382b" font-weight="400" text-anchor="start">No opening or roof geometry silently moved.</text>
+<text x="530" y="310" font-size="4.2" fill="#26383c" font-weight="600" text-anchor="start">E  NORTH COURT CAP / X–Z SECTION</text>
+<text x="530" y="315.2" font-size="3" fill="#65767a" font-weight="400" text-anchor="start">1:10 · lower receiving and renewal duty</text>
+<rect x="550" y="425" width="60" height="57" fill="#dfddd4" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="560" y="482" width="40" height="19" fill="#dfddd4" stroke="#65767a" stroke-width="0.35" stroke-dasharray="2 1"/>
+<rect x="555" y="385.5" width="37.5" height="39.5" fill="#dfddd4" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="555.5" y="383.5" width="36.5" height="2" fill="#235c76" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="557.5" y="317.5" width="8" height="68" fill="#a5c1ce" stroke="#235c76" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="573" y1="383.5" x2="573" y2="425" stroke="#aa382b" stroke-width="0.75" stroke-dasharray=""/>
+<line x1="573" y1="425" x2="573" y2="432.5" stroke="#aa382b" stroke-width="0.5" stroke-dasharray="1 1"/>
+<rect x="570.13" y="375.5" width="5.74" height="8" fill="none" stroke="#aa382b" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="589" y="383.5" width="2" height="2" fill="#aa382b" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="585" y1="383.5" x2="585" y2="425" stroke="#aa382b" stroke-width="0.75" stroke-dasharray=""/>
+<line x1="585" y1="425" x2="585" y2="432.5" stroke="#aa382b" stroke-width="0.5" stroke-dasharray="1 1"/>
+<rect x="582.13" y="375.5" width="5.74" height="8" fill="none" stroke="#aa382b" stroke-width="0.35" stroke-dasharray="1 1"/>
+<rect x="589" y="383.5" width="2" height="2" fill="#aa382b" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<rect x="550" y="388.125" width="60" height="31.625" fill="none" stroke="#235c76" stroke-width="0.35" stroke-dasharray="2 1"/>
+<line x1="537" y1="425" x2="537" y2="385.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="536" y1="426" x2="538" y2="424" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="536" y1="386.5" x2="538" y2="384.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="535.3" y="405.25" transform="rotate(-90 535.3 405.25)" font-size="2.8" fill="#65767a" text-anchor="middle">395 new pedestal</text>
+<line x1="550" y1="485.5" x2="610" y2="485.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="549" y1="486.5" x2="551" y2="484.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<line x1="609" y1="486.5" x2="611" y2="484.5" stroke="#65767a" stroke-width="0.23" stroke-dasharray=""/>
+<text x="580" y="484.25" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="middle">600 cap</text>
+<text x="620" y="343" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">400 shaft: no resistance assigned.</text>
+<text x="620" y="347.8" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Two signed anchor rows / surviving toe.</text>
+<text x="620" y="352.6" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Dashed inlet / deck vertical extent.</text>
+<text x="620" y="357.4" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Recess and deck penetration still held.</text>
+<text x="620" y="394" font-size="3.2" fill="#aa382b" font-weight="400" text-anchor="start">Permanent cap lower than inlet.</text>
+<text x="620" y="398.8" font-size="3.2" fill="#aa382b" font-weight="400" text-anchor="start">No independent support inferred</text>
+<text x="620" y="403.6" font-size="3.2" fill="#aa382b" font-weight="400" text-anchor="start">from the withdrawn anchorage.</text>
+<text x="620" y="408.4" font-size="3.2" fill="#aa382b" font-weight="400" text-anchor="start">Anchor development below cap datum not designed.</text>
+<text x="530" y="510" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">F  DECISION / NO RELEASE</text>
+<text x="530" y="515.2" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">Independent head frame is an elastic comparison only.</text>
+<text x="530" y="520.4" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">X4540 formed rib and two new plank units are necessary.</text>
+<text x="530" y="525.6" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">Permanent boxes; external non-load inspection only.</text>
+<text x="530" y="530.8" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">No release until independent anchor/rotation, wall and dry-access proof.</text>
+<text x="530" y="536" font-size="3.3" fill="#aa382b" font-weight="400" text-anchor="start">Relocated courtyard route rejected by occupied interfaces.</text>
+<line x1="10" y1="560" x2="831" y2="560" stroke="#26383c" stroke-width="0.5" stroke-dasharray=""/>
+<text x="10" y="570" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Source: actual /10 native floor budget + authored current grid, HAD, MAT, RWT and roof geometry.</text>
+<text x="10" y="577" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="start">Alternatives are pre-site comparisons; no product, cap, cage, foundation, worker or construction qualification.</text>
+<text x="831" y="570" font-size="3.2" fill="#65767a" font-weight="400" text-anchor="end">A1  /  841 × 594 mm  /  PRINT AT 100%</text>
+<line x1="781" y1="578" x2="831" y2="578" stroke="#26383c" stroke-width="0.5" stroke-dasharray=""/>
+<line x1="781" y1="576" x2="781" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="791" y1="576" x2="791" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="801" y1="576" x2="801" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="811" y1="576" x2="811" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="821" y1="576" x2="821" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<line x1="831" y1="576" x2="831" y2="580" stroke="#26383c" stroke-width="0.35" stroke-dasharray=""/>
+<text x="831" y="585" font-size="2.8" fill="#65767a" font-weight="400" text-anchor="end">50 mm paper check</text></svg>

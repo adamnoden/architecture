@@ -1,0 +1,1107 @@
+{
+  "schema": "str-court-east-two-head-floor-comparison/1",
+  "sourceIdentity": "065cd17830b1a93ac22b0223834616ea0701d0bb3be1ea3d2b77b98565dce7e4",
+  "nativeCaseDigest": "d4c46188aaa394ca8ce8f74706f52af5760c8d2cf1027b20aa03c8d272d911b8",
+  "nativeLedgerDigest": "2a98ae9bcc1e4351d9f1de287ff8e31e0298c2334109890509313df9f7aa85ea",
+  "currentNativeBaseline": true,
+  "baselineNativeLedger": {
+    "wholePanel": {
+      "id": "over-loggia/P1",
+      "rect": [
+        4441.25,
+        8210.4,
+        7558.75,
+        9400.4
+      ],
+      "lengthMm": 3117.5,
+      "permanentKn": 19.29109,
+      "variableKn": 7.41965,
+      "bearings": [
+        {
+          "supportId": "loggia-west-weather",
+          "side": 0,
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 4491.25,
+          "finiteExtent": true,
+          "geometryScreen": true,
+          "resistanceAccepted": false
+        },
+        {
+          "supportId": "loggia-east-weather",
+          "side": 1,
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 7508.75,
+          "finiteExtent": true,
+          "geometryScreen": true,
+          "resistanceAccepted": false
+        }
+      ],
+      "product": {
+        "id": "over-loggia/P1",
+        "envelopePieceIds": [],
+        "permanent": {
+          "reactionsKn": [
+            9.645545,
+            9.645545
+          ],
+          "totalKn": 19.29109,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.035219384375002,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 9.336145,
+          "minimumSignedMomentKnm": -0.007735
+        },
+        "variable": {
+          "reactionsKn": [
+            3.709825,
+            3.709825
+          ],
+          "totalKn": 7.41965,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 2.705853609375,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 3.5908249999999997,
+          "minimumSignedMomentKnm": -0.002975
+        },
+        "ultimate": {
+          "reactionsKn": [
+            18.586223250000003,
+            18.586223250000003
+          ],
+          "totalKn": 37.17244650000001,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 13.556326582968751,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 17.990033250000003,
+          "minimumSignedMomentKnm": -0.014904750000000001
+        },
+        "envelopeProjectionMomentErrorKnm": 0,
+        "ultimateMaximumMomentUpperKnm": 13.556326582968751,
+        "reactionBasis": "Exact vertical force and first moments of source core slices plus existing gross internal-wall and floor budgets",
+        "momentBasis": "Exact-resultant point projection; add the explicit absolute line-profile moment-error bound",
+        "fullWidthDistributionAccepted": false,
+        "productPrestressShearAndResistanceAccepted": false
+      }
+    },
+    "unrelatedWest": {
+      "id": "north-west-inner/P1",
+      "rect": [
+        2912.5,
+        8857.5,
+        4313.75,
+        10047.5
+      ],
+      "lengthMm": 1401.25,
+      "permanentKn": 8.670935,
+      "variableKn": 3.334975,
+      "bearings": [
+        {
+          "supportId": "rear-wet",
+          "side": 0,
+          "nominalMm": 117.30000000000018,
+          "afterPositionLossMm": 92.30000000000018,
+          "centreMm": 2971.15,
+          "finiteExtent": true,
+          "geometryScreen": true,
+          "resistanceAccepted": false
+        },
+        {
+          "supportId": "loggia-west-weather",
+          "side": 1,
+          "nominalMm": 100,
+          "afterPositionLossMm": 75,
+          "centreMm": 4263.75,
+          "finiteExtent": true,
+          "geometryScreen": true,
+          "resistanceAccepted": false
+        }
+      ],
+      "product": {
+        "id": "north-west-inner/P1",
+        "envelopePieceIds": [],
+        "permanent": {
+          "reactionsKn": [
+            4.364480182867863,
+            4.306454817132136
+          ],
+          "totalKn": 8.670935,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -9.313225746154785e-16,
+          "maximumMomentKnm": 1.283186720358696,
+          "maxMomentAtMm": 705.3135395714066,
+          "maximumShearKn": 4.001553982867863,
+          "minimumSignedMomentKnm": -0.010642810815000032
+        },
+        "variable": {
+          "reactionsKn": [
+            1.6786462241799476,
+            1.6563287758200524
+          ],
+          "totalKn": 3.334975,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 0.4935333539841137,
+          "maxMomentAtMm": 705.3135395714065,
+          "maximumShearKn": 1.5390592241799472,
+          "minimumSignedMomentKnm": -0.004093388775000013
+        },
+        "ultimate": {
+          "reactionsKn": [
+            8.410017583141538,
+            8.298207166858463
+          ],
+          "totalKn": 16.708224750000003,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": -1.862645149230957e-15,
+          "maximumMomentKnm": 2.47260210346041,
+          "maxMomentAtMm": 705.3135395714065,
+          "maximumShearKn": 7.710686713141537,
+          "minimumSignedMomentKnm": -0.02050787776275007
+        },
+        "envelopeProjectionMomentErrorKnm": 0,
+        "ultimateMaximumMomentUpperKnm": 2.47260210346041,
+        "reactionBasis": "Exact vertical force and first moments of source core slices plus existing gross internal-wall and floor budgets",
+        "momentBasis": "Exact-resultant point projection; add the explicit absolute line-profile moment-error bound",
+        "fullWidthDistributionAccepted": false,
+        "productPrestressShearAndResistanceAccepted": false
+      }
+    }
+  },
+  "choice": {
+    "slotWidthMm": 226.25,
+    "splitSouthEndYmm": 8857.5,
+    "jointMm": 10,
+    "neckYmm": 9100,
+    "neckXmm": 4396.25,
+    "neckWidthMm": 60,
+    "neckDepthMm": 160,
+    "settingEachMm": 20,
+    "motionMm": 4,
+    "toeMm": 4
+  },
+  "geometry": {
+    "oldFloorRect": [
+      4441.25,
+      8210.4,
+      7558.75,
+      9400.4
+    ],
+    "westFloorRect": [
+      2912.5,
+      8857.5,
+      4313.75,
+      10047.5
+    ],
+    "oldGapMm": 127.5,
+    "newGapMm": 226.25,
+    "neck": [
+      4366.25,
+      9020,
+      4426.25,
+      9180
+    ],
+    "panels": [
+      {
+        "id": "over-loggia/P1/south-new",
+        "rect": [
+          4441.25,
+          8210.4,
+          7558.75,
+          8857.5
+        ]
+      },
+      {
+        "id": "over-loggia/P1/north-new",
+        "rect": [
+          4540,
+          8867.5,
+          7558.75,
+          9400.4
+        ]
+      }
+    ],
+    "closure": [
+      4441.25,
+      8857.5,
+      7558.75,
+      8867.5
+    ],
+    "steppedBand": [
+      4441.25,
+      8867.5,
+      4540,
+      9400.4
+    ],
+    "newStrip": [
+      4540,
+      8867.5,
+      4640,
+      9400.4
+    ],
+    "girder": [
+      4200,
+      8050,
+      4800,
+      11667.5
+    ],
+    "wholeStrip": [
+      4540,
+      8210.4,
+      4640,
+      9400.4
+    ],
+    "pad": [
+      4341.25,
+      7932.5,
+      4541.25,
+      8232.5
+    ],
+    "padZ": [
+      3260,
+      3460
+    ],
+    "stripTrialZ": [
+      -180,
+      3470
+    ],
+    "floorZ": [
+      3470,
+      3670
+    ],
+    "settingMotionToeAllowanceMm": 48,
+    "stockCountBefore": 129,
+    "stockCountAfter": 131,
+    "floorChecks": [
+      {
+        "id": "north-west-inner/P1",
+        "nominalMm": 52.5,
+        "marginMm": 4.5
+      },
+      {
+        "id": "over-loggia/P1/north-new",
+        "nominalMm": 113.75,
+        "marginMm": 65.75
+      },
+      {
+        "id": "new-transverse-closure",
+        "nominalMm": 152.5,
+        "marginMm": 104.5
+      },
+      {
+        "id": "closure-25",
+        "nominalMm": 162.5,
+        "marginMm": 114.5
+      },
+      {
+        "id": "over-loggia/P1/south-new",
+        "nominalMm": 162.5,
+        "marginMm": 114.5
+      },
+      {
+        "id": "closure-24",
+        "nominalMm": 167.5,
+        "marginMm": 119.5
+      },
+      {
+        "id": "west-gallery-north/P1",
+        "nominalMm": 172.5,
+        "marginMm": 124.5
+      },
+      {
+        "id": "closure-30",
+        "nominalMm": 220.39999999999964,
+        "marginMm": 172.39999999999964
+      },
+      {
+        "id": "over-loggia/P2",
+        "nominalMm": 230.39999999999964,
+        "marginMm": 182.39999999999964
+      },
+      {
+        "id": "closure-87",
+        "nominalMm": 809.6000000000004,
+        "marginMm": 761.6000000000004
+      },
+      {
+        "id": "closure-26",
+        "nominalMm": 867.5,
+        "marginMm": 819.5
+      },
+      {
+        "id": "north-west-inner/P2",
+        "nominalMm": 877.5,
+        "marginMm": 829.5
+      },
+      {
+        "id": "closure-23",
+        "nominalMm": 1040,
+        "marginMm": 992
+      },
+      {
+        "id": "closure-22",
+        "nominalMm": 1045,
+        "marginMm": 997
+      },
+      {
+        "id": "west-gallery/P4",
+        "nominalMm": 1050,
+        "marginMm": 1002
+      },
+      {
+        "id": "closure-31",
+        "nominalMm": 1420.3999999999996,
+        "marginMm": 1372.3999999999996
+      },
+      {
+        "id": "over-loggia/P3",
+        "nominalMm": 1430.3999999999996,
+        "marginMm": 1382.3999999999996
+      },
+      {
+        "id": "closure-73",
+        "nominalMm": 1453.75,
+        "marginMm": 1405.75
+      },
+      {
+        "id": "closure-69",
+        "nominalMm": 1472.4,
+        "marginMm": 1424.4
+      },
+      {
+        "id": "north-west-outer/P1",
+        "nominalMm": 1473.75,
+        "marginMm": 1425.75
+      },
+      {
+        "id": "north-west-outer/P2",
+        "nominalMm": 1473.75,
+        "marginMm": 1425.75
+      },
+      {
+        "id": "closure-1",
+        "nominalMm": 1473.75,
+        "marginMm": 1425.75
+      },
+      {
+        "id": "closure-2",
+        "nominalMm": 1473.75,
+        "marginMm": 1425.75
+      },
+      {
+        "id": "closure-21",
+        "nominalMm": 1661.25,
+        "marginMm": 1613.25
+      },
+      {
+        "id": "west-gallery/P3",
+        "nominalMm": 1671.25,
+        "marginMm": 1623.25
+      },
+      {
+        "id": "closure-3",
+        "nominalMm": 1675,
+        "marginMm": 1627
+      },
+      {
+        "id": "closure-27",
+        "nominalMm": 1675,
+        "marginMm": 1627
+      },
+      {
+        "id": "north-west-outer/P3",
+        "nominalMm": 1685,
+        "marginMm": 1637
+      },
+      {
+        "id": "north-west-inner/P3",
+        "nominalMm": 1685,
+        "marginMm": 1637
+      },
+      {
+        "id": "closure-20",
+        "nominalMm": 2282.5,
+        "marginMm": 2234.5
+      },
+      {
+        "id": "west-gallery/P2",
+        "nominalMm": 2292.5,
+        "marginMm": 2244.5
+      },
+      {
+        "id": "closure-88",
+        "nominalMm": 2359.6000000000004,
+        "marginMm": 2311.6000000000004
+      },
+      {
+        "id": "closure-4",
+        "nominalMm": 2482.5,
+        "marginMm": 2434.5
+      },
+      {
+        "id": "closure-28",
+        "nominalMm": 2482.5,
+        "marginMm": 2434.5
+      },
+      {
+        "id": "closure-38",
+        "nominalMm": 3196.25,
+        "marginMm": 3148.25
+      },
+      {
+        "id": "north-east/P1",
+        "nominalMm": 3201.25,
+        "marginMm": 3153.25
+      },
+      {
+        "id": "east-gallery-north/P1",
+        "nominalMm": 3260,
+        "marginMm": 3212
+      },
+      {
+        "id": "closure-39",
+        "nominalMm": 3260,
+        "marginMm": 3212
+      },
+      {
+        "id": "closure-40",
+        "nominalMm": 3260,
+        "marginMm": 3212
+      },
+      {
+        "id": "closure-19",
+        "nominalMm": 3482.5,
+        "marginMm": 3434.5
+      },
+      {
+        "id": "west-gallery/P1",
+        "nominalMm": 3492.5,
+        "marginMm": 3444.5
+      },
+      {
+        "id": "east-gallery/P2",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "east-gallery/P3",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "east-gallery/P4",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "closure-43",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "closure-44",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "closure-45",
+        "nominalMm": 3626.25,
+        "marginMm": 3578.25
+      },
+      {
+        "id": "closure-42",
+        "nominalMm": 3897.5,
+        "marginMm": 3849.5
+      },
+      {
+        "id": "east-gallery/P1",
+        "nominalMm": 3907.5,
+        "marginMm": 3859.5
+      },
+      {
+        "id": "closure-47",
+        "nominalMm": 4391.25,
+        "marginMm": 4343.25
+      },
+      {
+        "id": "north-east/P2",
+        "nominalMm": 4401.25,
+        "marginMm": 4353.25
+      },
+      {
+        "id": "closure-62",
+        "nominalMm": 4560.2,
+        "marginMm": 4512.2
+      },
+      {
+        "id": "closure-64",
+        "nominalMm": 4560.2,
+        "marginMm": 4512.2
+      },
+      {
+        "id": "closure-68",
+        "nominalMm": 4560.2,
+        "marginMm": 4512.2
+      },
+      {
+        "id": "closure-61",
+        "nominalMm": 4587.5,
+        "marginMm": 4539.5
+      },
+      {
+        "id": "closure-18",
+        "nominalMm": 4682.5,
+        "marginMm": 4634.5
+      },
+      {
+        "id": "closure-17",
+        "nominalMm": 4687.5,
+        "marginMm": 4639.5
+      },
+      {
+        "id": "closure-60",
+        "nominalMm": 4687.5,
+        "marginMm": 4639.5
+      },
+      {
+        "id": "south-west-corner/P1",
+        "nominalMm": 4692.5,
+        "marginMm": 4644.5
+      },
+      {
+        "id": "west-arrival/P1",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "west-arrival/P2",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "west-arrival/P3",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-6",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-8",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-10",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-13",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-72",
+        "nominalMm": 4697.5,
+        "marginMm": 4649.5
+      },
+      {
+        "id": "closure-71",
+        "nominalMm": 4814.8,
+        "marginMm": 4766.8
+      },
+      {
+        "id": "closure-84",
+        "nominalMm": 4903.75,
+        "marginMm": 4855.75
+      },
+      {
+        "id": "closure-85",
+        "nominalMm": 4903.75,
+        "marginMm": 4855.75
+      },
+      {
+        "id": "closure-86",
+        "nominalMm": 4903.75,
+        "marginMm": 4855.75
+      },
+      {
+        "id": "closure-49",
+        "nominalMm": 4943.75,
+        "marginMm": 4895.75
+      },
+      {
+        "id": "closure-50",
+        "nominalMm": 4943.75,
+        "marginMm": 4895.75
+      },
+      {
+        "id": "east-south/P1",
+        "nominalMm": 4948.75,
+        "marginMm": 4900.75
+      },
+      {
+        "id": "east-bath-north/P1",
+        "nominalMm": 4948.75,
+        "marginMm": 4900.75
+      },
+      {
+        "id": "closure-16",
+        "nominalMm": 5097.5,
+        "marginMm": 5049.5
+      },
+      {
+        "id": "closure-41",
+        "nominalMm": 5097.5,
+        "marginMm": 5049.5
+      },
+      {
+        "id": "closure-15",
+        "nominalMm": 5102.5,
+        "marginMm": 5054.5
+      },
+      {
+        "id": "closure-34",
+        "nominalMm": 5102.5,
+        "marginMm": 5054.5
+      },
+      {
+        "id": "closure-37",
+        "nominalMm": 5102.5,
+        "marginMm": 5054.5
+      },
+      {
+        "id": "closure-76",
+        "nominalMm": 5102.5,
+        "marginMm": 5054.5
+      },
+      {
+        "id": "closure-83",
+        "nominalMm": 5102.5,
+        "marginMm": 5054.5
+      },
+      {
+        "id": "south-west-gallery/P1",
+        "nominalMm": 5107.5,
+        "marginMm": 5059.5
+      },
+      {
+        "id": "south-east-gallery/P1",
+        "nominalMm": 5107.5,
+        "marginMm": 5059.5
+      },
+      {
+        "id": "entrance-bridge/P1",
+        "nominalMm": 5107.5,
+        "marginMm": 5059.5
+      },
+      {
+        "id": "closure-51",
+        "nominalMm": 5591.25,
+        "marginMm": 5543.25
+      },
+      {
+        "id": "north-east/P3",
+        "nominalMm": 5601.25,
+        "marginMm": 5553.25
+      },
+      {
+        "id": "closure-59",
+        "nominalMm": 5645.2,
+        "marginMm": 5597.2
+      },
+      {
+        "id": "closure-70",
+        "nominalMm": 5645.2,
+        "marginMm": 5597.2
+      },
+      {
+        "id": "closure-58",
+        "nominalMm": 5762.5,
+        "marginMm": 5714.5
+      },
+      {
+        "id": "closure-67",
+        "nominalMm": 5762.5,
+        "marginMm": 5714.5
+      },
+      {
+        "id": "south-west/P1",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "south-west/P2",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "south-west/P3",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-5",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-7",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-9",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-11",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-63",
+        "nominalMm": 5782.5,
+        "marginMm": 5734.5
+      },
+      {
+        "id": "closure-66",
+        "nominalMm": 5899.8,
+        "marginMm": 5851.8
+      },
+      {
+        "id": "closure-52",
+        "nominalMm": 6138.75,
+        "marginMm": 6090.75
+      },
+      {
+        "id": "closure-53",
+        "nominalMm": 6138.75,
+        "marginMm": 6090.75
+      },
+      {
+        "id": "east-south/P2",
+        "nominalMm": 6148.75,
+        "marginMm": 6100.75
+      },
+      {
+        "id": "east-bath-north/P2",
+        "nominalMm": 6148.75,
+        "marginMm": 6100.75
+      },
+      {
+        "id": "closure-33",
+        "nominalMm": 6280,
+        "marginMm": 6232
+      },
+      {
+        "id": "closure-75",
+        "nominalMm": 6285,
+        "marginMm": 6237
+      },
+      {
+        "id": "closure-82",
+        "nominalMm": 6285,
+        "marginMm": 6237
+      },
+      {
+        "id": "closure-14",
+        "nominalMm": 6295,
+        "marginMm": 6247
+      },
+      {
+        "id": "closure-36",
+        "nominalMm": 6295,
+        "marginMm": 6247
+      },
+      {
+        "id": "closure-65",
+        "nominalMm": 6300,
+        "marginMm": 6252
+      },
+      {
+        "id": "closure-74",
+        "nominalMm": 6300,
+        "marginMm": 6252
+      },
+      {
+        "id": "closure-81",
+        "nominalMm": 6300,
+        "marginMm": 6252
+      },
+      {
+        "id": "south-west-front/P1",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "south-west-front/P2",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "south-east-front/P1",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "south-east-front/P2",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-12",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-29",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-32",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-35",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-46",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-48",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-78",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-80",
+        "nominalMm": 6340,
+        "marginMm": 6292
+      },
+      {
+        "id": "closure-54",
+        "nominalMm": 6413.75,
+        "marginMm": 6365.75
+      },
+      {
+        "id": "north-east/P4",
+        "nominalMm": 6423.75,
+        "marginMm": 6375.75
+      },
+      {
+        "id": "closure-55",
+        "nominalMm": 7230.35,
+        "marginMm": 7182.35
+      },
+      {
+        "id": "closure-56",
+        "nominalMm": 7230.35,
+        "marginMm": 7182.35
+      },
+      {
+        "id": "closure-57",
+        "nominalMm": 7236.25,
+        "marginMm": 7188.25
+      },
+      {
+        "id": "closure-77",
+        "nominalMm": 8602.5,
+        "marginMm": 8554.5
+      },
+      {
+        "id": "closure-79",
+        "nominalMm": 8602.5,
+        "marginMm": 8554.5
+      }
+    ],
+    "reserve": {
+      "neckFloorMm": 4.5,
+      "stripToNeckMm": 65.75,
+      "stripWithinGirderMm": 112,
+      "stripToExistingPadMm": 587,
+      "wholeLengthStripToExistingPadMm": -49.25
+    },
+    "fitAtFloorOnly": true
+  },
+  "duties": {
+    "panels": [
+      {
+        "id": "over-loggia/P1/south-new",
+        "rect": [
+          4441.25,
+          8210.4,
+          7558.75,
+          8857.5
+        ],
+        "widthMm": 647.1000000000004,
+        "lengthMm": 3117.5,
+        "bearingNominalMm": [
+          100,
+          100
+        ],
+        "afterPositionLossMm": 75,
+        "G": {
+          "reactionsKn": [
+            5.245069050000003,
+            5.245069050000003
+          ],
+          "totalKn": 10.490138100000006,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 3.8256222383437524,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 5.076823050000003,
+          "minimumSignedMomentKnm": -0.004206150000000373
+        },
+        "Q": {
+          "reactionsKn": [
+            2.017334250000001,
+            2.017334250000001
+          ],
+          "totalKn": 4.034668500000002,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 9.313225746154785e-16,
+          "maximumMomentKnm": 1.4713931685937505,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 1.952624250000001,
+          "minimumSignedMomentKnm": -0.001617750000000001
+        },
+        "ULS": {
+          "reactionsKn": [
+            10.106844592500005,
+            10.106844592500005
+          ],
+          "totalKn": 20.21368918500001,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 7.37167977465469,
+          "maxMomentAtMm": 1558.75,
+          "maximumShearKn": 9.782647492500006,
+          "minimumSignedMomentKnm": -0.008104927500002086
+        },
+        "manufacturedNewUnit": true,
+        "productAndPrestressResistanceAccepted": false
+      },
+      {
+        "id": "over-loggia/P1/north-new",
+        "rect": [
+          4540,
+          8867.5,
+          7558.75,
+          9400.4
+        ],
+        "widthMm": 532.8999999999996,
+        "lengthMm": 3018.75,
+        "bearingNominalMm": [
+          100,
+          100
+        ],
+        "afterPositionLossMm": 75,
+        "G": {
+          "reactionsKn": [
+            4.182598874999997,
+            4.182598874999997
+          ],
+          "totalKn": 8.365197749999995,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 2.94742514472656,
+          "maxMomentAtMm": 1509.375,
+          "maximumShearKn": 4.044044874999996,
+          "minimumSignedMomentKnm": -0.00346385000000149
+        },
+        "Q": {
+          "reactionsKn": [
+            1.608691874999999,
+            1.6086918749999986
+          ],
+          "totalKn": 3.2173837499999975,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 1.1336250556640624,
+          "maxMomentAtMm": 1509.3750000000002,
+          "maximumShearKn": 1.5554018749999992,
+          "minimumSignedMomentKnm": -0.001332249999999999
+        },
+        "ULS": {
+          "reactionsKn": [
+            8.059546293749992,
+            8.059546293749992
+          ],
+          "totalKn": 16.119092587499985,
+          "equilibriumResidualKn": 0,
+          "momentResidualKnm": 0,
+          "maximumMomentKnm": 5.679461528876948,
+          "maxMomentAtMm": 1509.375,
+          "maximumShearKn": 7.792563393749994,
+          "minimumSignedMomentKnm": -0.006674572500001639
+        },
+        "manufacturedNewUnit": true,
+        "productAndPrestressResistanceAccepted": false
+      }
+    ],
+    "closure": {
+      "rect": [
+        4441.25,
+        8857.5,
+        7558.75,
+        8867.5
+      ],
+      "areaM2": 0.031175,
+      "GKn": 0.16211,
+      "QKn": 0.06235,
+      "ULSKn": 0.3123735,
+      "receivingPathHeld": true
+    },
+    "steppedBoundary": {
+      "rect": [
+        4441.25,
+        8867.5,
+        4540,
+        9400.4
+      ],
+      "areaM2": 0.052623874999999966,
+      "GKn": 0.2736441499999998,
+      "QKn": 0.10524774999999993,
+      "ULSKn": 0.5272912274999997,
+      "receivingPathHeld": true
+    },
+    "removedAreaResidualM2": 8.326672684688674e-17,
+    "stripOwnWeightAndLateralDesignHeld": true,
+    "newGirderRedistributionHeld": true
+  },
+  "receipts": {
+    "geometry": "9c077b03ef47dd496af80018ac58236b909307509484f58dea2f4d8ef8d08151",
+    "introducedStripDuty": "ea339a7353b7de8baff4147e4c23cd8dd98a534e7cb468232d9705892ae8dfe2",
+    "newFloorActions": "420a4ede701c92736d7f7666d82d414f807cb467fc19446a1ae6fa74165efc57",
+    "oldWholeHouse": null,
+    "unrelatedWest": "57469536df320fd6d0b2ebeab51a69440717b3f963c034e6b44485ef2b92cc09"
+  },
+  "invalidated": [],
+  "withdrawn": [
+    "Existing over-loggia/P1 prestressed product and its unchanged reaction as a design for the revised floor",
+    "Whole-house load interaction for the changed floor",
+    "Rib, head, cap, girder and site resistance",
+    "Finite closure, manufacture, weather and fire continuity"
+  ],
+  "physicalAcceptance": false
+}

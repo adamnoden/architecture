@@ -1,0 +1,42 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {compileTwoHeadFloor,defaultFloorChoice,readTwoHeadFloorNative} from '../../project/str/studies/court-east-two-head-floor.js'
+const source=readTwoHeadFloorNative()
+test('actual /10 floor and positive new strip geometry, old long strip rejected',()=>{
+ const a=compileTwoHeadFloor(source)
+ assert.equal(a.currentNativeBaseline,true)
+ assert.equal(a.geometry.stockCountBefore,129)
+ assert.deepEqual(a.geometry.newStrip,[4540,8867.5,4640,9400.4])
+ assert(a.geometry.fitAtFloorOnly)
+ assert.equal(a.geometry.reserve.neckFloorMm,4.5)
+ assert(a.geometry.reserve.wholeLengthStripToExistingPadMm<0)
+ assert.equal(a.receipts.oldWholeHouse,null)
+ assert.equal(a.physicalAcceptance,false)
+ assert(a.duties.panels.every(p=>Math.abs(p.ULS.equilibriumResidualKn)<1e-9&&Math.abs(p.ULS.momentResidualKnm)<1e-9))
+ const total=a.duties.panels.reduce((s,p)=>s+p.G.totalKn,0)+a.duties.closure.GKn+a.duties.steppedBoundary.GKn
+ assert(Math.abs(total-source.units[0].permanentKn)<1e-8)
+ assert(a.duties.closure.receivingPathHeld&&a.duties.steppedBoundary.receivingPathHeld)
+})
+test('authored position change recomputes floor, preserves unrelated stock, rejects failed setting',()=>{
+ const a=compileTwoHeadFloor(source)
+ const b=compileTwoHeadFloor(source,{...defaultFloorChoice,slotWidthMm:165,splitSouthEndYmm:8310},a.receipts)
+ assert.deepEqual(b.invalidated,['geometry','introducedStripDuty','newFloorActions'])
+ assert.equal(b.receipts.unrelatedWest,a.receipts.unrelatedWest)
+ assert(b.duties.panels[1].ULS.totalKn!==a.duties.panels[1].ULS.totalKn)
+ const bad=compileTwoHeadFloor(source,{...defaultFloorChoice,neckXmm:4380})
+ assert(!bad.geometry.fitAtFloorOnly)
+ const touching=compileTwoHeadFloor(source,{...defaultFloorChoice,motionMm:8.5}); assert.equal(touching.geometry.reserve.neckFloorMm,0); assert(!touching.geometry.fitAtFloorOnly)
+ assert.throws(()=>compileTwoHeadFloor({...source,currentCase:false}),/Stale native/)
+})
+test('native load edit runs real /10 case, no stale old global ledger',()=>{
+ const a=compileTwoHeadFloor(source)
+ const edited=readTwoHeadFloorNative({imposedLoadKnM2:2.5})
+ const b=compileTwoHeadFloor(edited,defaultFloorChoice,a.receipts)
+ assert(!b.currentNativeBaseline)
+ assert.notEqual(b.nativeCaseDigest,a.nativeCaseDigest)
+ assert.notEqual(b.nativeLedgerDigest,a.nativeLedgerDigest)
+ assert.equal(b.receipts.geometry,a.receipts.geometry)
+ assert(b.duties.panels[1].Q.totalKn>a.duties.panels[1].Q.totalKn)
+ assert(b.invalidated.includes('newFloorActions')&&b.invalidated.includes('introducedStripDuty'))
+ assert.equal(b.receipts.oldWholeHouse,null)
+})

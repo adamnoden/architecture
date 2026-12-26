@@ -1,0 +1,1770 @@
+{
+  "schema": "str-court-independent-receiver-replay/1",
+  "sourceIdentity": "aaa1e19daf124f4d01379443b3c2bc62ee0a3038a963150c7d3574f149c24e1b",
+  "choice": {
+    "schema": "str-court-independent-receiver/1",
+    "sourceIdentity": "aaa1e19daf124f4d01379443b3c2bc62ee0a3038a963150c7d3574f149c24e1b",
+    "headXmm": 4600,
+    "headYsMm": [
+      4540,
+      7460
+    ],
+    "headCapMm": [
+      600,
+      480
+    ],
+    "shaftDiameterMm": 400,
+    "newCapTopZmm": -575,
+    "capDepthMm": 570,
+    "footZmm": -180,
+    "frameXmm": 4415,
+    "legYsMm": [
+      4490,
+      7510
+    ],
+    "legSectionMm": [
+      80,
+      160,
+      6
+    ],
+    "diagonalSectionMm": [
+      80,
+      80,
+      6
+    ],
+    "horizontalSectionMm": [
+      80,
+      40,
+      6
+    ],
+    "linkSectionMm": [
+      40,
+      40,
+      4
+    ],
+    "upperTurnYmm": 7820,
+    "lowerTurnYmm": 7720,
+    "underLipYmm": 7550,
+    "receiverRowsZmm": [
+      6570,
+      6710
+    ],
+    "pedestalXmm": [
+      4350,
+      4725
+    ],
+    "pedestalDepthYMm": 220,
+    "basePlateXmm": [
+      4355,
+      4720
+    ],
+    "basePlateDepthYMm": 200,
+    "basePlateThicknessMm": 20,
+    "ductXsMm": [
+      4530,
+      4650
+    ],
+    "ductInnerMm": 64,
+    "ductOuterMm": 70,
+    "rodMm": 20,
+    "holeMm": 22,
+    "pocketXmm": [
+      4335,
+      4730
+    ],
+    "pocketDepthYMm": 220,
+    "toeXMm": 4700,
+    "releaseLiftMm": 80,
+    "settingMm": 20,
+    "motionMm": 3,
+    "weldToeMm": 4,
+    "toolDiameterMm": 57.4
+  },
+  "geometry": {
+    "court": [
+      4250,
+      4250,
+      7750,
+      7750
+    ],
+    "stage": [
+      4500,
+      4600,
+      7500,
+      7400
+    ],
+    "water": {
+      "inlet": [
+        4250,
+        7000,
+        7750,
+        7350
+      ],
+      "coverStage": [
+        4300,
+        5750,
+        5550,
+        7450
+      ],
+      "existingStageInletOverlapMm": [
+        3000,
+        350
+      ],
+      "deepestDeckSoffitMm": -522.5,
+      "capDepthBelowSourceDatumMm": 395,
+      "allSourceWaterDutiesRetained": true,
+      "actualDeckPenetrationAccepted": false
+    },
+    "heads": [
+      {
+        "id": "CW-J1",
+        "candidateOnly": true,
+        "head": {
+          "xy": [
+            4600,
+            4540
+          ],
+          "cap": [
+            4300,
+            4300,
+            4900,
+            4780
+          ],
+          "capZ": [
+            -1145,
+            -575
+          ],
+          "shaftDiameterMm": 400,
+          "shaftAxialResistance": null,
+          "siteResistance": null
+        },
+        "leg": {
+          "centre": [
+            4415,
+            4490
+          ],
+          "rect": [
+            4375,
+            4410,
+            4455,
+            4570
+          ],
+          "z": [
+            -180,
+            6710
+          ],
+          "offsetToHeadMm": [
+            -185,
+            -50
+          ]
+        },
+        "headInsideCourtAfterSettingMm": 30,
+        "shaftEdgeWithinCapMm": 40,
+        "closestExisting": [
+          {
+            "id": "P32",
+            "marginMm": 10
+          },
+          {
+            "id": "court-W",
+            "marginMm": 10
+          },
+          {
+            "id": "court-S",
+            "marginMm": 10
+          },
+          {
+            "id": "P38",
+            "marginMm": 42.5
+          }
+        ],
+        "existingConflicts": [],
+        "nearestFloor": [
+          {
+            "id": "south-west-corner/P1",
+            "marginMm": 380.5
+          },
+          {
+            "id": "west-gallery/P1",
+            "marginMm": 380.5
+          },
+          {
+            "id": "closure-17",
+            "marginMm": 380.5
+          },
+          {
+            "id": "closure-18",
+            "marginMm": 380.5
+          }
+        ],
+        "floorConflicts": [],
+        "floorPiecesChecked": 129,
+        "capInletPlanOverlapMm": [
+          600,
+          0
+        ],
+        "oldCapTopToInletLowestMm": -26.25,
+        "deckUnderpassAfterIndependentSettingMm": 12.5,
+        "pedestal": {
+          "rect": [
+            4350,
+            4380,
+            4725,
+            4600
+          ],
+          "z": [
+            -575,
+            -180
+          ],
+          "capAfterSettingMm": 3,
+          "inletAfterIndependentMm": 2353,
+          "weatherDeckOpeningRequired": true,
+          "rotationAndReinforcementAccepted": false
+        },
+        "plate": {
+          "rect": [
+            4355,
+            4390,
+            4720,
+            4590
+          ],
+          "z": [
+            -180,
+            -160
+          ],
+          "capAfterSettingMm": 8,
+          "pedestalContainmentMm": 5
+        },
+        "pocket": {
+          "rect": [
+            4335,
+            4380,
+            4730,
+            4600
+          ],
+          "flushRecessRequired": true,
+          "inletAfterIndependentMm": 2353,
+          "stageOverlapAfterSettingMm": -47,
+          "coverStageOverlapAfterSettingMm": 1103,
+          "sealAndDeckCapacityAccepted": false
+        },
+        "legStageAfterSettingMm": 18,
+        "legCoverStagingAfterSettingMm": 1153,
+        "ducts": [
+          {
+            "axis": [
+              4530,
+              4490
+            ],
+            "box": [
+              4495,
+              4455,
+              4565,
+              4525
+            ],
+            "tool": [
+              4501.3,
+              4461.3,
+              4558.7,
+              4518.7
+            ],
+            "toolZoneZ": [
+              -160,
+              -80
+            ],
+            "toolAfterPostMm": 19.300000000000182,
+            "toolAfterPocketMm": 54.30000000000018,
+            "ductPedestalAfterSettingMm": 55,
+            "ductCapAfterSettingMm": 135,
+            "toolStageAfterSettingMm": 54.30000000000018,
+            "toolCoverStagingAfterSettingMm": 1204.3000000000002,
+            "toe": [
+              4690,
+              4445,
+              4710,
+              4535
+            ],
+            "remainingAnchorUpliftFactor": 1.6764705882352942,
+            "toeCompressionFactor": 0.6764705882352942
+          },
+          {
+            "axis": [
+              4650,
+              4490
+            ],
+            "box": [
+              4615,
+              4455,
+              4685,
+              4525
+            ],
+            "tool": [
+              4621.3,
+              4461.3,
+              4678.7,
+              4518.7
+            ],
+            "toolZoneZ": [
+              -160,
+              -80
+            ],
+            "toolAfterPostMm": 139.30000000000018,
+            "toolAfterPocketMm": 24.300000000000182,
+            "ductPedestalAfterSettingMm": 20,
+            "ductCapAfterSettingMm": 135,
+            "toolStageAfterSettingMm": 54.30000000000018,
+            "toolCoverStagingAfterSettingMm": 1204.3000000000002,
+            "toe": [
+              4690,
+              4445,
+              4710,
+              4535
+            ],
+            "remainingAnchorUpliftFactor": 5.7,
+            "toeCompressionFactor": 4.7
+          }
+        ],
+        "requiredSurvivingAnchorCapacityAccepted": false,
+        "actualContactPatchAccepted": false
+      },
+      {
+        "id": "CW-J2",
+        "candidateOnly": true,
+        "head": {
+          "xy": [
+            4600,
+            7460
+          ],
+          "cap": [
+            4300,
+            7220,
+            4900,
+            7700
+          ],
+          "capZ": [
+            -1145,
+            -575
+          ],
+          "shaftDiameterMm": 400,
+          "shaftAxialResistance": null,
+          "siteResistance": null
+        },
+        "leg": {
+          "centre": [
+            4415,
+            7510
+          ],
+          "rect": [
+            4375,
+            7430,
+            4455,
+            7590
+          ],
+          "z": [
+            -180,
+            6710
+          ],
+          "offsetToHeadMm": [
+            -185,
+            50
+          ]
+        },
+        "headInsideCourtAfterSettingMm": 30,
+        "shaftEdgeWithinCapMm": 40,
+        "closestExisting": [
+          {
+            "id": "P28",
+            "marginMm": 10
+          },
+          {
+            "id": "P34",
+            "marginMm": 10
+          },
+          {
+            "id": "court-W",
+            "marginMm": 10
+          },
+          {
+            "id": "court-NW",
+            "marginMm": 10
+          }
+        ],
+        "existingConflicts": [],
+        "nearestFloor": [
+          {
+            "id": "closure-23",
+            "marginMm": 338
+          },
+          {
+            "id": "west-gallery-north/P1",
+            "marginMm": 343
+          },
+          {
+            "id": "west-gallery/P3",
+            "marginMm": 380.5
+          },
+          {
+            "id": "west-gallery/P4",
+            "marginMm": 380.5
+          }
+        ],
+        "floorConflicts": [],
+        "floorPiecesChecked": 129,
+        "capInletPlanOverlapMm": [
+          600,
+          130
+        ],
+        "oldCapTopToInletLowestMm": -26.25,
+        "deckUnderpassAfterIndependentSettingMm": 12.5,
+        "pedestal": {
+          "rect": [
+            4350,
+            7400,
+            4725,
+            7620
+          ],
+          "z": [
+            -575,
+            -180
+          ],
+          "capAfterSettingMm": 3,
+          "inletAfterIndependentMm": 3,
+          "weatherDeckOpeningRequired": true,
+          "rotationAndReinforcementAccepted": false
+        },
+        "plate": {
+          "rect": [
+            4355,
+            7410,
+            4720,
+            7610
+          ],
+          "z": [
+            -180,
+            -160
+          ],
+          "capAfterSettingMm": 8,
+          "pedestalContainmentMm": 5
+        },
+        "pocket": {
+          "rect": [
+            4335,
+            7400,
+            4730,
+            7620
+          ],
+          "flushRecessRequired": true,
+          "inletAfterIndependentMm": 3,
+          "stageOverlapAfterSettingMm": -47,
+          "coverStageOverlapAfterSettingMm": -97,
+          "sealAndDeckCapacityAccepted": false
+        },
+        "legStageAfterSettingMm": 18,
+        "legCoverStagingAfterSettingMm": -47,
+        "ducts": [
+          {
+            "axis": [
+              4530,
+              7510
+            ],
+            "box": [
+              4495,
+              7475,
+              4565,
+              7545
+            ],
+            "tool": [
+              4501.3,
+              7481.3,
+              4558.7,
+              7538.7
+            ],
+            "toolZoneZ": [
+              -160,
+              -80
+            ],
+            "toolAfterPostMm": 19.300000000000182,
+            "toolAfterPocketMm": 54.30000000000018,
+            "ductPedestalAfterSettingMm": 55,
+            "ductCapAfterSettingMm": 135,
+            "toolStageAfterSettingMm": 54.30000000000018,
+            "toolCoverStagingAfterSettingMm": 4.300000000000182,
+            "toe": [
+              4690,
+              7465,
+              4710,
+              7555
+            ],
+            "remainingAnchorUpliftFactor": 1.6764705882352942,
+            "toeCompressionFactor": 0.6764705882352942
+          },
+          {
+            "axis": [
+              4650,
+              7510
+            ],
+            "box": [
+              4615,
+              7475,
+              4685,
+              7545
+            ],
+            "tool": [
+              4621.3,
+              7481.3,
+              4678.7,
+              7538.7
+            ],
+            "toolZoneZ": [
+              -160,
+              -80
+            ],
+            "toolAfterPostMm": 139.30000000000018,
+            "toolAfterPocketMm": 24.300000000000182,
+            "ductPedestalAfterSettingMm": 20,
+            "ductCapAfterSettingMm": 135,
+            "toolStageAfterSettingMm": 54.30000000000018,
+            "toolCoverStagingAfterSettingMm": 4.300000000000182,
+            "toe": [
+              4690,
+              7465,
+              4710,
+              7555
+            ],
+            "remainingAnchorUpliftFactor": 5.7,
+            "toeCompressionFactor": 4.7
+          }
+        ],
+        "requiredSurvivingAnchorCapacityAccepted": false,
+        "actualContactPatchAccepted": false
+      }
+    ],
+    "frame": {
+      "nodes": [
+        {
+          "id": "S0",
+          "xyz": [
+            4415,
+            4490,
+            -180
+          ]
+        },
+        {
+          "id": "N0",
+          "xyz": [
+            4415,
+            7510,
+            -180
+          ]
+        },
+        {
+          "id": "S1",
+          "xyz": [
+            4415,
+            4490,
+            6570
+          ]
+        },
+        {
+          "id": "N1",
+          "xyz": [
+            4415,
+            7510,
+            6570
+          ]
+        },
+        {
+          "id": "S2",
+          "xyz": [
+            4415,
+            4490,
+            6710
+          ]
+        },
+        {
+          "id": "N2",
+          "xyz": [
+            4415,
+            7510,
+            6710
+          ]
+        }
+      ],
+      "members": [
+        {
+          "id": "S-post-0",
+          "a": [
+            4415,
+            4490,
+            -180
+          ],
+          "b": [
+            4415,
+            4490,
+            6570
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 160,
+            "wall": 6,
+            "areaMm2": 2736,
+            "IxMm4": 8936512,
+            "IyMm4": 2948672
+          },
+          "lengthMm": 6750
+        },
+        {
+          "id": "S-post-1",
+          "a": [
+            4415,
+            4490,
+            6570
+          ],
+          "b": [
+            4415,
+            4490,
+            6710
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 160,
+            "wall": 6,
+            "areaMm2": 2736,
+            "IxMm4": 8936512,
+            "IyMm4": 2948672
+          },
+          "lengthMm": 140
+        },
+        {
+          "id": "N-post-0",
+          "a": [
+            4415,
+            7510,
+            -180
+          ],
+          "b": [
+            4415,
+            7510,
+            6570
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 160,
+            "wall": 6,
+            "areaMm2": 2736,
+            "IxMm4": 8936512,
+            "IyMm4": 2948672
+          },
+          "lengthMm": 6750
+        },
+        {
+          "id": "N-post-1",
+          "a": [
+            4415,
+            7510,
+            6570
+          ],
+          "b": [
+            4415,
+            7510,
+            6710
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 160,
+            "wall": 6,
+            "areaMm2": 2736,
+            "IxMm4": 8936512,
+            "IyMm4": 2948672
+          },
+          "lengthMm": 140
+        },
+        {
+          "id": "bar-0",
+          "a": [
+            4415,
+            4490,
+            -180
+          ],
+          "b": [
+            4415,
+            7510,
+            -180
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 40,
+            "wall": 6,
+            "areaMm2": 1296,
+            "IxMm4": 302272,
+            "IyMm4": 972992
+          },
+          "lengthMm": 3020
+        },
+        {
+          "id": "bar-1",
+          "a": [
+            4415,
+            4490,
+            6570
+          ],
+          "b": [
+            4415,
+            7510,
+            6570
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 40,
+            "wall": 6,
+            "areaMm2": 1296,
+            "IxMm4": 302272,
+            "IyMm4": 972992
+          },
+          "lengthMm": 3020
+        },
+        {
+          "id": "bar-2",
+          "a": [
+            4415,
+            4490,
+            6710
+          ],
+          "b": [
+            4415,
+            7510,
+            6710
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 40,
+            "wall": 6,
+            "areaMm2": 1296,
+            "IxMm4": 302272,
+            "IyMm4": 972992
+          },
+          "lengthMm": 3020
+        },
+        {
+          "id": "diag-A",
+          "a": [
+            4415,
+            4490,
+            -180
+          ],
+          "b": [
+            4415,
+            7510,
+            6570
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 80,
+            "wall": 6,
+            "areaMm2": 1776,
+            "IxMm4": 1631552,
+            "IyMm4": 1631552
+          },
+          "lengthMm": 7394.788705568267
+        },
+        {
+          "id": "diag-B",
+          "a": [
+            4415,
+            7510,
+            6570
+          ],
+          "b": [
+            4415,
+            4490,
+            6710
+          ],
+          "section": {
+            "outerX": 80,
+            "outerDepth": 40,
+            "wall": 6,
+            "areaMm2": 1296,
+            "IxMm4": 302272,
+            "IyMm4": 972992
+          },
+          "lengthMm": 3023.243291566195
+        }
+      ],
+      "planEnvelope": [
+        4375,
+        4410,
+        4455,
+        7590
+      ],
+      "stageAfterSettingMm": 18,
+      "westFacadeAfterIndependentSettingMm": 78,
+      "coverStageAfterIndependentMm": -202,
+      "coverProjection": [
+        {
+          "id": "diag-A",
+          "firstPossibleCoverStageY": 5663,
+          "lowerBoundZmm": 2354.771523178808,
+          "stageHeightUnknown": true
+        }
+      ],
+      "northDoorAfterIndependentMm": 298,
+      "windowProjections": [
+        {
+          "id": "court-west-0",
+          "openingY": [
+            4650,
+            5650
+          ],
+          "openingZ": [
+            750,
+            2850
+          ],
+          "diagonalSegmentY": [
+            4563,
+            5737
+          ],
+          "diagonalZ": [
+            -16.83774834437085,
+            2607.1688741721855
+          ],
+          "storey": "GROUND",
+          "member": "diag-A"
+        },
+        {
+          "id": "court-west-0",
+          "openingY": [
+            4650,
+            5650
+          ],
+          "openingZ": [
+            4550,
+            6650
+          ],
+          "diagonalSegmentY": [
+            4583,
+            5717
+          ],
+          "diagonalZ": [
+            6653.119205298013,
+            6705.688741721854
+          ],
+          "storey": "FIRST",
+          "member": "diag-B"
+        },
+        {
+          "id": "court-west-1",
+          "openingY": [
+            6350,
+            7350
+          ],
+          "openingZ": [
+            4550,
+            6650
+          ],
+          "diagonalSegmentY": [
+            6263,
+            7437
+          ],
+          "diagonalZ": [
+            3782.8311258278145,
+            6406.837748344371
+          ],
+          "storey": "FIRST",
+          "member": "diag-A"
+        },
+        {
+          "id": "court-west-1",
+          "openingY": [
+            6350,
+            7350
+          ],
+          "openingZ": [
+            4550,
+            6650
+          ],
+          "diagonalSegmentY": [
+            6283,
+            7417
+          ],
+          "diagonalZ": [
+            6574.311258278146,
+            6626.880794701987
+          ],
+          "storey": "FIRST",
+          "member": "diag-B"
+        }
+      ],
+      "windowOpeningOperationAccepted": false,
+      "visibilityChange": true,
+      "roofMarginMm": 27.277144344480803,
+      "finiteEndJointAccepted": false,
+      "outOfPlaneAndReversibleCompressionBucklingAccepted": false
+    },
+    "links": {
+      "mastRowsZMm": [
+        6680,
+        6840
+      ],
+      "mastCentre": [
+        4414.3,
+        8082.5
+      ],
+      "receiverRowsZMm": [
+        6570,
+        6710
+      ],
+      "straight": [
+        [
+          [
+            4414.3,
+            8082.5,
+            6680
+          ],
+          [
+            4415,
+            7510,
+            6680
+          ]
+        ],
+        [
+          [
+            4414.3,
+            8082.5,
+            6840
+          ],
+          [
+            4415,
+            7510,
+            6840
+          ]
+        ]
+      ],
+      "stepped": [
+        [
+          [
+            4414.3,
+            8082.5,
+            6680
+          ],
+          [
+            4415,
+            7720,
+            6680
+          ],
+          [
+            4415,
+            7550,
+            6570
+          ],
+          [
+            4415,
+            7510,
+            6570
+          ]
+        ],
+        [
+          [
+            4414.3,
+            8082.5,
+            6840
+          ],
+          [
+            4415,
+            7820,
+            6840
+          ],
+          [
+            4415,
+            7550,
+            6710
+          ],
+          [
+            4415,
+            7510,
+            6710
+          ]
+        ]
+      ],
+      "section": {
+        "outerX": 40,
+        "outerDepth": 40,
+        "wall": 4,
+        "areaMm2": 576,
+        "IxMm4": 125952,
+        "IyMm4": 125952
+      },
+      "roofStraight": [
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6680
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 274.3433592156325
+            },
+            {
+              "at": [
+                4414.62462882096,
+                7817,
+                6680
+              ],
+              "undersideMm": 6897.53867597548,
+              "marginMm": 150.53867597548015
+            },
+            {
+              "at": [
+                4414.70655021834,
+                7750,
+                6680
+              ],
+              "undersideMm": 6866.296062879095,
+              "marginMm": 119.29606287909519
+            },
+            {
+              "at": [
+                4414.869170305677,
+                7617,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            },
+            {
+              "at": [
+                4414.951091703057,
+                7550,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            }
+          ],
+          "minMarginMm": 57.2771443444808,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        },
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6840
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 114.34335921563252
+            },
+            {
+              "at": [
+                4414.62462882096,
+                7817,
+                6840
+              ],
+              "undersideMm": 6897.53867597548,
+              "marginMm": -9.461324024519854
+            },
+            {
+              "at": [
+                4414.70655021834,
+                7750,
+                6840
+              ],
+              "undersideMm": 6866.296062879095,
+              "marginMm": -40.70393712090481
+            },
+            {
+              "at": [
+                4414.869170305677,
+                7617,
+                6840
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -102.7228556555192
+            },
+            {
+              "at": [
+                4414.951091703057,
+                7550,
+                6840
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -102.7228556555192
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6840
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -102.7228556555192
+            }
+          ],
+          "minMarginMm": -102.7228556555192,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        }
+      ],
+      "roofStepped": [
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6680
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 274.3433592156325
+            },
+            {
+              "at": [
+                4414.812689655172,
+                7817,
+                6680
+              ],
+              "undersideMm": 6897.53867597548,
+              "marginMm": 150.53867597548015
+            },
+            {
+              "at": [
+                4414.942068965517,
+                7750,
+                6680
+              ],
+              "undersideMm": 6866.296062879095,
+              "marginMm": 119.29606287909519
+            },
+            {
+              "at": [
+                4415,
+                7720,
+                6680
+              ],
+              "undersideMm": 6852.306833134446,
+              "marginMm": 105.3068331344457
+            },
+            {
+              "at": [
+                4415,
+                7617,
+                6613.35294117647
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 123.92420316801054
+            },
+            {
+              "at": [
+                4415,
+                7550,
+                6570
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 167.2771443444808
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6570
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 167.2771443444808
+            }
+          ],
+          "minMarginMm": 105.3068331344457,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        },
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6840
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 114.34335921563252
+            },
+            {
+              "at": [
+                4415,
+                7820,
+                6840
+              ],
+              "undersideMm": 6898.937598949945,
+              "marginMm": -8.062401050055087
+            },
+            {
+              "at": [
+                4415,
+                7817,
+                6838.555555555556
+              ],
+              "undersideMm": 6897.53867597548,
+              "marginMm": -8.01687958007551
+            },
+            {
+              "at": [
+                4415,
+                7750,
+                6806.2962962962965
+              ],
+              "undersideMm": 6866.296062879095,
+              "marginMm": -7.000233417201343
+            },
+            {
+              "at": [
+                4415,
+                7617,
+                6742.259259259259
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -4.982114914778322
+            },
+            {
+              "at": [
+                4415,
+                7550,
+                6710
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 27.277144344480803
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6710
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 27.277144344480803
+            }
+          ],
+          "minMarginMm": -8.062401050055087,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        }
+      ],
+      "roofCorner": [
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6680
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 274.3433592156325
+            },
+            {
+              "at": [
+                4414.812689655172,
+                7817,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            },
+            {
+              "at": [
+                4414.942068965517,
+                7750,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            },
+            {
+              "at": [
+                4415,
+                7720,
+                6680
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 57.2771443444808
+            },
+            {
+              "at": [
+                4415,
+                7617,
+                6613.35294117647
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 123.92420316801054
+            },
+            {
+              "at": [
+                4415,
+                7550,
+                6570
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 167.2771443444808
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6570
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 167.2771443444808
+            }
+          ],
+          "minMarginMm": 57.2771443444808,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        },
+        {
+          "checks": [
+            {
+              "at": [
+                4414.3,
+                8082.5,
+                6840
+              ],
+              "undersideMm": 7021.3433592156325,
+              "marginMm": 114.34335921563252
+            },
+            {
+              "at": [
+                4415,
+                7820,
+                6840
+              ],
+              "undersideMm": 6898.937598949945,
+              "marginMm": -8.062401050055087
+            },
+            {
+              "at": [
+                4415,
+                7817,
+                6838.555555555556
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -101.27841121107485
+            },
+            {
+              "at": [
+                4415,
+                7750,
+                6806.2962962962965
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -69.01915195181573
+            },
+            {
+              "at": [
+                4415,
+                7617,
+                6742.259259259259
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": -4.982114914778322
+            },
+            {
+              "at": [
+                4415,
+                7550,
+                6710
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 27.277144344480803
+            },
+            {
+              "at": [
+                4415,
+                7510,
+                6710
+              ],
+              "undersideMm": 6804.277144344481,
+              "marginMm": 27.277144344480803
+            }
+          ],
+          "minMarginMm": -101.27841121107485,
+          "scope": "Transferred roof plane; bounding corner takes both competing planes. Actual corner/eave gutter geometry unqualified."
+        }
+      ],
+      "rowGaps": [
+        {
+          "y": 8082.5,
+          "pitchMm": 160
+        },
+        {
+          "y": 7820,
+          "pitchMm": 160
+        },
+        {
+          "y": 7720,
+          "pitchMm": 111.85185185185219
+        },
+        {
+          "y": 7550,
+          "pitchMm": 140
+        },
+        {
+          "y": 7510,
+          "pitchMm": 140
+        }
+      ],
+      "minRowGapAfterTwoEnvelopesMm": 17.85185185185219,
+      "straightMaximumOverhangBeforeTouchMm": -20.289874847766175,
+      "roofComparisonScope": "Actual /10 eaves/build; transferred MAT ordinary face and eave, inner corner gutter and sealed passage are unadmitted.",
+      "lowerCeilingAfterWeatherRelativeMm": 2,
+      "lowerCeilingAtIndependentZMm": -18,
+      "sleeves": [
+        {
+          "atCoreY": 8012.5,
+          "wallCoreY": [
+            8012.5,
+            8152.5
+          ],
+          "boxXZ": [
+            4347.435172413793,
+            6613,
+            4481.435172413793,
+            6747
+          ],
+          "areaMm2": 17956,
+          "rings": [
+            {
+              "id": "court-north-0",
+              "outerRadiusMm": 781.6666666666666,
+              "minimumOuterCircleClearanceMm": 71.28450805739249
+            },
+            {
+              "id": "court-north-1",
+              "outerRadiusMm": 781.6666666666666,
+              "minimumOuterCircleClearanceMm": 1499.249086266877
+            }
+          ],
+          "actualSleeveAndWallContinuityAccepted": false
+        },
+        {
+          "atCoreY": 8012.5,
+          "wallCoreY": [
+            8012.5,
+            8152.5
+          ],
+          "boxXZ": [
+            4347.486666666667,
+            6773,
+            4481.486666666667,
+            6907
+          ],
+          "areaMm2": 17956,
+          "rings": [
+            {
+              "id": "court-north-0",
+              "outerRadiusMm": 781.6666666666666,
+              "minimumOuterCircleClearanceMm": 178.82809539898676
+            },
+            {
+              "id": "court-north-1",
+              "outerRadiusMm": 781.6666666666666,
+              "minimumOuterCircleClearanceMm": 1541.572778868143
+            }
+          ],
+          "actualSleeveAndWallContinuityAccepted": false
+        }
+      ],
+      "remainingCoreBetweenSleevesMm": 26,
+      "weatherFaceYmm": 7750,
+      "underLipYmm": 7550,
+      "actualFormedRigidStepAndSealedPassageAccepted": false,
+      "forces": [
+        {
+          "id": "unit-normal-pressure",
+          "forceOnReceiverKn": [
+            16.46035425547999,
+            -18.974422362496227
+          ],
+          "mastRowsZMm": [
+            6680,
+            6840
+          ],
+          "necessarySteppedEndCouplesAboutXKnm": [
+            -1.810638968102799,
+            2.4666749071245095
+          ],
+          "scope": "Retained k50 isolated unit action only. New rigid step stiffness, strength and simultaneous combinations require recomputation."
+        },
+        {
+          "id": "unit-normal-suction",
+          "forceOnReceiverKn": [
+            -16.482621654211858,
+            18.99777605123795
+          ],
+          "mastRowsZMm": [
+            6680,
+            6840
+          ],
+          "necessarySteppedEndCouplesAboutXKnm": [
+            1.8130883819633044,
+            -2.469710886660933
+          ],
+          "scope": "Retained k50 isolated unit action only. New rigid step stiffness, strength and simultaneous combinations require recomputation."
+        }
+      ]
+    },
+    "tools": {
+      "ductPlayMm": 1,
+      "pairedDuctAfterIndependentMm": 10,
+      "pairedSocketAfterIndependentMm": 22.6,
+      "releaseLiftMm": 80,
+      "protectedAnchorRenewalSequence": [
+        "Keep fixed two-head receiver, both signed anchor paths and independently developed shear key engaged; bound actual signed same-state actions.",
+        "From court surface remove only split flush recess lid; require qualified dry/open working field and isolation of active water paths, retained cap/pedestal and positive compression toe.",
+        "Measure whole head reaction/rotation, hold surviving tension anchor and toe, and demonstrate their complete force and moment balance before unloading one upper nut.",
+        "Withdraw the unloaded accessible nut/socket upwards only; embedded rod, cage, positive seat and shear key remain retained. Verify no support displacement or sign reversal; stop on any loss of contact, drain/cover conflict, or insufficient force witness.",
+        "Reinstate positively and verify both same-state anchor actions, toe and shear path before repeating on opposite anchor. This is not proof of full shaft/rod/frame replacement or rail shoe release."
+      ],
+      "localSocketEnvelopeFit": true,
+      "actualProtectiveDryAccessAccepted": false,
+      "actualSignedUnloadAccepted": false,
+      "fullSupportedRenewalProved": false
+    },
+    "unchanged": {
+      "nativeGravity": {
+        "sourceIdentity": "82760bf617e8792c176df0ed8de66854bf12ed54be6217449615d781f72682c3",
+        "seatCuts": [
+          {
+            "id": "portal-court/west",
+            "member": "portal-court",
+            "end": 0,
+            "geometry": {
+              "atXYMm": [
+                4459.375,
+                8082.5
+              ],
+              "rect": [
+                4341.25,
+                7932.5,
+                4541.25,
+                8232.5
+              ],
+              "contact": [
+                4377.5,
+                7979.6,
+                4541.25,
+                8185.4
+              ],
+              "planContactContained": true
+            },
+            "GKn": 9.263860755869732,
+            "QKn": 0,
+            "serviceGPlusQKn": 9.263860755869732,
+            "ULSKn": 12.50621202042414,
+            "terminalCutCount": 2,
+            "terminalDigest": "9d70480acfd5364140cb67ec9b5c2080f35317d65b93b5aa2f670ad74ee51bb7",
+            "completePadDemand": false,
+            "belowPadLoadPathAccepted": false,
+            "receiverResistanceAccepted": false
+          },
+          {
+            "id": "portal-court/east",
+            "member": "portal-court",
+            "end": 1,
+            "geometry": {
+              "atXYMm": [
+                7540.625,
+                8082.5
+              ],
+              "rect": [
+                7458.75,
+                7932.5,
+                7658.75,
+                8232.5
+              ],
+              "contact": [
+                7458.75,
+                7979.6,
+                7622.5,
+                8185.4
+              ],
+              "planContactContained": true
+            },
+            "GKn": 10.556431997104264,
+            "QKn": 0,
+            "serviceGPlusQKn": 10.556431997104264,
+            "ULSKn": 14.251183196090757,
+            "terminalCutCount": 2,
+            "terminalDigest": "20fc0d5c8f4c117d962a2c434c97db47e1265bd5f671cdf94a830f81a6722c43",
+            "completePadDemand": false,
+            "belowPadLoadPathAccepted": false,
+            "receiverResistanceAccepted": false
+          },
+          {
+            "id": "portal-garden/west",
+            "member": "portal-garden",
+            "end": 0,
+            "geometry": {
+              "atXYMm": [
+                4459.375,
+                11667.5
+              ],
+              "rect": [
+                4341.25,
+                11517.5,
+                4541.25,
+                11817.5
+              ],
+              "contact": [
+                4377.5,
+                11564.6,
+                4541.25,
+                11770.4
+              ],
+              "planContactContained": true
+            },
+            "GKn": 16.177952770837397,
+            "QKn": 0,
+            "serviceGPlusQKn": 16.177952770837397,
+            "ULSKn": 21.84023624063049,
+            "terminalCutCount": 2,
+            "terminalDigest": "ba0b483e5486ea15ac20b244c0b79292f3ac1a541c5bfeef8944c283f0587ca9",
+            "completePadDemand": false,
+            "belowPadLoadPathAccepted": false,
+            "receiverResistanceAccepted": false
+          },
+          {
+            "id": "portal-garden/east",
+            "member": "portal-garden",
+            "end": 1,
+            "geometry": {
+              "atXYMm": [
+                7540.625,
+                11667.5
+              ],
+              "rect": [
+                7458.75,
+                11517.5,
+                7658.75,
+                11817.5
+              ],
+              "contact": [
+                7458.75,
+                11564.6,
+                7622.5,
+                11770.4
+              ],
+              "planContactContained": true
+            },
+            "GKn": 15.73344841507557,
+            "QKn": 0,
+            "serviceGPlusQKn": 15.73344841507557,
+            "ULSKn": 21.24015536035202,
+            "terminalCutCount": 2,
+            "terminalDigest": "2be86f2085ac576fde080ba45facf1aea5a364210b16d61fea20b6f32e71b7a2",
+            "completePadDemand": false,
+            "belowPadLoadPathAccepted": false,
+            "receiverResistanceAccepted": false
+          }
+        ],
+        "p1": {
+          "id": "east-gallery-north/P1",
+          "G": {
+            "reactionsKn": [
+              4.230190099949394,
+              2.157945525050607
+            ],
+            "totalKn": 6.388135625000001,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.9673114259146238,
+            "maxMomentAtMm": 647.238559200828,
+            "maximumShearKn": 4.121915099949394,
+            "minimumSignedMomentKnm": -0.0027068749999999996
+          },
+          "Q": {
+            "reactionsKn": [
+              0.50134375,
+              0.50134375
+            ],
+            "totalKn": 1.0026875,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 0.180953759765625,
+            "maxMomentAtMm": 821.875,
+            "maximumShearKn": 0.47084375,
+            "minimumSignedMomentKnm": -0.0007625
+          },
+          "ULS": {
+            "reactionsKn": [
+              6.462772259931678,
+              3.6652420838183204
+            ],
+            "totalKn": 10.12801434375,
+            "equilibriumResidualKn": 0,
+            "momentResidualKnm": 0,
+            "maximumMomentKnm": 1.5666743323674193,
+            "maxMomentAtMm": 688.8682232769116,
+            "maximumShearKn": 6.270851009931678,
+            "minimumSignedMomentKnm": -0.0047980312500018624
+          },
+          "productResistanceAccepted": false
+        },
+        "scope": "Fresh baseline native terminal cuts G/Q and ULS only, not full pad loads. Revised joined repartition in G121 is a different gravity parcel ledger, so these cuts are retained as concurrent provenance and NOT numerically added again to normalized signed controls."
+      },
+      "matReservations": 4,
+      "retainedPinStock": "21-inward-cheeks-compact",
+      "allPriorPhysicalHoldsRetained": true
+    },
+    "conclusion": {
+      "decision": "Reject unchanged straight receiver. Move two-head trial to courtyard with lowered cap, independently developed wet-deck pedestals and rigid stepped links; no adoption while water staging, roof corner, window, shaft, cap, anchor and actual loaded pin evidence fail or remain held.",
+      "newReceiverResistance": null,
+      "actualStructuralAdequacyAccepted": false,
+      "actualPhysicalAcceptance": false,
+      "actualSimultaneousHouseLoadAccepted": false,
+      "actualPinReleaseAccepted": false
+    }
+  },
+  "receipts": [
+    {
+      "stage": "floor-and-head-plan",
+      "inputDigest": "a93dd025020d8694bce36252df0cc7d4b5404e8d60b617d9eb131480ac9a27b0",
+      "resultDigest": "2e3b7c3728b2fa1b96c207d15bd72919ec155cf433fee3e366fd131a71b93800"
+    },
+    {
+      "stage": "wet-deck-and-stage",
+      "inputDigest": "ab55f57d00ffcd17944377316310a3a5c3d077b8c2f105936f9c94e114feb7c7",
+      "resultDigest": "b5a78f32318cad0ef4a77f9fbfe2b51bedcfe839196a568b3b051667fab523c2"
+    },
+    {
+      "stage": "frame-and-roof",
+      "inputDigest": "568714da6d3034c47b7fbca98d8ba1b5239157729e951456a46d9d421d491210",
+      "resultDigest": "6a1626c16fc11042e7f8169141b584cdf71d6b685290e220536c9a16a5cba76c"
+    },
+    {
+      "stage": "accessible-head-tool",
+      "inputDigest": "e14a99f51dcb51dede3a9a00c92f69df3d98ec2b9eb302c180c52acf6f159cea",
+      "resultDigest": "73b497dc2d3c9c3fc35ece5cfa8f983c04dadf2dd7b3077737335e5ab50d651b"
+    },
+    {
+      "stage": "retained-signed-actions",
+      "inputDigest": "45775b8ce6788e23e7c5ef8d493b35d01cee9cc5b7c5e9f667331444b90e864b",
+      "resultDigest": "b6e7c626c23fe9c4b53e2904c31cb18e2565803ec5f9056974ed21fa6b9a58df"
+    },
+    {
+      "stage": "stepped-end-couples",
+      "inputDigest": "35426b53d5f9b1a0ed80535b1cc20c22b13caf482dc5b2e4216d869319958ee6",
+      "resultDigest": "960f2c88b5ad8c2f82cc10d52f78ddcb474bfc6e016bdfb2564af393e65d45f6"
+    },
+    {
+      "stage": "unrelated-native-gravity",
+      "inputDigest": "fbf1a851faed4052eac0389db095ccf25aaa70feec6414e2b33ed52c565c1781",
+      "resultDigest": "fbf1a851faed4052eac0389db095ccf25aaa70feec6414e2b33ed52c565c1781"
+    }
+  ],
+  "previousEvidence": []
+}

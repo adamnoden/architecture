@@ -1,0 +1,703 @@
+{
+  "schema": "str-court-east-two-head-access/1",
+  "sourceNativeIdentity": "8af022de665fad125844ec251bb6d8dedec8415bc422c44a4269c8b96cc16adb",
+  "candidate": {
+    "southY": 7835,
+    "northY": 9100,
+    "directNorthY": 9875,
+    "neckX": 4377.5,
+    "southNeckX": 4300,
+    "southSection": [
+      100,
+      60
+    ],
+    "northSection": [
+      60,
+      160
+    ],
+    "bottomCouplerZ": 3000,
+    "topCouplerZ": 3970,
+    "upperFrameX": 4245,
+    "upperSouthTopY": 7950,
+    "upperNorthTopY": 9100,
+    "memberSide": 50,
+    "memberWall": 5,
+    "sheetHalfWidth": 50,
+    "baseZ": -180,
+    "settingEachMm": 20,
+    "motionMm": 3,
+    "weldToeMm": 4,
+    "shoeXY": [
+      120,
+      180
+    ],
+    "shoeThicknessMm": 20,
+    "neckLowZ": 3370,
+    "neckHighZ": 3770,
+    "stemWidth": 100,
+    "toolDiameterMm": 57.4,
+    "toolLengthMm": 400,
+    "elbowClearMm": 25,
+    "upperLevels": [
+      4160,
+      5320,
+      6450,
+      6680,
+      6840
+    ],
+    "lowerLevels": [
+      -180,
+      1050,
+      2100,
+      2800
+    ],
+    "E": 210000,
+    "G": 81000,
+    "densityKgPerMm3": 0.00000785,
+    "linkThickness": 20,
+    "linkWidthY": 78,
+    "localNarrowing": true,
+    "proposedNorthSlotWidthMm": 226.25,
+    "northNeckX": 4396.25,
+    "preserveWestFloorEdge": true,
+    "rigidTransition": true,
+    "transitionPlateMm": 12
+  },
+  "inspectionChoice": {
+    "lowerStandOffMm": 100,
+    "upperStandOffMm": 80,
+    "lowerAxisZ": 2890,
+    "upperAxisAboveFfl": 265,
+    "northUpperAxisYShiftMm": 10,
+    "capSizeMm": 90,
+    "capThicknessMm": 6,
+    "capInitialDrawMm": 80,
+    "platformWidthMm": 600,
+    "workerNorthClearFromRearMm": 65.5,
+    "lowerWorkerNearEdgeFromFaceMm": 450,
+    "upperWorkerNearEdgeFromFaceMm": 420,
+    "workerBodyRadiusMm": 200,
+    "lowerStageHeightMm": 1050,
+    "standingShoulderMm": 1450,
+    "standingBodyMm": 1800,
+    "upperKneelingShoulderMm": 650,
+    "upperKneelingBodyMm": 900,
+    "reachComparisonMm": 600
+  },
+  "allowanceMm": 47,
+  "earlier": {
+    "seatBox": [
+      7925,
+      7140,
+      -1088.6470588235293,
+      7975,
+      7300,
+      -1052.0588235294117
+    ],
+    "entireCapturedRouteConservativeX": [
+      6535,
+      8025
+    ],
+    "fittedGaugeMm": 196.58823529411757,
+    "adverseThroatMm": 230,
+    "independentDirectionContactDuty": [
+      "Determine as-built rail attachment/continuity, wheel footprints, permanent weights, signed operating/renewal actions and actual displacement/contact bounds for the same state. The source 5kN allowance is not an actual measurement.",
+      "Fit pin before E body assembly; retain both positively captured ends. Remove modules and shields by existing qualified independent N/E procedure, with the standby shoe still positively locked. No underbeam worker/temporary support.",
+      "Before touching lock, verify the settled sleeve and both correct-direction cheek face contacts actually carry the entire independent rail resultant, measured on the same signed state; every part of shoe remains unloaded with positive measured residual gap throughout subsequent disturbance. No uplift magnitude assumed.",
+      "This proof is invalid if sign reverses across the open gap, if a cheek unseats or the rail closes the standby gap. Re-prove the correct contact faces, signed force/moment and displacement before release, and exclude unbounded state changes while shoe removed; no fallback catch is credited during renewal.",
+      "Reinstall and positively lock the shoe before ending protected state, verify unloaded separation and restored signed complete load path before E reentry."
+    ],
+    "actualMeasuredSettingAccepted": false,
+    "actualIndependentSupportVerified": false,
+    "actualCombinedLoadsAccepted": false,
+    "actualReleaseAuthority": false,
+    "actualRailRenewalAccepted": false,
+    "pinSelectedComparativeStockId": "21-inward-cheeks-compact",
+    "actualFullAxisGaugeMeasured": false,
+    "independentWorstAxisReserveMm": -0.10869791033731507,
+    "measuredTrialAxisReserveMm": 0.03160833349536889,
+    "signedReversalFreeTravelMm": 4,
+    "standbyGapAfterTakeupAndSlopeMm": 0.6676470588235294,
+    "residualStandbyComparisons": [
+      {
+        "name": "conditional bare rail reaction at first station, not measured release demand",
+        "loadKn": 0.12229510828418137,
+        "remainingAfterNarrowStripSensitivityMm": 0.6658894393785182
+      },
+      {
+        "name": "characteristic budget + nominal represented permanent",
+        "loadKn": 6.603776589765662,
+        "remainingAfterNarrowStripSensitivityMm": 0.5727378976352467
+      },
+      {
+        "name": "factored ULS design budget + nominal represented permanent",
+        "loadKn": 9.887320618405866,
+        "remainingAfterNarrowStripSensitivityMm": 0.525546959957857
+      }
+    ],
+    "oldSignedHostAuthorityWithdrawn": true,
+    "eastHeadIdsDistinctFromWestFrame": true,
+    "westFrameHeadIds": [
+      "P28",
+      "P29"
+    ],
+    "oldRouteUnchangedGeometryOnly": true,
+    "receiverFrameToRouteXGapAfterSettingsMm": 2007.5739062236917,
+    "simultaneousIndependentRailDutyAndActualInterfaceAccepted": false
+  },
+  "access": [
+    {
+      "id": "neck-0-low-closed-transition",
+      "permanentClosedBox": [
+        4219.518874777151,
+        7745,
+        2764.6446609406726,
+        4400.635084131445,
+        8033.877351637943,
+        3010
+      ],
+      "permanentBoxCutRequired": false,
+      "originalSocket": [
+        3840,
+        7806.3,
+        2971.3,
+        4240,
+        7863.7,
+        3028.7
+      ],
+      "originalSocketOwnBoxNominalMarginMm": -20.481125222849187,
+      "originalElbowPocketHeadroomMm": -0.6999999999998181,
+      "inspectionFace": [
+        4119.518874777151,
+        7889.438675818972,
+        2890
+      ],
+      "inspectionCap": [
+        4113.518874777151,
+        7844.438675818972,
+        2845,
+        4119.518874777151,
+        7934.438675818972,
+        2935
+      ],
+      "inspectionCapLoadPath": false,
+      "inspectionCapSweep": [
+        3986.518874777151,
+        7797.438675818972,
+        2798,
+        4119.518874777151,
+        7981.438675818972,
+        2982
+      ],
+      "fullToolPocket": [
+        3672.518874777151,
+        7788.738675818972,
+        2789.3,
+        4119.518874777151,
+        7990.138675818972,
+        2990.7
+      ],
+      "inspectionOutsideRecess": [
+        4119.518874777151,
+        7788.738675818972,
+        2789.3,
+        4219.518874777151,
+        7990.138675818972,
+        2990.7
+      ],
+      "toolPocketDiameterMm": 201.4,
+      "capPocketEdgeReserveMm": 8.700000000000003,
+      "boxFaceCapEdgeReserveMm": 28,
+      "toolHeadroomMm": 109.30000000000018,
+      "toolSteelNearest": {
+        "id": "lower-2-0-0|lower-3-0-0",
+        "marginMm": 100
+      },
+      "capSteelNearest": {
+        "id": "lower-2-0-0|lower-3-0-0",
+        "marginMm": 100
+      },
+      "roomStage": [
+        3069.518874777151,
+        7589.438675818972,
+        0,
+        3669.518874777151,
+        8189.438675818972,
+        2850
+      ],
+      "stageNearestAfterSettingsMm": 51.01887477715081,
+      "stageNearest": "protected-stair-east",
+      "toolPocketWallFurnitureNearest": {
+        "id": "loggia-west-weather",
+        "marginMm": 160.9811252228492
+      },
+      "assumedWorkerShoulder": [
+        3369.518874777151,
+        7889.438675818972,
+        2500
+      ],
+      "assumedHandle": [
+        3719.518874777151,
+        7889.438675818972,
+        2890
+      ],
+      "conditionalReachMm": 524.0229002629561,
+      "conditionalReachReserveMm": 75.97709973704389,
+      "workerBodyToolReserveMm": 56,
+      "workerBodyCeilingAfterSettingsMm": 203,
+      "formedWallDepthMm": 0,
+      "formedCoreDepthMm": 0,
+      "permanentBoxCoreOverlapXmm": 93.13508413144518,
+      "rearCorePocketClearMm": 792.3613241810281,
+      "roomwardProjectionBeyondGroundFinishMm": 160.9811252228492,
+      "grossInspectionComparisonPass": true,
+      "loadTransferringJointReleaseAllowed": false,
+      "actualWorkerPlatformFixtureAccepted": false,
+      "actualDryFireThermalSealAccepted": false
+    },
+    {
+      "id": "neck-0-up-closed-transition",
+      "permanentClosedBox": [
+        4159.644660940673,
+        7745,
+        3960,
+        4360,
+        8029.165822930295,
+        4195.355339059327
+      ],
+      "permanentBoxCutRequired": false,
+      "originalSocket": [
+        3840,
+        7806.3,
+        3941.3,
+        4240,
+        7863.7,
+        3998.7
+      ],
+      "originalSocketOwnBoxNominalMarginMm": -38.69999999999982,
+      "originalElbowPocketHeadroomMm": 69.30000000000018,
+      "inspectionFace": [
+        4079.644660940673,
+        7887.082911465148,
+        4065
+      ],
+      "inspectionCap": [
+        4073.644660940673,
+        7842.082911465148,
+        4020,
+        4079.644660940673,
+        7932.082911465148,
+        4110
+      ],
+      "inspectionCapLoadPath": false,
+      "inspectionCapSweep": [
+        3946.644660940673,
+        7795.082911465148,
+        3973,
+        4079.644660940673,
+        7979.082911465148,
+        4157
+      ],
+      "fullToolPocket": [
+        3632.644660940673,
+        7786.382911465148,
+        3964.3,
+        4079.644660940673,
+        7987.782911465148,
+        4165.7
+      ],
+      "inspectionOutsideRecess": [
+        4079.644660940673,
+        7786.382911465148,
+        3964.3,
+        4159.644660940673,
+        7987.782911465148,
+        4165.7
+      ],
+      "toolPocketDiameterMm": 201.4,
+      "capPocketEdgeReserveMm": 8.700000000000003,
+      "boxFaceCapEdgeReserveMm": 13,
+      "toolHeadroomMm": 164.30000000000018,
+      "toolSteelNearest": {
+        "id": "upper-0-0-0|upper-1-0-0",
+        "marginMm": 80
+      },
+      "capSteelNearest": {
+        "id": "upper-0-0-0|upper-1-0-0",
+        "marginMm": 80
+      },
+      "roomStage": [
+        3059.644660940673,
+        7587.082911465148,
+        3800,
+        3659.644660940673,
+        8187.082911465148,
+        4700
+      ],
+      "stageNearestAfterSettingsMm": 521.4170885348522,
+      "stageNearest": "rear-west",
+      "toolPocketWallFurnitureNearest": {
+        "id": "rear-west-return",
+        "marginMm": 200.85533905932698
+      },
+      "assumedWorkerShoulder": [
+        3359.644660940673,
+        7887.082911465148,
+        4450
+      ],
+      "assumedHandle": [
+        3679.644660940673,
+        7887.082911465148,
+        4065
+      ],
+      "conditionalReachMm": 500.6246098625196,
+      "conditionalReachReserveMm": 99.3753901374804,
+      "workerBodyToolReserveMm": 26,
+      "workerBodyCeilingAfterSettingsMm": 1803,
+      "formedWallDepthMm": 0,
+      "formedCoreDepthMm": 0,
+      "permanentBoxCoreOverlapXmm": 0,
+      "rearCorePocketClearMm": null,
+      "roomwardProjectionBeyondGroundFinishMm": null,
+      "grossInspectionComparisonPass": true,
+      "loadTransferringJointReleaseAllowed": false,
+      "actualWorkerPlatformFixtureAccepted": false,
+      "actualDryFireThermalSealAccepted": false
+    },
+    {
+      "id": "neck-2-low-closed-transition",
+      "permanentClosedBox": [
+        4299.309884422015,
+        8963.386799305452,
+        2764.6446609406726,
+        4480.426093776308,
+        9190,
+        3010
+      ],
+      "permanentBoxCutRequired": false,
+      "originalSocket": [
+        3936.25,
+        9071.3,
+        2971.3,
+        4336.25,
+        9128.7,
+        3028.7
+      ],
+      "originalSocketOwnBoxNominalMarginMm": -36.940115577985125,
+      "originalElbowPocketHeadroomMm": -0.6999999999998181,
+      "inspectionFace": [
+        4199.309884422015,
+        9076.693399652726,
+        2890
+      ],
+      "inspectionCap": [
+        4193.309884422015,
+        9031.693399652726,
+        2845,
+        4199.309884422015,
+        9121.693399652726,
+        2935
+      ],
+      "inspectionCapLoadPath": false,
+      "inspectionCapSweep": [
+        4066.309884422015,
+        8984.693399652726,
+        2798,
+        4199.309884422015,
+        9168.693399652726,
+        2982
+      ],
+      "fullToolPocket": [
+        3752.309884422015,
+        8975.993399652725,
+        2789.3,
+        4199.309884422015,
+        9177.393399652727,
+        2990.7
+      ],
+      "inspectionOutsideRecess": [
+        4199.309884422015,
+        8975.993399652725,
+        2789.3,
+        4299.309884422015,
+        9177.393399652727,
+        2990.7
+      ],
+      "toolPocketDiameterMm": 201.4,
+      "capPocketEdgeReserveMm": 8.700000000000003,
+      "boxFaceCapEdgeReserveMm": 21.30660034727407,
+      "toolHeadroomMm": 109.30000000000018,
+      "toolSteelNearest": {
+        "id": "lower-3-0-1|neck-2-low-offset-0",
+        "marginMm": 65.30726079538817
+      },
+      "capSteelNearest": {
+        "id": "lower-3-0-1|neck-2-low-offset-0",
+        "marginMm": 65.30726079538817
+      },
+      "roomStage": [
+        3149.309884422015,
+        9015,
+        0,
+        3749.309884422015,
+        9615,
+        2850
+      ],
+      "stageNearestAfterSettingsMm": 18.5,
+      "stageNearest": "rear-west",
+      "toolPocketWallFurnitureNearest": {
+        "id": "rear-west",
+        "marginMm": 26.493399652725202
+      },
+      "assumedWorkerShoulder": [
+        3449.309884422015,
+        9315,
+        2500
+      ],
+      "assumedHandle": [
+        3799.309884422015,
+        9076.693399652726,
+        2890
+      ],
+      "conditionalReachMm": 575.6648641085153,
+      "conditionalReachReserveMm": 24.335135891484697,
+      "workerBodyToolReserveMm": 56,
+      "workerBodyCeilingAfterSettingsMm": 203,
+      "formedWallDepthMm": 18.809884422014875,
+      "formedCoreDepthMm": 0,
+      "permanentBoxCoreOverlapXmm": 140,
+      "rearCorePocketClearMm": 53.4933996527252,
+      "roomwardProjectionBeyondGroundFinishMm": 81.19011557798513,
+      "grossInspectionComparisonPass": true,
+      "loadTransferringJointReleaseAllowed": false,
+      "actualWorkerPlatformFixtureAccepted": false,
+      "actualDryFireThermalSealAccepted": false
+    },
+    {
+      "id": "neck-2-up-closed-transition",
+      "permanentClosedBox": [
+        4159.644660940673,
+        8914.644660940672,
+        3960,
+        4456.25,
+        9190,
+        4195.355339059327
+      ],
+      "permanentBoxCutRequired": false,
+      "originalSocket": [
+        3936.25,
+        9071.3,
+        3941.3,
+        4336.25,
+        9128.7,
+        3998.7
+      ],
+      "originalSocketOwnBoxNominalMarginMm": -38.69999999999982,
+      "originalElbowPocketHeadroomMm": 69.30000000000018,
+      "inspectionFace": [
+        4079.644660940673,
+        9062.322330470335,
+        4065
+      ],
+      "inspectionCap": [
+        4073.644660940673,
+        9017.322330470335,
+        4020,
+        4079.644660940673,
+        9107.322330470335,
+        4110
+      ],
+      "inspectionCapLoadPath": false,
+      "inspectionCapSweep": [
+        3946.644660940673,
+        8970.322330470335,
+        3973,
+        4079.644660940673,
+        9154.322330470335,
+        4157
+      ],
+      "fullToolPocket": [
+        3632.644660940673,
+        8961.622330470334,
+        3964.3,
+        4079.644660940673,
+        9163.022330470336,
+        4165.7
+      ],
+      "inspectionOutsideRecess": [
+        4079.644660940673,
+        8961.622330470334,
+        3964.3,
+        4159.644660940673,
+        9163.022330470336,
+        4165.7
+      ],
+      "toolPocketDiameterMm": 201.4,
+      "capPocketEdgeReserveMm": 8.700000000000003,
+      "boxFaceCapEdgeReserveMm": 13,
+      "toolHeadroomMm": 164.30000000000018,
+      "toolSteelNearest": {
+        "id": "upper-0-0-2|upper-1-0-2",
+        "marginMm": 80
+      },
+      "capSteelNearest": {
+        "id": "upper-0-0-2|upper-1-0-2",
+        "marginMm": 80
+      },
+      "roomStage": [
+        3059.644660940673,
+        9015,
+        3800,
+        3659.644660940673,
+        9615,
+        4700
+      ],
+      "stageNearestAfterSettingsMm": 13.14466094067302,
+      "stageNearest": "rear-wet-east",
+      "toolPocketWallFurnitureNearest": {
+        "id": "rear-west",
+        "marginMm": 12.122330470334418
+      },
+      "assumedWorkerShoulder": [
+        3359.644660940673,
+        9315,
+        4450
+      ],
+      "assumedHandle": [
+        3679.644660940673,
+        9062.322330470335,
+        4065
+      ],
+      "conditionalReachMm": 560.7771435061727,
+      "conditionalReachReserveMm": 39.222856493827294,
+      "workerBodyToolReserveMm": 26,
+      "workerBodyCeilingAfterSettingsMm": 1803,
+      "formedWallDepthMm": 0,
+      "formedCoreDepthMm": 0,
+      "permanentBoxCoreOverlapXmm": 0,
+      "rearCorePocketClearMm": null,
+      "roomwardProjectionBeyondGroundFinishMm": null,
+      "grossInspectionComparisonPass": true,
+      "loadTransferringJointReleaseAllowed": false,
+      "actualWorkerPlatformFixtureAccepted": false,
+      "actualDryFireThermalSealAccepted": false
+    }
+  ],
+  "wallIntersections": [
+    {
+      "id": "ground weather",
+      "box": [
+        4307.5,
+        7750,
+        0,
+        4447.5,
+        12000,
+        3100
+      ],
+      "nominalStockBoxIntersections": 70,
+      "adverseStockBoxIntersections": 72,
+      "actualWallGravityAndDiaphragmSubstitutionAccepted": false
+    },
+    {
+      "id": "ground rear-west",
+      "box": [
+        0,
+        8782.5,
+        0,
+        4377.5,
+        8922.5,
+        3100
+      ],
+      "nominalStockBoxIntersections": 22,
+      "adverseStockBoxIntersections": 31,
+      "actualWallGravityAndDiaphragmSubstitutionAccepted": false
+    },
+    {
+      "id": "upper rear-west",
+      "box": [
+        2902.5,
+        8782.5,
+        3800,
+        4377.5,
+        8922.5,
+        6550
+      ],
+      "nominalStockBoxIntersections": 18,
+      "adverseStockBoxIntersections": 18,
+      "actualWallGravityAndDiaphragmSubstitutionAccepted": false
+    },
+    {
+      "id": "upper rear-west-return",
+      "box": [
+        4307.5,
+        8012.5,
+        3800,
+        4447.5,
+        8852.5,
+        6550
+      ],
+      "nominalStockBoxIntersections": 29,
+      "adverseStockBoxIntersections": 34,
+      "actualWallGravityAndDiaphragmSubstitutionAccepted": false
+    }
+  ],
+  "ledge": {
+    "ribBox": [
+      4540,
+      8867.5,
+      -180,
+      4640,
+      9400.4,
+      3470
+    ],
+    "nearestSteel": {
+      "id": "lower-2-1-2|lower-3-1-2",
+      "marginMm": 59.573906223691665
+    },
+    "steelGapAfterSettingMm": 12.573906223691665,
+    "glassX": [
+      4447.5,
+      4647.5
+    ],
+    "remainingGlassEachSideMm": [
+      92.5,
+      7.5
+    ],
+    "existingDpcX": [
+      4270,
+      4485
+    ],
+    "gapToOldDpcMm": 55,
+    "rwtNormalCarrierWestX": 4825,
+    "normalCarrierGapAfterSettingMm": 138,
+    "continuousPositiveLedgeToGirderAccepted": false,
+    "thermalDpcAndWeatherRestorationAccepted": false
+  },
+  "receipts": {
+    "access": "88ea2205036d78ac189f97d1a4c363d4afe5a10dd22e022449d5cf955facd397",
+    "railGeometry": "0f7c79b6982bd93be92661983816ec876a965a2e2207aaccae2e086fb2be03ac",
+    "independentRailDuty": "a575c0846590c1739729e53416f33cd9462f14fedb26500554a3c96fad65ef84",
+    "unrelated": {
+      "stage": "unrelated-source-unit",
+      "method": "str-court-east-joined-base/1",
+      "settingsDigest": "117254096844e514ebf9763c4aa30290b33be03a081291ec34aff10505ad3ce9",
+      "resultDigest": "3778030a70a188abf85c4e2aabe55835e5a950b680b7af5ebbdcaf40b3acc874",
+      "evidence": "comparison-only"
+    },
+    "conditionalRelease": null
+  },
+  "previousEvidence": [],
+  "sequence": [
+    "Retain both welded structural stem/closed boxes permanently. Inspect their exposed exterior faces only; no load transfer through a removable cover.",
+    "Renew separate east rail seat only, using existing captured withdrawal corridor outside the west receiver footprint. No new worker under beam or temporary support.",
+    "Before seat lock is touched, verify independent captured bearing and both signed same-state actions, measured force/displacement and positive unloaded seat gap for the complete operation.",
+    "If either face unseats or standby gap closes, stop with shoe locked. No fallback bearing, no carrier release. Inspect caps can open without moving any load-carrying part."
+  ],
+  "allInspectionComparisonsPass": true,
+  "existingEastFittedPathSpatiallySeparate": true,
+  "physicalRenewalAccepted": false,
+  "independentRailSupportVerified": false,
+  "structuralJointResistanceAccepted": false,
+  "siteResistanceAccepted": false,
+  "decision": "Retain the force path, not a detachable closed-box coupler. The separate east rail seat is geometrically remote; measured same-state independent rail support is absent. Local dry nonstructural inspection geometry is not structural splice or rail-release approval."
+}
