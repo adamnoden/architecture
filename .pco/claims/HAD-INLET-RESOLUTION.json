@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 114,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "ad047745-3a5c-476b-b2f6-06e33a3fb99e",
   "holder": {
     "kind": "codex",
     "label": "had-direct-exterior-maintenance-20261226"
   },
   "claimedAt": "2026-12-26T21:08:43.813Z",
-  "heartbeatAt": "2026-12-26T21:31:26.969Z",
-  "expiresAt": "2026-12-26T23:31:26.969Z",
+  "heartbeatAt": "2026-12-26T21:31:45.964Z",
+  "expiresAt": "2026-12-26T21:31:45.964Z",
   "branch": "work/had-direct-exterior-maintenance-20261226",
   "note": "Owner-directed G113 successor: bounded direct exterior wet maintenance, shifted dry host and independent receiver. No IAS/shared design amendments, protected run or adoption.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "fe203b0b1ff55080989fa317e953707a4ff63889 tree 8f86ad74402846a50b3170253231128563f2c2c6; exact remote readback; 26 G114 +21 G113 +16 native tests, typecheck, exact PNG blind review; #1477 comment 8103747471; #1614 comment 8103747705",
     "next": "Wick review exact held comparison; separate real riser/whole rack territory, exterior continuous approach and independent supported receiver/escape; preserve cold and four duties. Dry preserve conditional south125 and compare independent renewable end-station territory.",
     "blocker": "Rack/riser overlap 147000mm2, raw contradiction 209.5mm; initial release 5.974 vs15; exterior actor/receiver -470, portal side band -280, both approaches blocked; dry simultaneous receiving/transfer fails and independent station -709. No site/fitting/ratings, adoption or protected merge."
-  }
+  },
+  "releasedAt": "2026-12-26T21:31:45.964Z",
+  "releaseReason": "handoff"
 }
