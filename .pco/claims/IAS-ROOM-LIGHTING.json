@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T04:03:58.000Z",
-  "heartbeatAt": "2026-12-26T04:19:49.000Z",
-  "expiresAt": "2026-12-26T08:19:49.000Z",
+  "heartbeatAt": "2026-12-26T05:07:11.000Z",
+  "expiresAt": "2026-12-26T09:07:11.000Z",
   "branch": "work/ias-room-lighting-g42-20261226",
   "note": "Sole coordinated IAS source qualification with CCR/HAD/RWT review. Ten implementation additions and actual producer replay. Physical and whole-route adoption held.",
   "predecessor": {
@@ -36,7 +36,7 @@
   "pr": 1885,
   "checkpoint": {
     "evidence": "PR #1885 dc9f88d155cfcdbe0972ecfeecc72d1656fdf551 tree 924cb983d02b872ceb4d775b5085470b3a57fca1. 8 current docs requalified, 40 adverse refusals, six real HAD/RWT bundles and 15 retained products unchanged. See PR for evidence.",
-    "next": "Require independent coordinated review, all exact protected checks, live merge-check and expected-head readback then handoff.",
+    "next": "Wick PASS 8084539682, full RWT comparison PASS 8084842180. Await exact health and remaining gates, live merge-check and expected-head readback then handoff.",
     "blocker": "Physical route rejected and fitted access, support and independent isolation unproved."
   }
 }
