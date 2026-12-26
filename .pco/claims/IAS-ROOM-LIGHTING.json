@@ -9,8 +9,8 @@
     "label": "giga-ias-dry-niche-20261226"
   },
   "claimedAt": "2026-12-26T16:04:12.698Z",
-  "heartbeatAt": "2026-12-26T16:04:12.698Z",
-  "expiresAt": "2026-12-26T16:49:12.698Z",
+  "heartbeatAt": "2026-12-26T16:33:33.207Z",
+  "expiresAt": "2026-12-26T17:18:33.207Z",
   "branch": "work/giga-ias-dry-niche-20261226",
   "note": "Owner-directed dry service niche alternative; preserve stair, prior binding and protected gate",
   "predecessor": {
@@ -34,5 +34,10 @@
       "next": "Fresh ordinary owner to qualify actual fitted tool, retention, cradle, support, independent isolation and global escape with HAD and STR before physical adoption.",
       "blocker": "X1150 +50/+239 fails -88.396597 mm. +180/+239 unadopted. Diameter 14 mouth insufficient. No physical closure."
     }
+  },
+  "checkpoint": {
+    "evidence": "Actual native source debc28a0; +125 edit 082f0a26; receipt b520c90f10d3a86953ee2b64c8df88d3790750b356524d22b6c3f512e9c945ef independently regenerated. 15 initial native tests passed; revised dry cut 185 mm refusal and exact final regression in progress.",
+    "next": "Finalize exact source and drawing checks, coordinate private candidate review with Wick/CCR before PR or protected run.",
+    "blocker": "Actual upstream dry continuous renewal/isolating device and fitted closure/terminal/support remain held; low crossing refused."
   }
 }
