@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-CI-SHADOW-V2",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "62d33f54-58aa-4ba1-8280-7552877dc099",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-26T09:00:55.898Z",
+  "heartbeatAt": "2026-12-26T09:00:55.898Z",
+  "expiresAt": "2026-12-26T13:00:55.898Z",
+  "checkpoint": {
+    "evidence": "Issue #1887 records named authorization before CAS. No live claims and both dependencies complete.",
+    "next": "Register one planned manual node and three generated projections. Verify exact checks and live preflight then release as handoff."
+  },
+  "branch": "work/pco-ci-shadow-v2-registry-g1-20261226",
+  "note": "#1887 owner-directed exceptional registry only, absent from main 53d7ddd6. Temporary fail-closed dispatch acknowledged. No implementation or trial."
+}
