@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-26T02:13:54.000Z",
-  "heartbeatAt": "2026-12-26T03:19:11.000Z",
-  "expiresAt": "2026-12-26T07:19:11.000Z",
+  "heartbeatAt": "2026-12-26T04:01:17.000Z",
+  "expiresAt": "2026-12-26T07:01:17.000Z",
   "branch": "work/had-inlet-wet-terminal-g107-20261226",
   "note": "Explicit HAD recovery from released G106. Verify all 31 detached pavilion and wet-terminal evidence files. Retain physical holds.",
   "predecessor": {
@@ -35,7 +35,8 @@
   },
   "pr": 1884,
   "checkpoint": {
-    "evidence": "PR #1884 exact 636d21be, independent scope PASS and companion 51883352509 green. Five green in 51883352527, full health running. No physical closure.",
-    "next": "All protected checks, independent review, immediate fresh canonical preflight and expected-head merge, then handoff only. Retain physical holds."
+    "evidence": "PR #1884 merged 9193e906da54bd17dd736d48f4c93f933dd194fd with all ten checks green. 31 diagnostic files, 100 pins, 192 HAD tests and 38 focused. See project/had/wet-terminal-result.md.",
+    "next": "Fresh lease from actual main. Prove installed cutover, dry north access, supported renewal, independent receiving and pressure before any physical closure. Do not replay historical branches.",
+    "blocker": "Cold clash 94.040 mm, north stance deficit at least 45.822 mm, gallery setting contact, real fittings/supports/seals/capture/site and supply unproved."
   }
 }
