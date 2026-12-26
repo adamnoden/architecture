@@ -1,5 +1,5 @@
 import {readLowerMasonrySettings} from './structural-lower-masonry-settings.js'
-import {readCurrentFiniteJointSettings,runCurrentFiniteJointComparison,currentFiniteJointPaths} from './structural-current-finite-joint.js'
+import {readCurrentFiniteJointSettings,runCurrentFiniteJointComparison,currentFiniteJointNativeCommand,currentFiniteJointPaths} from './structural-current-finite-joint.js'
 import {runLowerMasonryComparison,lowerMasonryPaths} from './structural-lower-masonry.js'
 import {readWetBeamEndDevelopmentControls,readWetBeamEndDevelopmentDefaults,runWetBeamEndDevelopment,wetBeamEndDevelopmentPaths} from './structural-wet-beam-end.js'
 import {readFiniteFloorContourSettings,runFiniteFloorContourComponent} from './structural-finite-floor-contour.js'
@@ -15,9 +15,10 @@ import type { CurrentDesignResolution } from './resolve.js'
 import type { savedUpperRoofBearingCase } from './structural-upper-bearing.js'
 import { readFloorSectionCuts, recoverFloorSectionCuts, type FloorBendingField } from './structural-floor-cuts.js'
 import { recoverFloorTransverseShear, recoverFloorTransverseCuts } from './structural-floor-transverse.js'
-import { floorInterfaceConsumerPaths, runFloorCornerInterfaceRecovery } from './structural-floor-interface-adapter.js'
+import { floorInterfaceConsumerPaths, floorCornerManifestNativeCommand, runFloorCornerInterfaceRecovery } from './structural-floor-interface-adapter.js'
 import { readWetSupportCageDefaults, runWetSupportCageComparison, validateWetSupportCageChoices, wetSupportCageConsumerPaths, type WetSupportCageChoices } from './structural-wet-support-cage.js'
 import { fourLJointConsumerPaths, runFloorNativeWithFourLJointCapability } from './structural-four-l-joint-adapter.js'
+import {executeFloorNative,floorNativeBatchWorkers,startFloorNativeBatch,type FloorNativeCommand} from './structural-floor-native-batch.js'
 
 const root = new URL('../../../', import.meta.url)
 const methodPath = 'project/str/studies/floor_section_model.py'
@@ -152,10 +153,24 @@ export function runFloorSectionCase(resolved: CurrentDesignResolution, input: un
   const cageChoices = input.cageComparison === null ? null : validateWetSupportCageChoices(input.cageComparison)
   if (cageChoices && !record(input.comparison.wetSupport)) throw new Error('An explicit actual wet support is required before selecting its cage comparison')
   if (endControls && !cageChoices) throw new Error('An explicit actual wet cage comparison is required before its local end development')
-  const jointExecution = runFloorNativeWithFourLJointCapability(input.comparison, input.caseId, () => JSON.parse(execFileSync('python3', ['-B', fileURLToPath(new URL(methodPath, root))], {
-    input: JSON.stringify({ case: input.comparison, name: input.caseId }), encoding: 'utf8', maxBuffer: 128 * 1024 * 1024,
-    env: { ...process.env, OPENBLAS_NUM_THREADS: '1', OMP_NUM_THREADS: '1' },
-  })))
+  const source={planDigest:current.planDigest,bindingDigest:current.bindingDigest,caseDigest:sha256SemanticFingerprint(input)}
+  const ordinaryCommand:FloorNativeCommand={file:'python3',args:['-B',fileURLToPath(new URL(methodPath,root))],
+    input:JSON.stringify({case:input.comparison,name:input.caseId}),maxBuffer:128*1024*1024}
+  let batch:ReturnType<typeof startFloorNativeBatch>
+  // Only the previously measured ordinary branch may batch. An admitted
+  // Four-L observer, deferred/absent comparison, or unavailable headroom keeps
+  // its original execution path. The manifest is independently rebuilt; its
+  // launched request must exactly match the later actual native return.
+  try {
+  const jointExecution=runFloorNativeWithFourLJointCapability(input.comparison,input.caseId,()=>{
+    const workers=floorNativeBatchWorkers()
+    if(workers!==undefined){
+      const finiteCommand=currentFiniteJointNativeCommand(input.comparison,input.finiteJointComparison,source,input.caseId as string)
+      if(finiteCommand)batch=startFloorNativeBatch({ordinary:ordinaryCommand,finite:finiteCommand,
+        manifest:floorCornerManifestNativeCommand(input.comparison,input.caseId as string)},current.inputs,workers)
+    }
+    return JSON.parse((batch?.run('ordinary')??executeFloorNative)(ordinaryCommand))
+  })
   const output = jointExecution.nativeResult as NativeResult
   const vertical = output.nativeVertical, section = output.floorSection
   const grid = JSON.parse(readFileSync(new URL('project/str/studies/current-house-grid.json', root), 'utf8')) as { heads: { id: string }[] }
@@ -226,9 +241,10 @@ export function runFloorSectionCase(resolved: CurrentDesignResolution, input: un
   const wetPostHeadFan = wet ? runWetPostHeadFan(output,cageComparison) : null
   const wetBeamEndDevelopment = runWetBeamEndDevelopment(output,cageComparison,endControls)
   const lowerMasonryComparison=runLowerMasonryComparison(input.comparison,input.lowerMasonryComparison,{planDigest:current.planDigest,bindingDigest:current.bindingDigest,caseDigest:sha256SemanticFingerprint(input)},input.caseId)
-  const finiteJointComparison=runCurrentFiniteJointComparison(input.comparison,input.finiteJointComparison,{planDigest:current.planDigest,bindingDigest:current.bindingDigest,caseDigest:sha256SemanticFingerprint(input)},input.caseId)
+  const finiteJointComparison=runCurrentFiniteJointComparison(input.comparison,input.finiteJointComparison,source,input.caseId,batch?.run('finite'))
   const plateTransverseShear = recoverFloorTransverseShear(vertical)
-  const cornerInterfaces = runFloorCornerInterfaceRecovery(output)
+  const cornerInterfaces = runFloorCornerInterfaceRecovery(output,batch?.run('manifest'))
+  batch?.complete()
   const servicePenetrations = { ...inspectFloorServiceRoutes(services.PV.DCRequiredRoutes,
     vertical.plate.cellsXYMm as number[][], 3170, section.topZMm, additionalSolids),
     sourcePath: 'project/mat/studies/whole-house-service-baseline.json', sourceObject: 'PV.DCRequiredRoutes' }
@@ -250,4 +266,5 @@ export function runFloorSectionCase(resolved: CurrentDesignResolution, input: un
     servicePenetrations, diagnostics: [...(output.diagnostics as unknown[]), ...(wetBearingContact?.diagnostics ?? []), ...(wetBeamEndDevelopment?.diagnostics ?? []), ...(lowerMasonryComparison?.diagnostics ?? []), ...(finiteJointComparison?.diagnostics ?? []), ...jointExecution.jointDemands.diagnostics], evidence: { state: 'unselected-actual-section-replacement' as const,
       candidateAccepted: false as const, completeHouseProof: false as const, installedAcceptance: false as const,
       scope: 'Actual plate and membrane reassembly, work maps, upper body starts, self-weight and recovery at the authored thickness. Finish, FFL, stairs, services, aerodynamic tributaries, local stress convergence, reinforcement and joints remain unqualified.' } }
+  }finally{batch?.close()}
 }
