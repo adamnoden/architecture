@@ -37,7 +37,7 @@ export const ccrNodes = defineNodes([
     id: 'CCR-HAD-ADE-PLANT-PROJECTION', owners: ['CCR', 'HAD', 'ADE'],
     title: 'Correlate a separately authored Plant-only native comparison with one private mixed nominal draft',
     dependencies: ['ADE-MIXED-NOMINAL-DRAFT', 'CCR-PLANT-PAVILION-EDIT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'After mixed nominal completion, assign CCR with HAD and ADE under its own normal lease. Independently reconstruct one Plant-only case, bind current complete mixed ticket and distinct case/result, strict fresh signed four-role native/browser parity; withdraw on any edit or restore. No mixed technical, fitted, physical, site or public admission.' },
     closeoutEvidence: ['project/ade/private-projected-plant-result.md']
   },
