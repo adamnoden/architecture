@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T07:11:17.084Z",
-  "heartbeatAt": "2026-12-27T07:11:17.084Z",
-  "expiresAt": "2026-12-27T11:11:17.084Z",
+  "heartbeatAt": "2026-12-27T07:14:01.000Z",
+  "expiresAt": "2026-12-27T11:14:01.000Z",
   "checkpoint": {
-    "evidence": "Issue #1903 records decision before CAS, prerequisites complete and dispatcher safe.",
-    "next": "Register one manual node, verify protections and exact-head preflight, release for handoff."
+    "evidence": "PR #1904 head 618f6232c116924737923ce6a84b7a82f4151a42. Exact registration only, deterministic graph, all 190 project controls passed.",
+    "next": "Review, protected validation, live preflight, expected-head merge, handoff and dispatcher readback."
   },
   "branch": "work/pco-lighting-registry-g1-20261227",
-  "note": "#1903 exceptional absent-node registry only on 745134f4. Temporary fail-closed dispatch acknowledged. No implementation."
+  "note": "#1903 exceptional absent-node registry only on 745134f4. Temporary fail-closed dispatch acknowledged. No implementation.",
+  "pr": 1904
 }
