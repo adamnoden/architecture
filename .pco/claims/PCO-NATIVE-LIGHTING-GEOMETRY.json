@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T10:13:38.000Z",
-  "heartbeatAt": "2026-12-27T12:26:55.000Z",
-  "expiresAt": "2026-12-27T16:26:55.000Z",
+  "heartbeatAt": "2026-12-27T12:38:57.000Z",
+  "expiresAt": "2026-12-27T16:38:57.000Z",
   "branch": "work/pco-lighting-geometry-g2-20261227",
   "note": "Private G2 lighting qualification, first prove genuine current target gain and exact cold parity. No fixture changes or promotion.",
   "predecessor": {
@@ -34,7 +34,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "A/B timing and ten-state parity independently verified. Full eight-document guard passed. 19 Study commands and 57 native streams identical on this host. Six HAD/RWT bundles reproduced all 15 outputs. STR 51/51.",
-    "next": "Finish Study drawings, Print, signed ADE cold replay, fresh protected validation and independent exact review"
-  }
+    "evidence": "PR #1905 submitted 586759dfc0cf4847c1634a4fa6ddd59aa96f9016, local controls and paired proofs passed. Raw private evidence supplied for independent exact review.",
+    "next": "All required checks, exact independent review and immediate canonical merge preflight"
+  },
+  "pr": 1905
 }
