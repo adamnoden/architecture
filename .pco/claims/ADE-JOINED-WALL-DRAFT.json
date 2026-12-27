@@ -1,23 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "ADE-JOINED-WALL-DRAFT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "933115da-847f-4f98-8681-1c8fc6bf4bce",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "7a71d6ac-22ec-4614-9e4d-707e9caff9a5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-27T00:36:37.718Z",
-  "heartbeatAt": "2026-12-27T02:01:01.000Z",
-  "expiresAt": "2026-12-27T02:01:01.000Z",
-  "checkpoint": {
-    "evidence": "Registry-only #1899, 59221a30, 190 controls, typecheck, validator and projections pass.",
-    "next": "Require independent review, protected success, immediate preflight and exact merge readback, then handoff. Successors stay blocked."
+  "claimedAt": "2026-12-27T02:03:56.000Z",
+  "heartbeatAt": "2026-12-27T02:03:56.000Z",
+  "expiresAt": "2026-12-27T06:03:56.000Z",
+  "branch": "work/ade-joined-wall-draft-g2-20261227",
+  "note": "Private Study-Cloak joined draft, source compatibility, native and browser history only. No mixed or public admission.",
+  "predecessor": {
+    "leaseId": "933115da-847f-4f98-8681-1c8fc6bf4bce",
+    "generation": 1,
+    "branch": "work/ade-joined-wall-draft-registry-g1-20261227",
+    "pr": 1899,
+    "checkpoint": {
+      "evidence": "Registry-only #1899, 59221a30, 190 controls, typecheck, validator and projections pass.",
+      "next": "Require independent review, protected success, immediate preflight and exact merge readback, then handoff. Successors stay blocked."
+    }
   },
-  "branch": "work/ade-joined-wall-draft-registry-g1-20261227",
-  "note": "#1898 exceptional registry only, absent from 63bb9d15. Temporary fail-closed dispatch acknowledged. No feature or downstream claims.",
-  "pr": 1899,
-  "releasedAt": "2026-12-27T02:01:01.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "933115da-847f-4f98-8681-1c8fc6bf4bce",
+    "generation": 1,
+    "branch": "work/ade-joined-wall-draft-registry-g1-20261227",
+    "pr": 1899,
+    "checkpoint": {
+      "evidence": "Registry-only #1899, 59221a30, 190 controls, typecheck, validator and projections pass.",
+      "next": "Require independent review, protected success, immediate preflight and exact merge readback, then handoff. Successors stay blocked."
+    }
+  }
 }
