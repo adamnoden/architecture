@@ -74,8 +74,9 @@ export function general(c:Development){
  reformat(sh,'01','Ground and first floor · shifted partitions',{'note4':'194 comparison walls; side jambs 53; principal raw door 975.','note3':'North corridor; 25 raw upper axes retained.','f-title':'FIRST / DEVELOPMENT LAYOUT','f-stair':'Stair aperture','f-stair2':'Support held'})
  for(const t of sh.scene.primitives)if(t.kind==='text'){
   if(t.id==='g-room9'||t.id==='g-room12'||t.id==='g-room13')t.x+=8
-  if(t.id==='f-entry-void'||t.id==='f-entry-void2')t.x+=7
-  if(t.id==='f-stair'||t.id==='f-stair2'){t.x+=25;t.y-=3}
+  if(t.id==='f-entry-void'){t.value='Entrance';t.x+=4}
+  if(t.id==='f-entry-void2'){t.value='void held';t.x+=4}
+  if(t.id==='f-stair'||t.id==='f-stair2')t.value=''
  }
  const p:Project=(x,y)=>({x:240+x/100,y:180-y/100})
  stairArrival(sh,c,p,'upper')
@@ -130,7 +131,7 @@ function matSheet(c:Development){
  const m=c.data.coordinationDevelopment.matRoof.mat
  for(const [i,r] of m.routes.entries()){
   linePath(sh,planP,'route'+i,r.path,i%2===0?'provisional':'overhead')
-  const q=r.path[0],a=planP(q[0],q[1]);sh.text('route-label'+i,a.x+3,a.y-4-i%2*3,'R'+(i+1),'note')
+  const q=r.path[0],a=planP(q[0],q[1]);sh.text('route-label'+i,a.x+(i===3?-7:3),a.y+(i===6?7:-4-i%2*3),'R'+(i+1),'note')
  }
  const all=m.fullDutyBoundaries
  for(const [i,k]of all.entries()){
@@ -189,7 +190,7 @@ function rcSheet(c:Development){
  nativePlan(sh,c)
  const rectXY=(b:readonly number[])=>[b[0],b[1],b[2]-b[0],b[3]-b[1]]
  sh.rect('transverse',planP,rectXY(t.footprint),'none','provisional','profile')
- const spanA=planP(4377.5,t.axisY),spanB=planP(7622.5,t.axisY);sh.line('transverse-axis',spanA,spanB,'cut','overhead');sh.line('transverse-leader',planP(6000,t.axisY),{x:128,y:77},'secondary');sh.text('transverse-label',128,75,'Y9205 / 3245 span','note','middle')
+ const spanA=planP(4377.5,t.axisY),spanB=planP(7622.5,t.axisY);sh.line('transverse-axis',spanA,spanB,'cut','overhead');sh.line('transverse-leader',planP(7000,t.axisY),{x:144.7,y:77},'secondary');sh.text('transverse-label',144.7,75,'Y9205 / 3245 span','note','middle')
  for(const [i,k] of t.sideContacts.entries())sh.rect('contact'+i,planP,rectXY(k.rectangle),'context',undefined,'profile')
  for(const [i,k] of rc.receivers.entries()){
   const q=planP(k.xy[0],k.xy[1]);sh.line('receiver-a'+i,{x:q.x-1.8,y:q.y-1.8},{x:q.x+1.8,y:q.y+1.8},'profile');sh.line('receiver-b'+i,{x:q.x+1.8,y:q.y-1.8},{x:q.x-1.8,y:q.y+1.8},'profile')
