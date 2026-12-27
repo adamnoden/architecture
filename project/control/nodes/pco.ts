@@ -47,7 +47,7 @@ export const pcoNodes = defineNodes([
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed ordinary native-performance successor after registry-only admission and a fresh normal lease. Limit implementation to the reviewed two-worker opt-in, serial default, process-tree containment, eight saved-document and dependent HAD/IAS/RWT/STR proof migrations, and two exact Print provenance-lock corrections. Preserve authored designs, stages, physics, every required check and protection; no default enablement, shadow promotion, physical admission or paid capacity.' },
     closeoutEvidence: ['project/pco/native-floor-scheduler-result.md']
   },
