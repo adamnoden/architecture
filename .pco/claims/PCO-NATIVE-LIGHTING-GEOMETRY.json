@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-LIGHTING-GEOMETRY",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2948cecc-71fa-4f9b-9587-ff2b57820524",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T10:13:38.000Z",
-  "heartbeatAt": "2026-12-27T12:38:57.000Z",
-  "expiresAt": "2026-12-27T16:38:57.000Z",
+  "heartbeatAt": "2026-12-27T14:24:08.000Z",
+  "expiresAt": "2026-12-27T14:24:08.000Z",
   "branch": "work/pco-lighting-geometry-g2-20261227",
   "note": "Private G2 lighting qualification, first prove genuine current target gain and exact cold parity. No fixture changes or promotion.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "PR #1905 submitted 586759dfc0cf4847c1634a4fa6ddd59aa96f9016, local controls and paired proofs passed. Raw private evidence supplied for independent exact review.",
     "next": "All required checks, exact independent review and immediate canonical merge preflight"
   },
-  "pr": 1905
+  "pr": 1905,
+  "releasedAt": "2026-12-27T14:24:08.000Z",
+  "releaseReason": "completed"
 }
