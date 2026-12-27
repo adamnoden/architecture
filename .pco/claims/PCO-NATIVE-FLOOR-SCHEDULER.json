@@ -1,43 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-SCHEDULER",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "115a8303-fb19-4b6f-b13d-0340d45ffebe",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "c44f71e4-4cac-42cf-9dcf-3902f8b1f821",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-26T23:25:36.000Z",
-  "heartbeatAt": "2026-12-27T00:33:45.000Z",
-  "expiresAt": "2026-12-27T00:33:45.000Z",
-  "branch": "work/pco-native-floor-scheduler-g2-20261226",
-  "note": "Explicit G2 for reviewed 46ac8047 opt-in scheduler and two Print provenance locks only. Serial default. No physics, public or protection change.",
+  "claimedAt": "2026-12-27T02:04:01.000Z",
+  "heartbeatAt": "2026-12-27T02:04:01.000Z",
+  "expiresAt": "2026-12-27T06:04:01.000Z",
+  "branch": "work/ade-joined-wall-draft-g2-20261227",
+  "note": "Close out delivered #1897 scheduler evidence only. Serial default unchanged. No implementation.",
   "predecessor": {
-    "leaseId": "63b239ec-ce27-4c69-86d3-9d0a054e6063",
-    "generation": 1,
-    "branch": "work/pco-native-floor-scheduler-g1-20261226",
-    "pr": 1896,
+    "leaseId": "115a8303-fb19-4b6f-b13d-0340d45ffebe",
+    "generation": 2,
+    "branch": "work/pco-native-floor-scheduler-g2-20261226",
+    "pr": 1897,
     "checkpoint": {
-      "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
-      "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
+      "evidence": "PR #1897, 713e6d2f exact 36+2. Fresh admission, account, 54 focused tests, 7 receipts and 38-page proof pass.",
+      "next": "Await exact protected validation, independent review and live preflight before expected-head merge and handoff."
     }
   },
   "recoverySource": {
-    "leaseId": "63b239ec-ce27-4c69-86d3-9d0a054e6063",
-    "generation": 1,
-    "branch": "work/pco-native-floor-scheduler-g1-20261226",
-    "pr": 1896,
+    "leaseId": "115a8303-fb19-4b6f-b13d-0340d45ffebe",
+    "generation": 2,
+    "branch": "work/pco-native-floor-scheduler-g2-20261226",
+    "pr": 1897,
     "checkpoint": {
-      "evidence": "PR #1896 exact f95377fa, 190 controls, validator, typecheck and projection equivalence passed.",
-      "next": "Verify exact review, protected checks, immediate preflight, merge readback and G1 handoff."
+      "evidence": "PR #1897, 713e6d2f exact 36+2. Fresh admission, account, 54 focused tests, 7 receipts and 38-page proof pass.",
+      "next": "Await exact protected validation, independent review and live preflight before expected-head merge and handoff."
     }
-  },
-  "pr": 1897,
-  "checkpoint": {
-    "evidence": "PR #1897, 713e6d2f exact 36+2. Fresh admission, account, 54 focused tests, 7 receipts and 38-page proof pass.",
-    "next": "Await exact protected validation, independent review and live preflight before expected-head merge and handoff."
-  },
-  "releasedAt": "2026-12-27T00:33:45.000Z",
-  "releaseReason": "handoff"
+  }
 }
