@@ -2,8 +2,8 @@
   "schema": "ias-room-low-station-result/1",
   "scope": "conditional candidate; exact predecessor retained; no electrical, physical, product or protected route acceptance",
   "predecessor": {
-    "head": "5d4c286a77f48dfea78a5ef90bdabac0f710ede8",
-    "identity": "5b03a9589eb078adaa7b95a9f1d2b2c7a44ac59dff29c9908944297a6ce40234",
+    "head": "d16263e685965c9b411f0af5759a103270b4a10b",
+    "identity": "db2e03cb51e2b6e80ec3079fd9c1401f91f2c54999cdc23c183a09a6ec623cbe",
     "heldHighAxes": [
       [
         960,
@@ -16,7 +16,7 @@
     ]
   },
   "sourceHashes": {
-    "project/ias/studies/room-lighting-system.results.json": "68665e6744387518a9e2e11d37d59653bd33ac79c158041534078339c8d502e2",
+    "project/ias/studies/room-lighting-system.results.json": "a4be30fc2c90bd871751c31ae851b89300b5e32b80083398a2464659f6f886d0",
     "project/ias/studies/room-lighting-service.results.json": "7182ea64ae1e1c6bd6946c529898d825064dcd9260a8001c8b4e9c2ebb8a172e",
     "project/ias/studies/room-lighting-occupied-candidate.json": "fc85f855089aa6c51dc1ecdc9bc82552e0b59f62bf8466dfa23194224970c927",
     "project/ias/studies/room-lighting-service-inputs.json": "7fd6973d5bf08f56f871755e4e568883eb51c1351b135914676a7fed867562e2",
@@ -26,7 +26,7 @@
     "compiler/reference-house/current-design/assemblies/room-lighting-hall-access.ts": "d46c61b4f733f2f1d765c5c588acdace7bc42614aaef1497bc883b9466cc8947",
     "compiler/reference-house/current-design/assemblies/room-lighting-photometry.ts": "ca8de871a8385f64ac604e7c70a4ff23f4a7309a5e3c575e0074b0ca15b43306",
     "compiler/reference-house/current-design/assemblies/room-lighting-low-station-drawing.ts": "1bbfcc5320abc22625306e1a6d3aed318b41a5d9047436b56393cfef29450cc7",
-    "project/ias/studies/room-lighting-low-station.ts": "c644705966e425f7d56caaf6ce45a8b23b6f427c1f45879ac746386af3f9fe2f"
+    "project/ias/studies/room-lighting-low-station.ts": "73f17af0e94b0633b598efc5a5536fcd9e3f9e118939278f8769fb5d10240f89"
   },
   "fitted": {
     "method": "ias-room-fitted-station/1",
@@ -17213,5 +17213,5 @@
   },
   "physicalAcceptance": false,
   "ownerAcceptance": false,
-  "identity": "8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69"
+  "identity": "f743d7217a44027ff73d834dc41c63ec8a4947e3b6f31ab92a1fa4d586f6271c"
 }
