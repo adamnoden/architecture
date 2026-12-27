@@ -18,7 +18,7 @@ const path=(n:string)=>new URL(n,import.meta.url),root=new URL('../../../',impor
 const read=(n:string):unknown=>JSON.parse(readFileSync(path(n),'utf8'))
 const hash=(v:string|Buffer)=>createHash('sha256').update(v).digest('hex')
 const predecessor=read('room-lighting-low-station.results.json') as {identity:string;sourceHashes:Record<string,string>;physicalAcceptance:boolean}
-assert.equal(predecessor.identity,'8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69')
+assert.equal(predecessor.identity,'f743d7217a44027ff73d834dc41c63ec8a4947e3b6f31ab92a1fa4d586f6271c')
 const {identity:oldIdentity,...oldBody}=predecessor
 assert.equal(hash(JSON.stringify(oldBody)),oldIdentity)
 for(const [p,sha] of Object.entries(predecessor.sourceHashes))assert.equal(hash(readFileSync(new URL(p,root))),sha,'Generation-40 source changed: '+p)
@@ -80,7 +80,7 @@ const sourcePaths=[
 ]
 const sourceHashes=Object.fromEntries(sourcePaths.map(p=>[p,hash(readFileSync(new URL(p,root)))]))
 const body={schema:'ias-room-direct-station-result/1',scope:'Development comparison: no furnished, stair, protected-path, material, tool, electrical or physical adoption.',
- predecessor:{head:'d622088eae1cdcbed010188f3c53ae43a256e5de',tree:'a5c1971f0a1eb71d25fafa52564ed75003d0d440',identity:oldIdentity,oldHighAxes:[service.lowBoundary.previousAxisXZMm,service.lowBoundary.retainedAdjacentAxisXZMm]},sourceHashes,
+ predecessor:{head:'c1cad599457df9c06cf35b4515663b9978d60afa',tree:'0143ebe311db9df223ec70c62a2c76390439ad93',identity:oldIdentity,oldHighAxes:[service.lowBoundary.previousAxisXZMm,service.lowBoundary.retainedAdjacentAxisXZMm]},sourceHashes,
  direct,negativeStudy:{unchangedFurniture:{status:unchangedFurniture.status,issues:unchangedFurniture.issues,identity:unchangedFurniture.applicabilityDigest},defaultPosture:{status:defaultPosture.status,issues:defaultPosture.issues,identity:defaultPosture.applicabilityDigest}},
  hall:{requested,reachSensitivity,separated,largerLanding,contrasts:contrasts.map(hallSummary),recommendation:'A +239 separated turn avoids the axial capture conflict but +50 landing still fails the square work reservation. +180 landing is the first tested whole-mm rectangular plan sensitivity; not adopted, zero global spare, stair/route/support and fitted tool remain unproved. Prefer a measured smaller tool/rest field before such a stair change.'},
  photos,physicalAcceptance:false,ownerAcceptance:false,engineeringSharedBindings:'Held for single RWT/CCR/Wick writer on composed exact source; no saved document or guard changed.'}
