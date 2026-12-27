@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-LIGHTING-GEOMETRY",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b6e24f0d-caa5-4b63-aacd-4417a0a17e0f",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T07:11:17.084Z",
-  "heartbeatAt": "2026-12-27T07:14:01.000Z",
-  "expiresAt": "2026-12-27T11:14:01.000Z",
+  "heartbeatAt": "2026-12-27T10:11:04.000Z",
+  "expiresAt": "2026-12-27T10:11:04.000Z",
   "checkpoint": {
     "evidence": "PR #1904 head 618f6232c116924737923ce6a84b7a82f4151a42. Exact registration only, deterministic graph, all 190 project controls passed.",
     "next": "Review, protected validation, live preflight, expected-head merge, handoff and dispatcher readback."
   },
   "branch": "work/pco-lighting-registry-g1-20261227",
   "note": "#1903 exceptional absent-node registry only on 745134f4. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1904
+  "pr": 1904,
+  "releasedAt": "2026-12-27T10:11:04.000Z",
+  "releaseReason": "handoff"
 }
