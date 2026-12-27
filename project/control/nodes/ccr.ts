@@ -29,7 +29,7 @@ export const ccrNodes = defineNodes([
     id: 'ADE-MIXED-NOMINAL-DRAFT', owners: ['ADE', 'CCR'],
     title: 'Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history',
     dependencies: ['ADE-JOINED-WALL-DRAFT', 'CCR-PLANT-PAVILION-EDIT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'After the joined draft is complete, assign ADE with CCR under its own normal lease. Exactly two supported nominal operations, order, native replay, portable hidden-redo and revision/lock checks; direct mixed technical refusal remains; no public, occupied, technical or physical admission.' },
     closeoutEvidence: ['project/ade/private-mixed-nominal-draft-result.md']
   },
