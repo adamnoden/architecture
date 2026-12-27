@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "ADE-MIXED-NOMINAL-DRAFT",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "bce226b7-2fb8-4dd2-bfc4-6c2eb6518748",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T04:00:30.000Z",
-  "heartbeatAt": "2026-12-27T04:04:54.000Z",
-  "expiresAt": "2026-12-27T08:04:54.000Z",
+  "heartbeatAt": "2026-12-27T05:54:20.000Z",
+  "expiresAt": "2026-12-27T05:54:20.000Z",
   "branch": "work/ade-mixed-nominal-draft-g1-20261227",
   "note": "Owner-directed private two-operation nominal draft only. No projection, mixed technical or public admission.",
   "pr": 1901,
   "checkpoint": {
     "evidence": "PR #1901 head fe9aaf6c2e70be984e6e0c45202bea3a6ac6eb84, private native/Chrome/cold proof archived. Typecheck and 190 control tests passed.",
     "next": "Independent exact review, protected validation and fresh canonical merge preflight."
-  }
+  },
+  "releasedAt": "2026-12-27T05:54:20.000Z",
+  "releaseReason": "handoff"
 }
