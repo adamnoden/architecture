@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "ADE-JOINED-WALL-DRAFT",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "933115da-847f-4f98-8681-1c8fc6bf4bce",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-27T00:36:37.718Z",
+  "heartbeatAt": "2026-12-27T00:36:37.718Z",
+  "expiresAt": "2026-12-27T04:36:37.718Z",
+  "checkpoint": {
+    "evidence": "Issue #1898 records named decision before CAS. Four prerequisites complete, no active claims.",
+    "next": "Register planned manual editor sequence with two blocked definitions, check protected validation and preflight then hand off."
+  },
+  "branch": "work/ade-joined-wall-draft-registry-g1-20261227",
+  "note": "#1898 exceptional registry only, absent from 63bb9d15. Temporary fail-closed dispatch acknowledged. No feature or downstream claims."
+}
