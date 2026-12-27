@@ -2,6 +2,7 @@
 import {finiteBends} from '../../../../project/had/studies/incoming-water-geometry.mjs'
 import {segmentBoxDistance,segmentDistance} from '../../../../project/had/studies/service-interface-geometry.mjs'
 import {sha256SemanticFingerprint} from '../../../core/identity.js'
+import {types} from 'node:util'
 import type {LightingBasis} from './study-lighting.js'
 import type {deriveLightingCornerDetail} from './study-lighting-corner.js'
 type P=readonly number[]
@@ -127,10 +128,23 @@ function drawingPath(path:readonly P[]){
  }
  return[...keep].sort((a,b)=>a-b).map(i=>Array.from(path[i]!))
 }
+const nativeArraySlice=Array.prototype.slice,nativeArrayMap=Array.prototype.map,nativeArrayReduce=Array.prototype.reduce,nativeArrayIterator=Array.prototype[Symbol.iterator],nativeArraySpecies=Object.getOwnPropertyDescriptor(Array,Symbol.species)?.get
+const {isProxy}=types
+function plainPath(path:readonly P[]){
+ if(Array.prototype.slice!==nativeArraySlice||Array.prototype.map!==nativeArrayMap||Array.prototype.reduce!==nativeArrayReduce||Array.prototype[Symbol.iterator]!==nativeArrayIterator||Object.getOwnPropertyDescriptor(Array,Symbol.species)?.get!==nativeArraySpecies)return false
+ if(isProxy(path)||!Array.isArray(path)||Object.getPrototypeOf(path)!==Array.prototype||Reflect.ownKeys(path).length!==path.length+1)return false
+ for(let i=0;i<path.length;i++){
+  const d=Object.getOwnPropertyDescriptor(path,String(i)),p=d?.value
+  if(!d||!Object.hasOwn(d,'value')||isProxy(p)||!Array.isArray(p)||Object.getPrototypeOf(p)!==Array.prototype||p.length!==3||Reflect.ownKeys(p).length!==4)return false
+  for(let k=0;k<3;k++){const value=Object.getOwnPropertyDescriptor(p,String(k));if(!value||!Object.hasOwn(value,'value')||typeof value.value!=='number'||!Number.isFinite(value.value))return false}
+ }
+ return true
+}
 export function betweenPaths(a:readonly P[],b:readonly P[]){
  const blocks=(p:readonly P[])=>Array.from({length:Math.ceil((p.length-1)/32)},(_,i)=>{const j=i*32,end=Math.min(j+32,p.length-1),pts=p.slice(j,end+1),lo=[0,1,2].map(k=>Math.min(...pts.map(v=>v[k]!))),hi=[0,1,2].map(k=>Math.max(...pts.map(v=>v[k]!)));return{j,end,box:[...lo,...hi.map((v,k)=>v-lo[k]!)]}})
  let d=Infinity
- for(const x of blocks(a))for(const y of blocks(b)){if(boxGap(x.box,y.box)>=d)continue;for(let i=x.j;i<x.end;i++)for(let j=y.j;j<y.end;j++)d=Math.min(d,segmentDistance(a[i]!,a[i+1]!,b[j]!,b[j+1]!))}
+ const aBlocks=blocks(a);if(!aBlocks.length)return d;const bBlocks=plainPath(a)&&plainPath(b)?blocks(b):undefined
+ for(const x of aBlocks)for(const y of (bBlocks??blocks(b))){if(boxGap(x.box,y.box)>=d)continue;for(let i=x.j;i<x.end;i++)for(let j=y.j;j<y.end;j++)d=Math.min(d,segmentDistance(a[i]!,a[i+1]!,b[j]!,b[j+1]!))}
  return d
 }
 // Conservative polyline distances with AABB broad-phase rejection. Short
