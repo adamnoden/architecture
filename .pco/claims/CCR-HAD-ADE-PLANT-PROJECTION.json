@@ -9,8 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T05:58:04.000Z",
-  "heartbeatAt": "2026-12-27T05:58:04.000Z",
-  "expiresAt": "2026-12-27T09:58:04.000Z",
+  "heartbeatAt": "2026-12-27T06:04:49.000Z",
+  "expiresAt": "2026-12-27T10:04:49.000Z",
   "branch": "work/ccr-private-plant-projection-g1-20261227",
-  "note": "Private separate Plant-only correlation with mixed nominal journal. No public, mixed technical or physical admission."
+  "note": "Private separate Plant-only correlation with mixed nominal journal. No public, mixed technical or physical admission.",
+  "pr": 1902,
+  "checkpoint": {
+    "evidence": "PR #1902 head 861f66bbbeb14f7ba7e6ebd129ae2a9e07805c08, private four-role native replay archive verified locally.",
+    "next": "Independent review, all protected checks and fresh expected-head canonical preflight."
+  }
 }
