@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T02:04:01.000Z",
-  "heartbeatAt": "2026-12-27T02:04:01.000Z",
-  "expiresAt": "2026-12-27T06:04:01.000Z",
+  "heartbeatAt": "2026-12-27T02:08:40.000Z",
+  "expiresAt": "2026-12-27T06:08:40.000Z",
   "branch": "work/ade-joined-wall-draft-g2-20261227",
   "note": "Close out delivered #1897 scheduler evidence only. Serial default unchanged. No implementation.",
   "predecessor": {
@@ -32,5 +32,10 @@
       "evidence": "PR #1897, 713e6d2f exact 36+2. Fresh admission, account, 54 focused tests, 7 receipts and 38-page proof pass.",
       "next": "Await exact protected validation, independent review and live preflight before expected-head merge and handoff."
     }
+  },
+  "pr": 1900,
+  "checkpoint": {
+    "evidence": "PR #1900 a8afad4f, fresh six-state parity, 10 private, 4 engine, 12 source and 190 project controls. Scheduler #1897 evidence only.",
+    "next": "Require review, all protected checks, separate live preflights and exact merged tree before separate releases."
   }
 }
