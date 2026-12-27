@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-SCHEDULER",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c44f71e4-4cac-42cf-9dcf-3902f8b1f821",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T02:04:01.000Z",
-  "heartbeatAt": "2026-12-27T02:08:40.000Z",
-  "expiresAt": "2026-12-27T06:08:40.000Z",
+  "heartbeatAt": "2026-12-27T03:57:04.000Z",
+  "expiresAt": "2026-12-27T03:57:04.000Z",
   "branch": "work/ade-joined-wall-draft-g2-20261227",
   "note": "Close out delivered #1897 scheduler evidence only. Serial default unchanged. No implementation.",
   "predecessor": {
@@ -37,5 +37,7 @@
   "checkpoint": {
     "evidence": "PR #1900 a8afad4f, fresh six-state parity, 10 private, 4 engine, 12 source and 190 project controls. Scheduler #1897 evidence only.",
     "next": "Require review, all protected checks, separate live preflights and exact merged tree before separate releases."
-  }
+  },
+  "releasedAt": "2026-12-27T03:57:04.000Z",
+  "releaseReason": "handoff"
 }
