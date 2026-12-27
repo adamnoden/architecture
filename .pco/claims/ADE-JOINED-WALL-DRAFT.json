@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T00:36:37.718Z",
-  "heartbeatAt": "2026-12-27T00:36:37.718Z",
-  "expiresAt": "2026-12-27T04:36:37.718Z",
+  "heartbeatAt": "2026-12-27T00:39:05.000Z",
+  "expiresAt": "2026-12-27T04:39:05.000Z",
   "checkpoint": {
-    "evidence": "Issue #1898 records named decision before CAS. Four prerequisites complete, no active claims.",
-    "next": "Register planned manual editor sequence with two blocked definitions, check protected validation and preflight then hand off."
+    "evidence": "Registry-only #1899, 59221a30, 190 controls, typecheck, validator and projections pass.",
+    "next": "Require independent review, protected success, immediate preflight and exact merge readback, then handoff. Successors stay blocked."
   },
   "branch": "work/ade-joined-wall-draft-registry-g1-20261227",
-  "note": "#1898 exceptional registry only, absent from 63bb9d15. Temporary fail-closed dispatch acknowledged. No feature or downstream claims."
+  "note": "#1898 exceptional registry only, absent from 63bb9d15. Temporary fail-closed dispatch acknowledged. No feature or downstream claims.",
+  "pr": 1899
 }
