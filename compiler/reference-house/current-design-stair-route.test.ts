@@ -346,6 +346,12 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
     assert.equal(document.bindings.implementations[key], after)
     rebound.bindings.implementations[key] = after
   }
+  // Only the reviewed cable implementation and its IAS family change here.
+  const cable = 'compiler/reference-house/current-design/assemblies/study-cable-installation.ts'
+  assert.equal(rebound.bindings.implementations[cable], 'f15c735ed7779bda3cde480d8bc0ab6d65438bda')
+  assert.equal(rebound.bindings.disciplines['ias-study-lighting'], '40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4')
+  rebound.bindings.implementations[cable] = 'f3c6d208f366a40937089d457b243dd67d5f6460'
+  rebound.bindings.disciplines['ias-study-lighting'] = '8b228c0baa50d56e26777034375412b8c7bf642031ce7167de774185115b5ec5'
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
