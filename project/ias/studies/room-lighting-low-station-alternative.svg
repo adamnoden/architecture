@@ -233,4 +233,4 @@
 <path class="rule" d="M48 790L1432 790"/>
 <text x="48" y="821" class="small" text-anchor="start">Blue: original sweep · green: trial sweep · red rectangle: presenter · orange outline: turn reservation · dashed circle: worker</text>
 <text x="48" y="850" class="alert" text-anchor="start">+40 mm is a geometric landing/rail sensitivity, not a permitted stair change, adopted route or proof of an actual cradle.</text>
-<text x="1432" y="878" class="small" text-anchor="end">Source 8d3fdc30332d6fe9</text></svg>
+<text x="1432" y="878" class="small" text-anchor="end">Source f743d7217a44027f</text></svg>

@@ -16,7 +16,7 @@ import {deriveStudyRoomLightingService,type ServiceChoice} from './room-lighting
 const path=(n:string)=>new URL(n,import.meta.url),root=new URL('../../../',import.meta.url)
 const read=(n:string):unknown=>JSON.parse(readFileSync(path(n),'utf8'))
 const prior=read('room-lighting-system.results.json') as {identity:string;sourceHashes:Record<string,string>;occupied:ReturnType<typeof compileOccupiedLightingGeometry>}
-assert.equal(prior.identity,'5b03a9589eb078adaa7b95a9f1d2b2c7a44ac59dff29c9908944297a6ce40234')
+assert.equal(prior.identity,'db2e03cb51e2b6e80ec3079fd9c1401f91f2c54999cdc23c183a09a6ec623cbe')
 for(const [p,sha] of Object.entries(prior.sourceHashes))assert.equal(createHash('sha256').update(readFileSync(new URL(p,root))).digest('hex'),sha,'Predecessor source changed: '+p)
 const design=resolveCurrentDesign(readGeorgianDesignSnapshot()),study=readStudyLightingSection()
 const occupiedBasis=readOccupiedLightingGeometry(design,study),caseInput=read('room-lighting-occupied-candidate.json')
@@ -115,7 +115,7 @@ const sourcePaths=[
 ]
 const sourceHashes=Object.fromEntries(sourcePaths.map(p=>[p,createHash('sha256').update(readFileSync(new URL(p,root))).digest('hex')]))
 const body={schema:'ias-room-low-station-result/1',scope:'conditional candidate; exact predecessor retained; no electrical, physical, product or protected route acceptance',
- predecessor:{head:'5d4c286a77f48dfea78a5ef90bdabac0f710ede8',identity:prior.identity,heldHighAxes:[old.lowBoundary.previousAxisXZMm,old.lowBoundary.retainedAdjacentAxisXZMm]},sourceHashes,
+ predecessor:{head:'d16263e685965c9b411f0af5759a103270b4a10b',identity:prior.identity,heldHighAxes:[old.lowBoundary.previousAxisXZMm,old.lowBoundary.retainedAdjacentAxisXZMm]},sourceHashes,
  fitted,hall,conventionalHall:{...hallSummary(conventionalHall),fullResultIdenticalTo:'hall'},geometricAlternative,light,ambientWitness,
  editWitness:{deskEmitterHeight:{beforeMm:1050,afterMm:1380,before:deskClear(refStudy)?.statistics,after:deskClear(movedStudy)?.statistics,oldDigest:refStudy.dependencyDigest,newDigest:movedStudy.dependencyDigest,kitchenUnchanged:true},
  window:{studyDigestBefore:refStudy.dependencyDigest,studyDigestAfter:getPhoto(window,studyId).dependencyDigest,kitchenUnchanged:true,directOnly:true},

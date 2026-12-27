@@ -2,9 +2,9 @@
   "schema": "ias-room-direct-station-result/1",
   "scope": "Development comparison: no furnished, stair, protected-path, material, tool, electrical or physical adoption.",
   "predecessor": {
-    "head": "d622088eae1cdcbed010188f3c53ae43a256e5de",
-    "tree": "a5c1971f0a1eb71d25fafa52564ed75003d0d440",
-    "identity": "8d3fdc30332d6fe9b777350e026e34026a3d7bb03fcf1b5147aa88d0b4904c69",
+    "head": "c1cad599457df9c06cf35b4515663b9978d60afa",
+    "tree": "0143ebe311db9df223ec70c62a2c76390439ad93",
+    "identity": "f743d7217a44027ff73d834dc41c63ec8a4947e3b6f31ab92a1fa4d586f6271c",
     "oldHighAxes": [
       [
         960,
@@ -17,8 +17,8 @@
     ]
   },
   "sourceHashes": {
-    "project/ias/studies/room-lighting-low-station.results.json": "5f0a290390aeb48bf9fd2166ea156ec55f456e63eda9388b11a9e02a903f1de5",
-    "project/ias/studies/room-lighting-system.results.json": "68665e6744387518a9e2e11d37d59653bd33ac79c158041534078339c8d502e2",
+    "project/ias/studies/room-lighting-low-station.results.json": "f916824dad54ff3c5f7447e5188c3a5929883f59769dca0661075b166a42321a",
+    "project/ias/studies/room-lighting-system.results.json": "a4be30fc2c90bd871751c31ae851b89300b5e32b80083398a2464659f6f886d0",
     "project/ias/studies/room-lighting-service.results.json": "7182ea64ae1e1c6bd6946c529898d825064dcd9260a8001c8b4e9c2ebb8a172e",
     "project/ias/studies/room-lighting-occupied-candidate.json": "fc85f855089aa6c51dc1ecdc9bc82552e0b59f62bf8466dfa23194224970c927",
     "project/ias/studies/room-lighting-service-inputs.json": "7fd6973d5bf08f56f871755e4e568883eb51c1351b135914676a7fed867562e2",
@@ -28,7 +28,7 @@
     "compiler/reference-house/current-design/assemblies/room-lighting-direct-hall.ts": "b7a4e72566845462226594bd3d2298c69af53e0d56e606779c8c6b88dd93f562",
     "project/ias/studies/room-lighting-direct-photometry.ts": "732d465e04669c401934dcb8e62db673730b82464214f54bc01ac6051a0e7700",
     "project/ias/studies/room-lighting-direct-drawing.ts": "2e791eabaa456ae2eaa9482d96fa95de18c0d3f5f0c947098af2ebcf2c376011",
-    "project/ias/studies/room-lighting-direct-station.ts": "ddf1628ef628ca17aec0acd7e39aca801a2d04514769e4a40d3b7a411a93e35c"
+    "project/ias/studies/room-lighting-direct-station.ts": "76aa2f908c4255e19b5d41f5dbfa8876ff78de871289f7178f12f76a1f9c0df3"
   },
   "direct": {
     "schema": "ias-room-direct-fitted/1",
@@ -24817,5 +24817,5 @@
   "physicalAcceptance": false,
   "ownerAcceptance": false,
   "engineeringSharedBindings": "Held for single RWT/CCR/Wick writer on composed exact source; no saved document or guard changed.",
-  "identity": "5a456151ac875082772b5fe54e9f03334893649406312e3ad4b6bbeff1a2b36a"
+  "identity": "dce5249462b13991332976eafd22ae3e69d56ca160526c59c369f642582cb1e2"
 }

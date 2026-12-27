@@ -1,7 +1,7 @@
 {
   "schema": "ias-study-lighting-review/1",
   "methodSHA256": {
-    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
+    "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "70b91107807b7db50b3e2456ad2d9e51b775175ea2737ff64f9c6ee9e245cb91",
     "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
     "compiler/reference-house/current-design/assemblies/study-structural-renewal.ts": "abb1ed93eeaef7afb34c4fb881a4bec91868c0c0963d286f59ce99a4fad6b676",
     "compiler/reference-house/current-design/assemblies/study-room-kit.ts": "019579278a991716de1faf8100facae6027adcbef4a65c1656af45ede10eb502",

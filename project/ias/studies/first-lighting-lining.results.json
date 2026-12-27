@@ -2,7 +2,7 @@
   "schema": "ias-first-lighting-lining-development/1",
   "source": {
     "savedDocument": "project/ccr/studies/working-house-comparison.json",
-    "savedDocumentDigest": "5e216ca1f2122387bec0895e1e9627ae7c9300f0c6aed4c057613d0cf7fd5363",
+    "savedDocumentDigest": "ed7b6e178aa90630613e10f4535c07b60840264499e58b6b1feed457cbb8a796",
     "currentLightingSource": {
       "room": {
         "currentPlanBasis": "RH-LAYOUT-REVISION-02",
@@ -35,7 +35,7 @@
       "compiler/reference-house/current-design/assemblies/first-lighting-lining.ts": "a99b6566a0f7b23117f52ca19eda9ab45f72a282c656e6bd106fc97521cd14a8",
       "compiler/reference-house/current-design/assemblies/first-lighting-lining-view.ts": "375b8a7ed7e095cbd7408c6b025589e975e6c9521571b0c844dd27118bf7ca8e",
       "compiler/reference-house/current-design/assemblies/first-lighting-whole-cut.ts": "9dafc80066a40b352e28d4160995bbcf81d2f58984939b9152a786f1858048ea",
-      "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "d5705ddca2b5856da2929a9b45eddcddfca2e3fbbb7b110a895e3b37851c9355",
+      "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": "70b91107807b7db50b3e2456ad2d9e51b775175ea2737ff64f9c6ee9e245cb91",
       "project/had/studies/incoming-water-geometry.mjs": "ad3790268ca2be15d316a2dcfe1ecc385a27201896a10e5d6ae4334a1938015b",
       "project/had/studies/service-interface-geometry.mjs": "dc287c2f14c329d8709b2090e67a74b4f589c2ae3083883e54df2593c7a9a210",
       "project/ias/studies/first-lighting-lining.ts": "6ede5f73d3e6834d7ba7b47f4133db7e108366d915fd53ccbf6f60371f0fe35e",

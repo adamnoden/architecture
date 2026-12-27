@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {cableBowLength,cableEntryBow} from './current-design/assemblies/study-cable-installation.js'
+import {betweenPaths,cableBowLength,cableEntryBow} from './current-design/assemblies/study-cable-installation.js'
 
 test('inextensible local family closes by independent fine midpoint integration; smaller offset preserves gland straight',()=>{
  for(const [top,entry,run]of [[2915,200,115],[2875,250,90]]){
@@ -120,4 +120,40 @@ test('actual saved source computes both full-cut receiving poses, hand bounds an
  const rejected=run(narrow)
  assert.equal(rejected.construction.localHomeRunComparison.status,'GEOMETRY_REJECTED')
  assert.equal(rejected.circuit.installation.sourceSupported,false)
+})
+
+test('cable path blocks preserve exact pair distances across boundaries and expire on return',async()=>{
+ const {segmentDistance}=await import('../../project/had/studies/service-interface-geometry.mjs')
+ const a=Array.from({length:98},(_,i)=>[i,0,0])
+ const b=Array.from({length:66},(_,i)=>[32,i-32,1])
+ const exact=()=>{
+  let d=Infinity
+  for(let i=1;i<a.length;i++)for(let j=1;j<b.length;j++)
+   d=Math.min(d,segmentDistance(a[i-1]!,a[i]!,b[j-1]!,b[j]!))
+  return d
+ }
+ for(const z of [1,1+Number.EPSILON,0,4]){
+  for(const p of b)p[2]=z
+  assert.equal(betweenPaths(a,b),exact())
+  assert.equal(betweenPaths(b,a),z)
+ }
+ assert.equal(betweenPaths([a[0]!],b),Infinity)
+ assert.equal(betweenPaths(a,[]),Infinity)
+})
+
+test('observable path reads retain per-block order and short-circuit when the first path has no segment',()=>{
+ const a=Array.from({length:66},(_,i)=>[i,0,0])
+ const reads:string[]=[]
+ const b=new Proxy([[0,1,0],[1,1,0]],{get(target,key,receiver){
+  if(key==='slice')reads.push(key)
+  return Reflect.get(target,key,receiver)
+ }})
+ assert.equal(betweenPaths([],b),Infinity)
+ assert.deepEqual(reads,[])
+ assert.equal(betweenPaths(a,b),1)
+ assert.deepEqual(reads,['slice','slice','slice'])
+ const changing=[[0,1,0],[1,1,0]]
+ let visits=0
+ Object.defineProperty(changing,0,{get(){if(++visits===2)throw Error('second read');return [0,1,0]}})
+ assert.throws(()=>betweenPaths(a,changing),/second read/)
 })

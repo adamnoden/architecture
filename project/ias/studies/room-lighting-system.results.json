@@ -1,6 +1,6 @@
 {
   "schema": "ias-room-lighting-system-result/1",
-  "identity": "5b03a9589eb078adaa7b95a9f1d2b2c7a44ac59dff29c9908944297a6ce40234",
+  "identity": "db2e03cb51e2b6e80ec3079fd9c1401f91f2c54999cdc23c183a09a6ec623cbe",
   "scope": "candidate only; nominal and occupied results independent",
   "sourceHashes": {
     "project/ias/studies/room-lighting-candidate.json": "ec6efa3f2f042b04b6e8ae04fd00cfe3dcbedc0d5248c944fc9dc038bedafd63",
@@ -1242,7 +1242,7 @@
       "reason": "Occupied evidence is separate from this nominal comparison; correspondence and fitted renewal not established.",
       "selectedBindingDigests": {
         "occupied": "8a0cf41e059ebec1c7869ee94cdd7436c6163bb4a732a808153f9e026ef0481b",
-        "study": "40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4"
+        "study": "8b228c0baa50d56e26777034375412b8c7bf642031ce7167de774185115b5ec5"
       }
     }
   },
