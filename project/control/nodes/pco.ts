@@ -52,6 +52,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/native-floor-scheduler-result.md']
   },
   {
+    id: 'PCO-NATIVE-LIGHTING-GEOMETRY', owners: ['PCO', 'CCR', 'IAS', 'PUB'],
+    title: 'Qualify source-preserving reuse of exact cable-path broad-phase geometry',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed ordinary performance packet after registry-only admission and a fresh normal lease. Restrict to invocation-local exact repeated cable-path block assembly, preserving original traversal, distance, adverse and cold independent routes; require actual current target A/B, raw parity, all eight saved-document and dependent source/proof migrations, and exact affected Print provenance locks. No geometry or stage adoption, global cache, test or protection weakening, physical admission, shadow promotion or paid capacity.' },
+    closeoutEvidence: ['project/pco/native-lighting-geometry-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
