@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 116,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "33c8712f-02a3-4030-be58-6fde68619c67",
   "holder": {
     "kind": "codex",
     "label": "had-stepped-bay-20261227"
   },
   "claimedAt": "2026-12-27T12:49:40.253Z",
-  "heartbeatAt": "2026-12-27T13:02:43.420Z",
-  "expiresAt": "2026-12-27T15:02:43.420Z",
+  "heartbeatAt": "2026-12-27T13:02:55.274Z",
+  "expiresAt": "2026-12-27T13:02:55.274Z",
   "branch": "work/had-stepped-bay-20261227",
   "note": "Owner-directed G115 successor; connector-only CAS fallback after canonical CLI TLS failure; isolated comparison; no adoption or protected integration.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "Exact remote 22d5640f49b7db2a2f207a5399de5bbf0e1d87e6 tree 2c4c2177b655439e8259717f5f0293db5862c4f3; 14 G116 +14 native, exact G115/JSON/SVG/7 PNG replay, blind review; issue comments 8120945707 and 8120946060",
     "next": "Owner decision: reserve independent local reachable release and receiving service territories, retaining house/Study windows, cold and protected route; stop footprint displacement.",
     "blocker": "No-lift final tail −52.026mm; compact indoor full pull r≤25.987 or face west≥182.026, reach/platform fails; dry escape beyond source728, Study south band−14.5; site/fittings/support held."
-  }
+  },
+  "releasedAt": "2026-12-27T13:02:55.274Z",
+  "releaseReason": "handoff"
 }
