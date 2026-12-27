@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "node": "CCR-HAD-ADE-PLANT-PROJECTION",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "e75557d9-c9a9-4e8e-bada-f323252b8ed4",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-27T05:58:04.000Z",
+  "heartbeatAt": "2026-12-27T05:58:04.000Z",
+  "expiresAt": "2026-12-27T09:58:04.000Z",
+  "branch": "work/ccr-private-plant-projection-g1-20261227",
+  "note": "Private separate Plant-only correlation with mixed nominal journal. No public, mixed technical or physical admission."
+}
