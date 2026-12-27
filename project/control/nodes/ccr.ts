@@ -18,6 +18,30 @@ export const ccrNodes = defineNodes([
     closeoutEvidence: ['project/ccr/joined-wall-edit-result.md']
   },
   {
+    id: 'ADE-JOINED-WALL-DRAFT', owners: ['ADE', 'CCR'],
+    title: 'Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity',
+    dependencies: ['CCR-JOINED-WALL-EDIT', 'ADE-BROWSER-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed bounded successor (#1878). Assign ADE with CCR after registry admission and a fresh normal lease. One registered GROUND/cloak-south nominal topology, local-only draft and recovery, strict source binding and stale-evidence withdrawal; no public, occupied, technical or physical admission.' },
+    closeoutEvidence: ['project/ade/private-joined-wall-draft-result.md']
+  },
+  {
+    id: 'ADE-MIXED-NOMINAL-DRAFT', owners: ['ADE', 'CCR'],
+    title: 'Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history',
+    dependencies: ['ADE-JOINED-WALL-DRAFT', 'CCR-PLANT-PAVILION-EDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'After the joined draft is complete, assign ADE with CCR under its own normal lease. Exactly two supported nominal operations, order, native replay, portable hidden-redo and revision/lock checks; direct mixed technical refusal remains; no public, occupied, technical or physical admission.' },
+    closeoutEvidence: ['project/ade/private-mixed-nominal-draft-result.md']
+  },
+  {
+    id: 'CCR-HAD-ADE-PLANT-PROJECTION', owners: ['CCR', 'HAD', 'ADE'],
+    title: 'Correlate a separately authored Plant-only native comparison with one private mixed nominal draft',
+    dependencies: ['ADE-MIXED-NOMINAL-DRAFT', 'CCR-PLANT-PAVILION-EDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'After mixed nominal completion, assign CCR with HAD and ADE under its own normal lease. Independently reconstruct one Plant-only case, bind current complete mixed ticket and distinct case/result, strict fresh signed four-role native/browser parity; withdraw on any edit or restore. No mixed technical, fitted, physical, site or public admission.' },
+    closeoutEvidence: ['project/ade/private-projected-plant-result.md']
+  },
+  {
     id: 'CCR-PLAN',
     owners: ['CCR'],
     title: 'Repair rectangle-union area and plate closure',
