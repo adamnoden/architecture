@@ -1,0 +1,82 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {compareWetExteriorStructure as compare} from './wet-exterior-structure.mjs'
+const c=compare()
+test('G114 actual portal and source retained cold; local body/gauge opening is not a route',()=>{
+ const {portal:p}=c
+ assert.deepEqual(p.rawY,[3900,5300]);assert.deepEqual(p.clearY,[4050,5150]);assert.equal(p.head,2300)
+ assert.deepEqual(p.originalIndoorJamb,[9650,10925]);assert.deepEqual(p.historicRejectedIndoorJamb,[9650,11050])
+ assert.deepEqual(p.eastStrip,[10870,3905.9,700.5,1758]);assert.deepEqual(p.interiorCentreInterval,[11220,11220.5])
+ assert.equal(p.bodySouthAfterSettingAndTargetMm,0);assert.equal(p.gaugeAtY4400MarginAfterSettingAndTargetMm,5)
+ assert.equal(p.bodyAdditionalHeadStressMarginMm,-25)
+ assert.equal(+p.adjacentFoul.nativeFiniteRing.minimumRingOrCassetteReserve.toFixed(6),37.861899)
+ assert.equal(p.adjacentFoul.legacyAllHeight.flashingToRingControlReserve,-40)
+ assert.equal(p.physicalAccessProved,false);assert.equal(c.completeRouteProved,false)
+})
+test('historic dock rejected; actual source door and distinct receiver have independent obstructions',()=>{
+ const {removal:m,receiver:r}=c.exterior
+ assert.deepEqual(m.sourceDeck,[12130,3350,2100,2100]);assert.equal(m.sourceDeckOverlapHeatPumpMm2,2583000)
+ assert.equal(m.rawSouthStageWallGapMm,160);assert.equal(m.rawNorthReceiverWallGapMm,410)
+ assert.equal(m.parkedLeafHeatPumpPlanOverlapMm2,10296);assert.equal(m.lastSourceDoorOperatorClearanceMm,-889)
+ assert.equal(m.minimumHeatPumpEastShiftForParkedLeafTargetMm,269)
+ assert.equal(m.minimumHeatPumpEastShiftForSourceDoorOperatorTargetMm,889)
+ assert.deepEqual(r.targetRest,[12115,4080,15,630,640,720]);assert.deepEqual(r.restField,[12090,4055,680,690])
+ assert.equal(r.physicalRestOnlyScreen,true);assert.equal(r.fullGaugeAndDistinctActorWidthMm,1380)
+ assert.equal(r.lateralShortfallMm,470);assert.equal(r.northCandidateBodyParkedLeafOverlapMm2,30800)
+ assert.equal(r.southCandidateBodyParkedLeafOverlapMm2,0);assert.equal(r.actorSouthEscapeBlockedByStage,true)
+ assert.equal(r.actorNorthEscapeBlockedByRetainedStack,true);assert.equal(r.actualIndependentRestDriveAndTailCapture,null)
+})
+test('entire feasible centre domain blocked by source south and north cuts; stage-unerected sensitivity exposes grade clash',()=>{
+ const t=c.exterior.topology
+ assert.deepEqual(t.bodyCentreDomainX,[12440,12650])
+ assert.deepEqual(t.southCut.blockedCentreInterval,[11900,13300]);assert.deepEqual(t.southCut.remainingIntervals,[])
+ assert.deepEqual(t.stackCut.blockedCentreInterval,[11650,12800]);assert.deepEqual(t.receiverCut.blockedCentreInterval,[12150,14850])
+ assert.equal(t.disconnectedWhileStagePresent,true);assert.equal(t.northCutBlocked,true)
+ const absent=compare(undefined,{utilityStageOccupied:false}).exterior.topology
+ assert.equal(absent.disconnectedWhileStagePresent,false);assert.equal(absent.stageUnerectedSouthernPlanScreen,true)
+ assert.equal(absent.stageUnerectedFFLBodyScreen,true);assert.equal(absent.stageUnerectedGradeBodyScreen,false)
+ assert.equal(absent.retainedExteriorUtilityFoul.ffl.utilityFoulGapMm,76.552973)
+ assert.equal(absent.retainedExteriorUtilityFoul.grade.utilityFoulGapMm,-80)
+ assert.equal(absent.actualContinuousEscape,null)
+})
+test('heat pump relocation sensitivity at minimum 650 permits zero-spare southern cut but not old door actor',()=>{
+ const insufficient=compare(undefined,{heatPumpEastShiftSensitivity:649})
+ const min=compare(undefined,{heatPumpEastShiftSensitivity:650})
+ assert.equal(insufficient.exterior.topology.southCut.blocked,true)
+ assert.deepEqual(min.exterior.topology.southCut.remainingIntervals,[[13300,13300]])
+ assert.equal(min.exterior.topology.southCut.blocked,false)
+ assert.equal(min.exterior.removal.lastSourceDoorOperatorClearanceMm,-239)
+ assert.equal(min.exterior.removal.parkedLeafHeatPumpPlanOverlapMm2,0)
+ assert.equal(min.siteAcceptance,false);assert.equal(min.physicalAcceptance,false)
+})
+test('south125 dry whole shift, exact sidecar and retained territory, still no external access acceptance',()=>{
+ const d=c.dryHost
+ assert.deepEqual(d.shifted.outer,[1000,-3675,3009,2209])
+ assert.deepEqual(d.sidecar.outer,[-744,-4264,1709,2798]);assert.deepEqual(d.sidecar.clear,[-314.5,-3834.5,850,1939])
+ assert.deepEqual(d.sidecar.westApproach,[-1944,-5464,1200,3998])
+ assert.equal(d.frontageWidthMm,1376);assert.equal(d.frontageMarginMm,16)
+ assert.equal(d.sidecarWidthMarginMm,0);assert.equal(d.sidecarLengthMarginMm,0)
+ assert.equal(d.hostSidecarGapAfterSettingsAndTargetMm,0)
+ assert.equal(d.minimumUnqualifiedDryTerritoriesFit,true);assert.deepEqual(d.wetTerritoryPlanOverlaps,[])
+ assert(d.checks.every(v=>v.rows.some(q=>q.id==='front-straight-approach-projection')))
+ assert.equal(d.houseAndStudyWindowsUnchanged,true);assert.equal(d.actualDryGradeAndBoundary,null)
+ assert.equal(d.actualIndependentFoundationsRoofRunoffFireWeather,null);assert.equal(d.physicalAccessProved,false)
+})
+test('catchment east boundary cannot admit upstand while withdrawing full gauge; failed controls remain explicit',()=>{
+ const b=c.containment
+ assert.equal(b.wetGrossAreaM2,1.98654);assert.equal(b.guaranteedUpstandWithoutGaugeInterferenceMm,0)
+ assert.equal(b.optimisticEmptyVolumeAtRiseLitres,290.03484);assert.equal(b.optimisticMinutesAtComparativeFlow,4.462074)
+ assert.deepEqual(b.sourceFlow,{litresPerMinute:65,components:[20,45],verifiedSupply:false})
+ assert.deepEqual(b.stresses.map(x=>x.grossEmptyRackDepthMm),[32.720207,163.601035,654.40414])
+ for (const k of ['primaryBlocked','reliefBlocked','spillBlocked','commonReceiver','spillIntoEscape','receiverSubmerged'])
+  assert(compare(undefined,{[k]:true}).diagnostics.includes('unsafe-blocked-or-common-receiver'),k)
+ for (const k of ['underLoad','sharedCanopy'])
+  assert(compare(undefined,{[k]:true}).diagnostics.includes('unsafe-capture-or-load-or-shared-structure'),k)
+ for (const k of ['independentTailCapture','independentMovingCapture'])
+  assert(compare(undefined,{[k]:false}).diagnostics.includes('unsafe-capture-or-load-or-shared-structure'),k)
+ assert(compare(undefined,{sourceDockRetired:false}).diagnostics.includes('old-dock-overlaps-heat-pump-reservation'))
+ assert.throws(()=>compare(undefined,{actual:{actualMaximumFlowAndIsolatedInventory:65}}),/No actual/)
+ assert.throws(()=>compare(undefined,{rack:[9739,3905.9,1130,1758]}))
+ assert.throws(()=>compare({sameState:{}}),/Exact G113/)
+ assert.equal(c.physicalAcceptance,false);assert.equal(c.operationalPermission,false)
+})
