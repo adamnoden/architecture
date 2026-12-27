@@ -2,6 +2,7 @@
 import contextlib
 import ctypes
 import importlib.util
+import inspect
 import json
 import os
 from pathlib import Path
@@ -43,6 +44,65 @@ def fixture_subreaper():
     try:yield
     finally:assert libc.prctl(36,previous.value,0,0,0)==0
 
+
+def require_isolated_fixture():
+    # Non-reaping ownership check: refuse to touch another test's children.
+    try:os.waitid(os.P_ALL,0,os.WEXITED|os.WNOHANG|os.WNOWAIT)
+    except ChildProcessError:return
+    raise AssertionError("Fixture controller already has owned children")
+
+
+def cleanup_failed_fixture(p):
+    # The only child at admission was the freshly launched test driver.
+    # Graceful production cleanup first, then bounded exact pidfd escalation.
+    identity=batch.child_identity(p.pid)
+    if p.poll() is None:
+        if identity is None or identity[0]!=os.getpid():
+            raise AssertionError("Fixture driver ownership unavailable")
+        batch.signal_owned_child(p.pid,identity,signal.SIGTERM)
+        try:p.wait(timeout=15)
+        except subprocess.TimeoutExpired:
+            batch.signal_owned_child(p.pid,identity,signal.SIGKILL)
+            p.wait(timeout=5)
+    # Driver was reaped. Its orphaned descendants are now our direct children
+    # under the isolated fixture subreaper; never trust a marker as ownership.
+    deadline=time.monotonic()+5
+    while time.monotonic()<deadline:
+        try:pid,_=os.waitpid(-1,os.WNOHANG)
+        except ChildProcessError:return
+        if pid:continue
+        for pid,identity in batch.owned_children().items():
+            batch.signal_owned_child(pid,identity,signal.SIGKILL)
+        time.sleep(.01)
+    raise AssertionError("Failed fixture did not reap all owned children")
+
+
+@contextlib.contextmanager
+def fixture_failure_guard(launch):
+    # Only this serial, isolated test may spawn children during this scope.
+    # No cleanup may run before the caller's original success assertions.
+    require_isolated_fixture()
+    with fixture_subreaper():
+        p=launch()
+        try:
+            yield p
+            require_isolated_fixture()
+        except BaseException as primary:
+            errors=[primary]
+            try:cleanup_failed_fixture(p)
+            except BaseException as cleanup:errors.append(cleanup)
+            for pipe in (p.stdout,p.stderr):
+                if pipe is not None:
+                    try:pipe.close()
+                    except BaseException as cleanup:errors.append(cleanup)
+            if len(errors)>1:
+                raise BaseExceptionGroup("Fixture failure and cleanup failure",errors) from None
+            raise
+        else:
+            for pipe in (p.stdout,p.stderr):
+                if pipe is not None:pipe.close()
+
+
 def cleanup_detached_fixture(path):
     for marker in path.glob("*.grandchild.birth"):
         pid,ticks=map(int,marker.read_text().split())
@@ -63,6 +123,15 @@ def cleanup_detached_fixture(path):
         else:raise AssertionError('Fixture child did not reap')
 
 
+
+def publish_marker(name, value):
+    # The observer must see the complete marker or no marker at all.
+    # The sibling temporary suffix is outside both marker and birth scans.
+    path=Path(name)
+    pending=path.with_name(path.name+".pending")
+    pending.write_text(value)
+    os.replace(pending,path)
+
 def jobs(directory, mode):
     # Write owned PID markers (and optional real child PID) before sleeping.
     out=[]
@@ -72,22 +141,23 @@ def jobs(directory, mode):
         if mode in ("fatal","interrupt","parent-death","hard-helper-death","post-wait"):
             delay=.45 if mode=="fatal" and name=="ordinary" else 30
             if name=="finite" and mode!="hard-helper-death":
-                extra="p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)']);pathlib.Path('finite.grandchild').write_text(str(p.pid));"
+                extra="p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)']);publish_marker('finite.grandchild',str(p.pid));"
             if mode=="post-wait" and name=="ordinary":
                 delay=.45
-                extra="p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)']);pathlib.Path('ordinary.grandchild').write_text(str(p.pid));"
+                extra="p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)']);publish_marker('ordinary.grandchild',str(p.pid));"
         if (mode,name) in (("detached-normal","ordinary"),("detached-fatal","finite")):
             extra=("p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(30)'],start_new_session=True);"
-                   f"pathlib.Path({(name+'.grandchild')!r}).write_text(str(p.pid));"
+                   f"publish_marker({(name+'.grandchild')!r},str(p.pid));"
                    "f=pathlib.Path('/proc',str(p.pid),'stat').read_text().rsplit(')',1)[1].split();"
-                   f"pathlib.Path({(name+'.grandchild.birth')!r}).write_text(str(p.pid)+' '+f[19]);")
+                   f"publish_marker({(name+'.grandchild.birth')!r},str(p.pid)+' '+f[19]);")
             delay=30 if mode=="detached-fatal" else .25
         if mode=="detached-fatal" and name=="ordinary":delay=.5
         if mode=="late-clean" and name=="finite":
             extra="exec(\"while not pathlib.Path('finite.release').exists():time.sleep(.005)\");"
             delay=1.2
-        code=("import os,pathlib,subprocess,sys,time;"
-              f"pathlib.Path({name+'.pid'!r}).write_text(str(os.getpid()));"
+        code=("import os,pathlib,subprocess,sys,time\nfrom pathlib import Path\n"
+              +inspect.getsource(publish_marker)
+              +f"\npublish_marker({name+'.pid'!r},str(os.getpid()));"
               +extra+f"time.sleep({delay});"
               +("sys.exit(7)" if (mode in ("fatal","detached-fatal") and name=="ordinary") or (mode=="finite-error" and name=="finite") else "print(sys.stdin.read(),end='')"))
         out.append({"name":name,"file":sys.executable,"args":["-B","-c",code],
@@ -118,6 +188,38 @@ class Controls(unittest.TestCase):
         end=time.monotonic()+5
         while len(self.markers(directory))<count and time.monotonic()<end:time.sleep(.05)
         self.assertGreaterEqual(len(self.markers(directory)),count)
+
+    def test_marker_publication_never_exposes_partial_final_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp);final=path/"ordinary.pid";pending=path/"ordinary.pid.pending"
+            original_write=Path.write_text
+            def paused_write(target,value):
+                self.assertEqual(target,pending)
+                # Deterministically observe the create/truncate window which
+                # formerly made int(read_text()) see an empty final marker.
+                with target.open("w") as file:
+                    self.assertTrue(pending.is_file())
+                    self.assertFalse(final.exists())
+                    self.assertEqual(self.markers(path),[])
+                    file.write(value)
+            with patch.object(Path,"write_text",paused_write):
+                publish_marker(final,"123")
+            self.assertEqual(self.markers(path),[123])
+            self.assertFalse(pending.exists())
+            birth_marker=path/"ordinary.grandchild.birth"
+            publish_marker(birth_marker,"123 456")
+            self.assertEqual(birth_marker.read_text(),"123 456")
+            self.assertEqual(self.markers(path),[123])
+            # A publisher interrupted before replace is not a committed marker.
+            interrupted=path/"finite.grandchild"
+            with patch.object(os,"replace",side_effect=InterruptedError("before publish")):
+                with self.assertRaises(InterruptedError):publish_marker(interrupted,"456")
+            self.assertFalse(interrupted.exists())
+            self.assertTrue((path/"finite.grandchild.pending").is_file())
+            self.assertEqual(self.markers(path),[123])
+            # A malformed committed marker is still a hard failure; no poll skip.
+            original_write(path/"manifest.pid","")
+            with self.assertRaises(ValueError):self.markers(path)
     def test_caps_exact_fresh_outputs_and_no_live_workers(self):
         for cap in (1,2):
             with self.subTest(cap=cap),tempfile.TemporaryDirectory() as tmp:
@@ -213,11 +315,29 @@ class Controls(unittest.TestCase):
     def test_fatal_sibling_and_graceful_interrupt_reap_groups(self):
         for mode in ("fatal","interrupt","post-wait"):
             with self.subTest(mode=mode),tempfile.TemporaryDirectory() as tmp:
-                path=Path(tmp);p=self.launch(path,mode,2);self.wait_for_markers(path,3)
-                if mode=="interrupt":p.terminate()
-                out,err=p.communicate(timeout=15)
-                self.assertNotEqual(p.returncode,0);self.assertTrue(await_absent(self.markers(path)),err.decode())
-                self.assertFalse((path/"manifest.pid").exists())
+                path=Path(tmp)
+                with fixture_failure_guard(lambda:self.launch(path,mode,2)) as p:
+                    self.wait_for_markers(path,3)
+                    if mode=="interrupt":p.terminate()
+                    out,err=p.communicate(timeout=15)
+                    self.assertNotEqual(p.returncode,0);self.assertTrue(await_absent(self.markers(path)),err.decode())
+                    self.assertFalse((path/"manifest.pid").exists())
+
+    def test_intentional_fixture_failure_reaps_owned_driver_and_children(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)
+            with self.assertRaisesRegex(ValueError,"intentional fixture assertion"):
+                with fixture_failure_guard(lambda:self.launch(path,"interrupt",2)) as p:
+                    self.wait_for_markers(path,3)
+                    identities={pid:birth(pid) for pid in [p.pid,*self.markers(path)]}
+                    self.assertEqual(len(identities),4)
+                    self.assertTrue(all(ticks is not None for ticks in identities.values()))
+                    raise ValueError("intentional fixture assertion")
+            self.assertIsNotNone(p.returncode)
+            self.assertTrue(p.stdout.closed and p.stderr.closed)
+            for pid,ticks in identities.items():
+                self.assertNotEqual(birth(pid),ticks,"owned process or unreaped zombie")
+            require_isolated_fixture()
     def test_wrong_parent_rejects_before_launch(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp);p=self.launch(path,"okay",2,1);out,err=p.communicate(timeout=10)
