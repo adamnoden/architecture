@@ -14,11 +14,9 @@ flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
   subgraph g_SHARED["Shared integration gates"]
     direction TB
-    n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>READY</b>"]
-    n_ADE_MIXED_NOMINAL_DRAFT["ADE-MIXED-NOMINAL-DRAFT<br/>Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history<br/><b>BLOCKED</b>"]
+    n_ADE_MIXED_NOMINAL_DRAFT["ADE-MIXED-NOMINAL-DRAFT<br/>Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history<br/><b>READY</b>"]
     n_CCR_HAD_ADE_PLANT_PROJECTION["CCR-HAD-ADE-PLANT-PROJECTION<br/>Correlate a separately authored Plant-only native comparison with one private mixed nominal draft<br/><b>BLOCKED</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
-    n_PCO_NATIVE_FLOOR_SCHEDULER["PCO-NATIVE-FLOOR-SCHEDULER<br/>Integrate the measured opt-in native floor scheduler with current source-bound proofs<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -118,7 +116,6 @@ flowchart LR
     n_PHY_02["PHY-02<br/>Selective floor-access physical research<br/><b>HELD</b>"]
     n_PHY_04["PHY-04<br/>Wall/ceiling movement-junction build and test<br/><b>READY</b>"]
   end
-  n_ADE_JOINED_WALL_DRAFT --> n_ADE_MIXED_NOMINAL_DRAFT
   n_ADE_MIXED_NOMINAL_DRAFT --> n_CCR_HAD_ADE_PLANT_PROJECTION
   n_HRS_SYNTHESIS --> n_CCR_CURRENT_RELEASE
   n_ADE_DETAILS --> n_CCR_CURRENT_RELEASE
@@ -211,12 +208,10 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
-  class n_ADE_JOINED_WALL_DRAFT ready;
-  class n_ADE_MIXED_NOMINAL_DRAFT blocked;
+  class n_ADE_MIXED_NOMINAL_DRAFT ready;
   class n_CCR_HAD_ADE_PLANT_PROJECTION blocked;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_PCO_CI_SHADOW_V2 ready;
-  class n_PCO_NATIVE_FLOOR_SCHEDULER ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -283,8 +278,8 @@ flowchart LR
     direction TB
     n_CCR_PLANT_PAVILION_EDIT["CCR-PLANT-PAVILION-EDIT<br/>Replay a saved Plant opening edit against the pavilion comparison in the shared compiler and CLI<br/><b>DONE</b>"]
     n_CCR_JOINED_WALL_EDIT["CCR-JOINED-WALL-EDIT<br/>Replay one registered joined-wall edit through the nominal compiler and draft history<br/><b>DONE</b>"]
-    n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>READY</b>"]
-    n_ADE_MIXED_NOMINAL_DRAFT["ADE-MIXED-NOMINAL-DRAFT<br/>Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history<br/><b>BLOCKED</b>"]
+    n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>DONE</b>"]
+    n_ADE_MIXED_NOMINAL_DRAFT["ADE-MIXED-NOMINAL-DRAFT<br/>Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history<br/><b>READY</b>"]
     n_CCR_HAD_ADE_PLANT_PROJECTION["CCR-HAD-ADE-PLANT-PROJECTION<br/>Correlate a separately authored Plant-only native comparison with one private mixed nominal draft<br/><b>BLOCKED</b>"]
     n_CCR_CURRENT_SOURCE["CCR-CURRENT-SOURCE<br/>Implement one versioned current-design snapshot and inventory active consumers<br/><b>DONE</b>"]
     n_CCR_STRUCTURE_INTEGRATION["CCR-STRUCTURE-INTEGRATION<br/>Integrate active structural computations through current-source parameters and methods<br/><b>DONE</b>"]
@@ -294,7 +289,7 @@ flowchart LR
     n_CCR_CURRENT_GALLERY["CCR-CURRENT-GALLERY<br/>Route public floor plans and occupied service drawings through the current compiler<br/><b>DONE</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_PCO_CI_VALIDATION_MAINTENANCE["PCO-CI-VALIDATION-MAINTENANCE<br/>Check saved engineering bindings and publication patterns before expensive validation<br/><b>DONE</b>"]
-    n_PCO_NATIVE_FLOOR_SCHEDULER["PCO-NATIVE-FLOOR-SCHEDULER<br/>Integrate the measured opt-in native floor scheduler with current source-bound proofs<br/><b>READY</b>"]
+    n_PCO_NATIVE_FLOOR_SCHEDULER["PCO-NATIVE-FLOOR-SCHEDULER<br/>Integrate the measured opt-in native floor scheduler with current source-bound proofs<br/><b>DONE</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
     n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
     n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
@@ -1051,8 +1046,8 @@ flowchart LR
   class n_ACO_04 done;
   class n_CCR_PLANT_PAVILION_EDIT done;
   class n_CCR_JOINED_WALL_EDIT done;
-  class n_ADE_JOINED_WALL_DRAFT ready;
-  class n_ADE_MIXED_NOMINAL_DRAFT blocked;
+  class n_ADE_JOINED_WALL_DRAFT done;
+  class n_ADE_MIXED_NOMINAL_DRAFT ready;
   class n_CCR_HAD_ADE_PLANT_PROJECTION blocked;
   class n_CCR_PLAN done;
   class n_CCR_STAIR done;
@@ -1078,7 +1073,7 @@ flowchart LR
   class n_PCO_CI_SHADOW done;
   class n_PCO_CI_VALIDATION_MAINTENANCE done;
   class n_PCO_CI_SHADOW_V2 ready;
-  class n_PCO_NATIVE_FLOOR_SCHEDULER ready;
+  class n_PCO_NATIVE_FLOOR_SCHEDULER done;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;

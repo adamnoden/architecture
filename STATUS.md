@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 14 · **Active:** 0 · **Blocked:** 33 · **Held:** 2 · **Done:** 176 · **Cancelled:** 0
+**Structurally ready:** 13 · **Active:** 0 · **Blocked:** 32 · **Held:** 2 · **Done:** 178 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -21,9 +21,8 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Owner | Completion would immediately unlock |
 |---|---|---|---|
-| `ADE-JOINED-WALL-DRAFT` | Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity | ADE / CCR | ADE-MIXED-NOMINAL-DRAFT |
+| `ADE-MIXED-NOMINAL-DRAFT` | Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history | ADE / CCR | CCR-HAD-ADE-PLANT-PROJECTION |
 | `PCO-CI-SHADOW-V2` | Qualify source-preserving weighted compiler health shadow partitions | PCO | — |
-| `PCO-NATIVE-FLOOR-SCHEDULER` | Integrate the measured opt-in native floor scheduler with current source-bound proofs | PCO / CCR / STR / PUB | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `RWT-FAILURE-REPLAY` | Compare failed outlets and replay pre-site receiving boundaries | RWT / CCR | — |
@@ -48,7 +47,6 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 
 | Node | Work | Direct blockers |
 |---|---|---|
-| `ADE-MIXED-NOMINAL-DRAFT` | Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history | ADE-JOINED-WALL-DRAFT |
 | `CCR-HAD-ADE-PLANT-PROJECTION` | Correlate a separately authored Plant-only native comparison with one private mixed nominal draft | ADE-MIXED-NOMINAL-DRAFT |
 | `CCR-CURRENT-RELEASE` | Eliminate historical fallback and split current models from all active final outputs | HRS-SYNTHESIS, ADE-DETAILS, ADE-SCHEDULES, ADE-EVIDENCE |
 | `HAD-OWNER-DESIGN-REVIEW` | Receive the owner’s decision on the coordinated architectural design | TRIAD-GATE |
