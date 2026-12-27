@@ -322,6 +322,30 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
     assert.equal(document.bindings.implementations[key], blob)
     rebound.bindings.implementations[key] = blob
   }
+  // The bounded native scheduler changes only floor transport/provenance,
+  // not the deliberately historical stair stage. Review these exact six
+  // wrapper changes; any other source drift must still fail closed below.
+  const schedulerDisciplines = [
+    ['str-finite-joint-development', 'b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b', 'b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7'],
+    ['str-masonry-frame-comparison', '8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d', '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7'],
+  ] as const
+  for (const [key, before, after] of schedulerDisciplines) {
+    assert.equal(rebound.bindings.disciplines[key], before)
+    assert.equal(document.bindings.disciplines[key], after)
+    rebound.bindings.disciplines[key] = after
+  }
+  const schedulerImplementations = [
+    ['compiler/reference-house/current-design/structural-current-finite-joint.ts', '4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e', 'd31bf745b8f54c783b15de3612a113626c27cd25'],
+    ['compiler/reference-house/current-design/structural-floor-interface-adapter.ts', '1dcedb315d084683ce9f423029cc1e260e7ff34f', 'c05086aa26928c67d26c23ae51c31c5b90c54c47'],
+    ['compiler/reference-house/current-design/structural-floor-native-batch.ts', undefined, 'a3cd29f45d833c7beba23d957657bc73dde79f6e'],
+    ['compiler/reference-house/current-design/structural-floor-section.ts', 'bc74cf0217b80be3e8a2a45f38211814362732ef', '4667f17e6c418ae3b16c3beb014d91afc1c25bd7'],
+  ] as const
+  for (const [key, before, after] of schedulerImplementations) {
+    assert.equal(Object.hasOwn(rebound.bindings.implementations, key), before !== undefined)
+    assert.equal(rebound.bindings.implementations[key], before)
+    assert.equal(document.bindings.implementations[key], after)
+    rebound.bindings.implementations[key] = after
+  }
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
