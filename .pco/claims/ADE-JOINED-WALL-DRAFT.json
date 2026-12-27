@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-JOINED-WALL-DRAFT",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7a71d6ac-22ec-4614-9e4d-707e9caff9a5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-27T02:03:56.000Z",
-  "heartbeatAt": "2026-12-27T02:08:37.000Z",
-  "expiresAt": "2026-12-27T06:08:37.000Z",
+  "heartbeatAt": "2026-12-27T03:57:00.000Z",
+  "expiresAt": "2026-12-27T03:57:00.000Z",
   "branch": "work/ade-joined-wall-draft-g2-20261227",
   "note": "Private Study-Cloak joined draft, source compatibility, native and browser history only. No mixed or public admission.",
   "predecessor": {
@@ -37,5 +37,7 @@
   "checkpoint": {
     "evidence": "PR #1900 a8afad4f, fresh six-state parity, 10 private, 4 engine, 12 source and 190 project controls. Scheduler #1897 evidence only.",
     "next": "Require review, all protected checks, separate live preflights and exact merged tree before separate releases."
-  }
+  },
+  "releasedAt": "2026-12-27T03:57:00.000Z",
+  "releaseReason": "handoff"
 }
