@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-CI-HEALTH-COLD-FANOUT",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-28T19:36:43.885Z",
+  "heartbeatAt": "2026-12-28T19:36:43.885Z",
+  "expiresAt": "2026-12-28T23:36:43.885Z",
+  "checkpoint": {
+    "evidence": "Issue #1914 records decision before CAS, prerequisites complete, dispatcher safe.",
+    "next": "Register one manual node, verify protected checks and review, preflight and handoff."
+  },
+  "branch": "work/pco-cold-fanout-registry-g1-20261228",
+  "note": "#1914 exceptional absent-node registry only on cce341db. Temporary fail-closed dispatch acknowledged. No implementation."
+}
