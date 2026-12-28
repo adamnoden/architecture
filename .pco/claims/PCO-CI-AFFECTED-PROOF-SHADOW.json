@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-AFFECTED-PROOF-SHADOW",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "f36a250f-c8d6-4434-bb12-dcb01b08bb69",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T11:52:24.000Z",
-  "heartbeatAt": "2026-12-28T12:21:10.000Z",
-  "expiresAt": "2026-12-28T16:21:10.000Z",
+  "heartbeatAt": "2026-12-28T13:43:32.000Z",
+  "expiresAt": "2026-12-28T13:43:32.000Z",
   "checkpoint": {
     "evidence": "PR #1909 3b650189060c2c63912daf4b30bbe842fffb9036 tree 67cc61501e01d8f2e7c8fb054dff0eb48e9ffb6c live PR merge-ref reader validated on previous real attempt and 200 controls passed.",
     "next": "Verify final hosted attempt, protected checks and independent review, immediate preflight, merge and handoff. FULL_COLD."
@@ -36,5 +36,7 @@
       "next": "Await protected results and independent review before immediate preflight and guarded merge."
     }
   },
-  "pr": 1909
+  "pr": 1909,
+  "releasedAt": "2026-12-28T13:43:32.000Z",
+  "releaseReason": "handoff"
 }
