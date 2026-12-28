@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T20:50:29.000Z",
-  "heartbeatAt": "2026-12-28T21:02:09.000Z",
-  "expiresAt": "2026-12-29T01:02:09.000Z",
+  "heartbeatAt": "2026-12-28T22:27:42.000Z",
+  "expiresAt": "2026-12-28T22:27:42.000Z",
   "checkpoint": {
     "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
     "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
@@ -36,5 +36,7 @@
       "next": "Independent review, protected checks, immediate preflight, merge and handoff"
     }
   },
-  "pr": 1916
+  "pr": 1916,
+  "releasedAt": "2026-12-28T22:27:42.000Z",
+  "releaseReason": "handoff"
 }
