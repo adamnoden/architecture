@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-CI-AFFECTED-PROOF-SHADOW",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "7d9616de-a97e-4549-abb0-6eb8a7b0ce57",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-28T10:36:45.000Z",
+  "heartbeatAt": "2026-12-28T10:36:45.000Z",
+  "expiresAt": "2026-12-28T14:36:45.000Z",
+  "checkpoint": {
+    "evidence": "Issue #1907 records decision before CAS, prerequisites complete, dispatcher safe.",
+    "next": "Register one manual node, verify protections and exact-head preflight, release for handoff."
+  },
+  "branch": "work/pco-affected-proof-registry-g1-20261228",
+  "note": "#1907 exceptional absent-node registry only on 4e0f6402. Temporary fail-closed dispatch acknowledged. No implementation."
+}
