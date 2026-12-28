@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-AFFECTED-PROOF-SHADOW",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7d9616de-a97e-4549-abb0-6eb8a7b0ce57",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T10:36:45.000Z",
-  "heartbeatAt": "2026-12-28T10:40:08.000Z",
-  "expiresAt": "2026-12-28T14:40:08.000Z",
+  "heartbeatAt": "2026-12-28T11:49:35.000Z",
+  "expiresAt": "2026-12-28T11:49:35.000Z",
   "checkpoint": {
     "evidence": "PR #1908 head 139faf457dfa5e6345c354e9471490bd73db7e2b four registry paths, 190 tests, typecheck and canonical validator passed.",
     "next": "Await protected results and independent review before immediate preflight and guarded merge."
   },
   "branch": "work/pco-affected-proof-registry-g1-20261228",
   "note": "#1907 exceptional absent-node registry only on 4e0f6402. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1908
+  "pr": 1908,
+  "releasedAt": "2026-12-28T11:49:35.000Z",
+  "releaseReason": "handoff"
 }
