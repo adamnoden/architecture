@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-LIGHTING-SIX-SIBLINGS",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "0d8e67e9-9f31-4788-9c19-47a09c5e0ff6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T17:16:54.000Z",
-  "heartbeatAt": "2026-12-28T17:49:48.000Z",
-  "expiresAt": "2026-12-28T21:49:48.000Z",
+  "heartbeatAt": "2026-12-28T19:33:39.000Z",
+  "expiresAt": "2026-12-28T19:33:39.000Z",
   "checkpoint": {
     "evidence": "PR #1913 7893152766642685f8c69747b599b48f1b5ba012, local six cases 802.965s to 406.035s, dependent 15 outputs and seven STR replays verified",
     "next": "Exact protected validation, independent review, immediate canonical preflight, merge and release"
@@ -36,5 +36,7 @@
       "next": "Independent review, ordinary protected checks, immediate preflight, merge and release"
     }
   },
-  "pr": 1913
+  "pr": 1913,
+  "releasedAt": "2026-12-28T19:33:39.000Z",
+  "releaseReason": "completed"
 }
