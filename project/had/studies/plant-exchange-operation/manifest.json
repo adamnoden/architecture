@@ -772,5 +772,135 @@
         }
       }
     ]
+  },
+  "lightingSixSiblingSourceAccountReplay": {
+    "recordedAt": "2026-12-28T17:39:32.346Z",
+    "baselineHead": "918c8b56a7bf8bd9dcfc80fd5a9372e930c9aba2",
+    "baselineManifestSha256": "97c9774a861531ac0fa7d936b16490490829f554b8f79b7f4ecdab58d443800e",
+    "baselineCurrentFiles": {
+      "existing.document.json": "1ecd5bba3186dcb471d7400119a2a71b809b15914a17e31090fb4ece15ce383d",
+      "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+      "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+      "failing.document.json": "45363815dbe75d7b34ae098ab607cb839c7997f394284654f0d5fa4c88fce1fe",
+      "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+      "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+      "wider.document.json": "29010370afa3aff5ad44ce066c99d3cf9ba183d7f615e06aba51c8fdd880489e",
+      "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+      "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+    },
+    "replayHead": "606e66ec029d1c3eeab7f670296dcc4afc40208b",
+    "replayTree": "a25732eceb1a4ddc3982dd6db150e97150b396df",
+    "sourceAccountSha256": "1f33081e350c3943353c0c0a7c94415b2f1eb9290d512d14a8911e2b71ff563e",
+    "reviewedImplementationBindingUpdates": {},
+    "reviewedDisciplineBindingUpdates": {},
+    "ordinaryCliReplays": 3,
+    "byteIdenticalReviewAndSvgOutputs": 6,
+    "physicalOperationDemonstrated": false,
+    "loadCapacityQualified": false,
+    "installedAcceptance": false,
+    "cases": [
+      {
+        "name": "existing",
+        "oldDocumentSha256": "1ecd5bba3186dcb471d7400119a2a71b809b15914a17e31090fb4ece15ce383d",
+        "currentDocumentSha256": "1ecd5bba3186dcb471d7400119a2a71b809b15914a17e31090fb4ece15ce383d",
+        "reviewSha256": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+        "svgSha256": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+        "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1165,
+          1205
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/existing.document.json"
+          ],
+          "executionStartedAt": "2026-12-28T17:38:33.103788Z",
+          "elapsedSeconds": 20.26822526199976,
+          "returncode": 0,
+          "maxRssKiB": 522896,
+          "reproducedAt": "2026-12-28T17:38:53.372159Z",
+          "bundleSha256": "56594301ff9aabde9145694a3bc3e5a3f6a90873eedf0f77b0b6b7b3b0055269",
+          "documentSha256": "1ecd5bba3186dcb471d7400119a2a71b809b15914a17e31090fb4ece15ce383d"
+        }
+      },
+      {
+        "name": "failing",
+        "oldDocumentSha256": "45363815dbe75d7b34ae098ab607cb839c7997f394284654f0d5fa4c88fce1fe",
+        "currentDocumentSha256": "45363815dbe75d7b34ae098ab607cb839c7997f394284654f0d5fa4c88fce1fe",
+        "reviewSha256": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+        "svgSha256": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+        "sourceDigest": "ece7cdebd5147b01db97ed68f4b0132654fa23b35cca78d499c037eba6412e83",
+        "geometryState": [
+          "REJECT",
+          "REJECT"
+        ],
+        "eastAfterSettingMm": [
+          -435,
+          -395
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/failing.document.json"
+          ],
+          "executionStartedAt": "2026-12-28T17:38:53.375516Z",
+          "elapsedSeconds": 19.17190815700087,
+          "returncode": 0,
+          "maxRssKiB": 514600,
+          "reproducedAt": "2026-12-28T17:39:12.547701Z",
+          "bundleSha256": "d8eb4eb17a399f8f5793ef6ac7608e13a0a8e08b950c25f252d43efefbbdfb24",
+          "documentSha256": "45363815dbe75d7b34ae098ab607cb839c7997f394284654f0d5fa4c88fce1fe"
+        }
+      },
+      {
+        "name": "wider",
+        "oldDocumentSha256": "29010370afa3aff5ad44ce066c99d3cf9ba183d7f615e06aba51c8fdd880489e",
+        "currentDocumentSha256": "29010370afa3aff5ad44ce066c99d3cf9ba183d7f615e06aba51c8fdd880489e",
+        "reviewSha256": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+        "svgSha256": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef",
+        "sourceDigest": "74909aed7aabdb351da8fc2ac3f082f7d7f84f7dc41fd9b0548ab5930b08afad",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1365,
+          1405
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/wider.document.json"
+          ],
+          "executionStartedAt": "2026-12-28T17:39:12.550284Z",
+          "elapsedSeconds": 19.172679923998658,
+          "returncode": 0,
+          "maxRssKiB": 504696,
+          "reproducedAt": "2026-12-28T17:39:31.723050Z",
+          "bundleSha256": "4e08eba9c3e384d6cf910a969eeb173111fdc5666ca34accaba45ac52c8186d7",
+          "documentSha256": "29010370afa3aff5ad44ce066c99d3cf9ba183d7f615e06aba51c8fdd880489e"
+        }
+      }
+    ]
   }
 }

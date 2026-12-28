@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
-  "baselineMain": "fce06b5ee4522d556b468026ed78125b9e601ba9",
-  "recordedAt": "2026-12-27T12:02:57.935Z",
+  "baselineMain": "918c8b56a7bf8bd9dcfc80fd5a9372e930c9aba2",
+  "recordedAt": "2026-12-28T17:39:32.268Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "a07298c9faba5c83ad520b37883294651a7075b7",
     "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
@@ -10,7 +10,7 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "90215e0b4bac92823e8d3e5e9a4578cffdd4d85d",
+    "project/ccr/studies/source-coverage.json": "d35d12f5483ea6f5284f0e2682dd146aceed9105",
     "compiler/reference-house/current-design/east-ground-warning.ts": "429819186ddae8dc04280791434ec6576a8f502c",
     "compiler/reference-house/current-design/stair-route.ts": "c2f0bf5e4ca526bbc063b6850283615207c46b94",
     "compiler/publication-drawing-v2/svg.ts": "55f7d764aed56638cc97400f69ef69a5c2c20a5b",
@@ -28,16 +28,16 @@
         "plan": "5df49bdbbc45b4f974a80935892b74b6f8a80bc30d69a5f3a8430f48d57fd292",
         "section": "71b0908e6423540fe8aceb31a081a6491dd665b14145dc4f2188990b970ebbf2"
       },
-      "reproducedAt": "2026-12-27T12:02:33.358557Z",
-      "executionStartedAt": "2026-12-27T12:02:24.868338Z",
+      "reproducedAt": "2026-12-28T17:38:20.590658Z",
+      "executionStartedAt": "2026-12-28T17:38:14.416231Z",
       "bundleSha256": "dc51b9e403a10e271f24a96cd9a0837631eac6abacf09b57d474910782d6b112",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 8.489467336970847,
-      "maximumChildRssKiB": 517884
+      "executionWallSeconds": 6.173958980998577,
+      "maximumChildRssKiB": 517064
     },
     "higher-rims": {
       "documentSha256": "b8b43e15b8484feeb41b01845ef58c2d56b534125d7512e1c43cf70756e14094",
@@ -48,16 +48,16 @@
         "plan": "b731c6bf60a33ef84a9ff42917c6a389b41b0cbc2fb3251f6bb53d6b0184710f",
         "section": "486a7ee439cd80012a8c7062fc315df2b7cb27d948d0be7235ff1d4beea7938b"
       },
-      "reproducedAt": "2026-12-27T12:02:40.742500Z",
-      "executionStartedAt": "2026-12-27T12:02:33.360892Z",
+      "reproducedAt": "2026-12-28T17:38:26.444700Z",
+      "executionStartedAt": "2026-12-28T17:38:20.594006Z",
       "bundleSha256": "dc419fb0215245e1cf5488aed6b1b5891126a9efd3c7cd77a46e63745b849849",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 7.381462512013968,
-      "maximumChildRssKiB": 505244
+      "executionWallSeconds": 5.850522707998607,
+      "maximumChildRssKiB": 471752
     },
     "low-rims": {
       "documentSha256": "886ee528e0fdf7c36fc4d7232471d6c950229d54031c53943de0a5bca83ae2fe",
@@ -68,16 +68,16 @@
         "plan": "61aa652d420d788ea795e39ea8e2bc4df9ad71fb6c7c96d9797534fdaac55888",
         "section": "c9acf7d53892ad3d505ea3ff83cf7d274cb0f3a1abdcc5d8fe1c43bae40fcad2"
       },
-      "reproducedAt": "2026-12-27T12:02:53.132000Z",
-      "executionStartedAt": "2026-12-27T12:02:40.745066Z",
+      "reproducedAt": "2026-12-28T17:38:33.101378Z",
+      "executionStartedAt": "2026-12-28T17:38:26.446654Z",
       "bundleSha256": "2fd04175dda45025c22ae08a971f8589b501e0c40ecd163ac98ccd98c86ec40a",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 12.38670470402576,
-      "maximumChildRssKiB": 504972
+      "executionWallSeconds": 6.654645975002495,
+      "maximumChildRssKiB": 493972
     }
   },
   "wholeRouteAdmission": "withheld",
@@ -87,20 +87,10 @@
     "regeneratedResultJsonAndSvgOutputs": 9,
     "identicalResultJsonAndSvgOutputs": 9,
     "normalReaderBindingChecks": 3,
-    "staleOriginalRejections": 3,
-    "authoredDesignStagesDefaults": "Preserved all designs, stages and authored defaults. Only the IAS lighting family and cable-path implementation identities changed.",
-    "reviewedImplementationBindingUpdates": {
-      "compiler/reference-house/current-design/assemblies/study-cable-installation.ts": {
-        "before": "f15c735ed7779bda3cde480d8bc0ab6d65438bda",
-        "after": "f3c6d208f366a40937089d457b243dd67d5f6460"
-      }
-    },
-    "reviewedDisciplineBindingUpdates": {
-      "ias-study-lighting": {
-        "before": "40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4",
-        "after": "8b228c0baa50d56e26777034375412b8c7bf642031ce7167de774185115b5ec5"
-      }
-    },
+    "staleOriginalRejections": 0,
+    "authoredDesignStagesDefaults": "Preserved all designs, stages and authored defaults. All saved inputs, implementation and discipline bindings are unchanged.",
+    "reviewedImplementationBindingUpdates": {},
+    "reviewedDisciplineBindingUpdates": {},
     "exactHeadHostedHealth": "Local replay evidence only. Final integrated head requires independent protected validation.",
     "physicalEventPerformed": false,
     "replayCommands": [
@@ -110,8 +100,8 @@
     ],
     "schedulerMode": "Serial default (STR_FLOOR_NATIVE_WORKERS unset)."
   },
-  "integrationBaseline": "fce06b5ee4522d556b468026ed78125b9e601ba9",
-  "previousReceiptRecordedAt": "2026-12-26T16:37:15.296947Z",
+  "integrationBaseline": "918c8b56a7bf8bd9dcfc80fd5a9372e930c9aba2",
+  "previousReceiptRecordedAt": "2026-12-27T12:02:57.935Z",
   "historicalEvidence": {
     "acceptedMain": "0d9940a84ae897f5909cb67131e751c83dec3f4a",
     "failedIndependentTerritoriesHead": "124a965aa3fd2ac8c84da005cfe52da7b4d424fc",
@@ -148,11 +138,18 @@
       "head": "fce06b5ee4522d556b468026ed78125b9e601ba9",
       "receiptSha256": "a0ab52e3bdb5699947865a7ab0b205ebac71efa310be02285a287e9afd84575f",
       "recordedAt": "2026-12-26T16:37:15.296947Z"
+    },
+    "beforeLightingSixSiblings": {
+      "head": "918c8b56a7bf8bd9dcfc80fd5a9372e930c9aba2",
+      "receiptBlob": "011ad0295663b6374745dd76ed6da06a237a480e",
+      "replayHead": "3e0235e3cabd926a3530854b969c20dfe2b808bd",
+      "receiptSha256": "fa7a95964f50552357f1a70a0b91b3b90660a6c909c06ad4728e81785a045a67",
+      "recordedAt": "2026-12-27T12:02:57.935Z"
     }
   },
-  "replayHead": "3e0235e3cabd926a3530854b969c20dfe2b808bd",
-  "replayTree": "46d7582fabf2d498adb9c05e6a16f97545b2250d",
-  "replayCodeBaselineHead": "3e0235e3cabd926a3530854b969c20dfe2b808bd",
-  "replaySource": "Ordinary CLI bundles for all three saved rim cases after the cable-path geometry and IAS lighting binding updates. No warning stage in the saved rim cases.",
+  "replayHead": "606e66ec029d1c3eeab7f670296dcc4afc40208b",
+  "replayTree": "a25732eceb1a4ddc3982dd6db150e97150b396df",
+  "replayCodeBaselineHead": "606e66ec029d1c3eeab7f670296dcc4afc40208b",
+  "replaySource": "Ordinary CLI bundles for all three saved rim cases after the IAS consumer and producer-check inventory update. No warning stage in the saved rim cases.",
   "replayWorkspaceState": "Clean replay input commit before output receipts. Each result, plan and section was extracted or rendered from its new bundle and compared with the prior main bytes."
 }
