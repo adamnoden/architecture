@@ -62,8 +62,18 @@ class PilotTests(unittest.TestCase):
 
     def test_role_and_command(self):
         report = dict(schema="affected-proof-cold-shadow/2", decision="FULL_COLD", reuseAuthorized=False,
-                      source={"event": "pull_request"}, machine="x86_64", roles={
+                      source={"event": "pull_request"}, machine="x86_64", kernel="test", baseline={}, roles={
                           "identity": {"projected": {}, "argv": pilot.COMMANDS["outward"]}, "outward": {}})
+        role = report["roles"]["identity"]
+        role.update(inputs={}, observation={}, projectionSeconds=1, version="v24.24.0",
+                    ordinary=dict(exit=0, stdout="", stderr="", seconds=1, scratchSummary={}),
+                    projected=dict(exit=0, stdout="", stderr="", seconds=1, image="", files={}, environment={}))
+        with self.assertRaisesRegex(ValueError, "wrong command"):
+            attest.check_report(json.dumps(report).encode(), report["source"])
+        role["ordinary"]["temporaryFiles"] = ["private-scratch-label/cache"]
+        with self.assertRaisesRegex(ValueError, "ordinary result fields"):
+            attest.check_report(json.dumps(report).encode(), report["source"])
+        del role["ordinary"]["temporaryFiles"]
         for replacement in ({"roles": {}}, {"source": {"event": "push"}}, {"reuseAuthorized": True},
                             {"decision": "REUSE"}, {"roles": {"outward": {}}}, {}):
             with self.assertRaises(ValueError):
@@ -147,7 +157,8 @@ class PilotTests(unittest.TestCase):
             (source / "alias").symlink_to("input")
 
             def read():
-                (scratch / "cache").write_bytes((source / "ignored").read_bytes())
+                (scratch / "private-scratch-label").mkdir()
+                (scratch / "private-scratch-label" / "cache").write_bytes((source / "ignored").read_bytes())
                 return (source / "input").read_bytes()
 
             value, report = effects.measure(source, scratch, {"input"}, read)
@@ -157,7 +168,16 @@ class PilotTests(unittest.TestCase):
             self.assertEqual(report["checkout"]["aliases"], 1)
             self.assertEqual(report["scratch"]["files"], 1)
             self.assertGreaterEqual(report["scratchChangedEntries"], 1)
-            for edit in (dict(closure="COMPLETE"), dict(limits=[]), dict(after=report["scratch"]),
+            summary = effects.scratch_summary(report)
+            effects.validate_scratch_summary(summary, report)
+            self.assertEqual(summary["files"], 1)
+            self.assertNotIn("private-scratch-label", json.dumps([report, summary]))
+            for delta in (dict(paths=["private-scratch-label/cache"]), dict(files=True),
+                          dict(files=2), dict(inventorySHA256="0"*64)):
+                with self.subTest(delta=delta), self.assertRaises(ValueError):
+                    effects.validate_scratch_summary(summary | delta, report)
+            for edit in (dict(rawPath="private"), dict(scratch=report["scratch"] | {"label": "private"}),
+                         dict(closure="COMPLETE"), dict(limits=[]), dict(after=report["scratch"]),
                          dict(observed=[]), dict(observed=["input", "unknown"]), dict(outsideCount=0),
                          dict(scratchChangedEntries=-1), dict(elapsedSeconds=float("inf"))):
                 with self.subTest(edit=edit), self.assertRaises(ValueError):
@@ -213,6 +233,47 @@ class PilotTests(unittest.TestCase):
                           dict(options=[]), dict(failures={"ENOENT": -1})):
                 with self.assertRaises(ValueError):
                     effects.validate_trace(report | delta)
+
+    def test_trace_parser_privacy(self):
+        cases = (
+            (b'openat(0, "private = -1 REDACTME next", 0) = 3', ("openat", None, False)),
+            (b'openat(0, "private = -1 ENOENT next", 0) = 3', ("openat", None, False)),
+            (b'openat(0, "private \\" ) = -1 REDACTME next", 0) = -1 EACCES (Permission denied)',
+             ("openat", "EACCES", False)),
+            (b'openat(0, "private", 0 /* ) = -1 REDACTME */) = -1 ENOENT (Missing)',
+             ("openat", "ENOENT", False)),
+            (b'private_token("secret") = -1 SECRETNAME (unknown)', ("unknown", "unknown", False)),
+            (b'openat(0</private = -1 REDACTME next>, "x", 0) = -1 ENOENT (Missing)',
+             ("openat", None, True)),
+            (b'openat(0, "unclosed = -1 REDACTME', ("openat", None, True)),
+            (b'execve("/bin/node", [], []) = 0', ("execve", None, False)),
+        )
+        for raw, expected in cases:
+            with self.subTest(raw=raw):
+                self.assertEqual(effects.trace_call(raw), expected)
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            (directory / "events.1").write_bytes(
+                b"\n".join(raw for raw, _ in cases) + b"\n+++ exited with 0 +++\n")
+            summary = effects.summarize(directory)
+        self.assertEqual(summary["failures"], {"EACCES": 1, "ENOENT": 1, "unknown": 1})
+        self.assertEqual(summary["unresolved"], 2)
+        self.assertNotIn("REDACTME", json.dumps(summary))
+        self.assertNotIn("private_token", json.dumps(summary))
+        report = dict(status="diagnostic", binary="1"*64, options=effects.TRACE, **summary)
+        effects.validate_trace(report)
+        for delta in (dict(calls={"execve": 1, "private_token": 1}),
+                      dict(failures={"SECRETNAME": 1}), dict(rawPath="private-scratch-label/cache")):
+            with self.subTest(delta=delta), self.assertRaises(ValueError):
+                effects.validate_trace(report | delta)
+
+    def test_cold_failure_diagnostic_privacy(self):
+        result = SimpleNamespace(returncode=1, stderr=b"private-scratch-label/cache", stdout=b"")
+        with patch.object(pilot.subprocess, "run", return_value=result):
+            with self.assertRaises(ValueError) as error:
+                pilot.timed(["private-command"])
+        self.assertIn("stderr bytes=", str(error.exception))
+        self.assertNotIn("private-scratch-label", str(error.exception))
 
     def test_no_local_tracer(self):
         with patch.dict("os.environ", {"RUNNER_ENVIRONMENT": "local"}):

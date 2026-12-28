@@ -119,10 +119,17 @@ def image(role, inventory, archive):
 
 def timed(command, **kwargs):
     start = time.monotonic()
-    run = subprocess.run(command, stdin=subprocess.DEVNULL, capture_output=True, timeout=900, **kwargs)
+    try:
+        run = subprocess.run(command, stdin=subprocess.DEVNULL, capture_output=True, timeout=900, **kwargs)
+    except (subprocess.TimeoutExpired, OSError):
+        raise ValueError("cold command launch or timeout failure") from None
     elapsed = time.monotonic() - start
-    need(run.returncode == 0 and not run.stderr, f"cold exit {run.returncode}: {run.stderr[:500]!r}")
-    return dict(stdout=run.stdout.decode(), stderr="", exit=0, seconds=elapsed)
+    need(run.returncode == 0 and not run.stderr, f"cold exit {run.returncode}: stderr bytes={len(run.stderr)}")
+    try:
+        stdout = run.stdout.decode()
+    except UnicodeError:
+        raise ValueError("cold command output is not UTF8") from None
+    return dict(stdout=stdout, stderr="", exit=0, seconds=elapsed)
 
 
 def projected(role, inventory):
@@ -172,7 +179,7 @@ def compare(role):
             Path.cwd(), Path(tmp), before, lambda: effects.ordinary(timed, COMMANDS[role], env))
         observed["trace"] = trace
         check_stdout(role, ordinary["stdout"].encode())
-        ordinary["temporaryFiles"] = sorted(str(p.relative_to(tmp)) for p in Path(tmp).rglob("*") if p.is_file())
+        ordinary["scratchSummary"] = effects.scratch_summary(observed)
     start = time.monotonic()
     isolated = projected(role, before)
     projected_elapsed = time.monotonic() - start

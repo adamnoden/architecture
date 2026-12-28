@@ -84,13 +84,19 @@ within the original directory set. A dropped watch, event overflow,
 transient checkout write or inventory change refuses the measurement.
 Scratch is isolated per command. The record includes a digest of remaining
 scratch contents and the number of scratch entries observed changing.
-Only reviewed input paths are reported individually.
+Only reviewed input paths are reported individually. The ordinary scratch
+summary repeats only the regular-file count and aggregate inventory digest.
+The verifier rejects older raw scratch-label lists.
 
 When the standard hosted image already supports unprivileged child tracing,
 the ordinary command runs under its stock strace with a minimal environment.
 An empty probe runs first. Unsupported tracing is explicit. A failed traced
 command is never repeated as an untraced success. Only task, syscall, error
 and unresolved-line counts plus tracer identity leave temporary storage.
+Fixed vocabularies bound syscall and errno keys. The parser recognises failure
+results only after the closing syscall parenthesis outside quoted arguments.
+Ambiguous angle annotations count as unresolved. Unknown tokens use a fixed
+category. Cold failure output retains only exit status and stderr size.
 The process observations are diagnostic. They do not establish exact path
 resolution, absence of transient reads or complete process-tree mediation.
 

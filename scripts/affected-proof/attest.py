@@ -57,14 +57,21 @@ def context():
 
 def check_report(raw, expected):
     doc = provider.strict_json(raw)
-    need(doc["schema"] == "affected-proof-cold-shadow/2" and doc["decision"] == "FULL_COLD"
+    need(set(doc) == {"schema", "decision", "reuseAuthorized", "source", "kernel", "machine", "roles", "baseline"}
+         and doc["schema"] == "affected-proof-cold-shadow/2" and doc["decision"] == "FULL_COLD"
          and doc["reuseAuthorized"] is False and doc["source"] == expected and doc["machine"] == "x86_64"
          and set(doc["roles"]) == set(COMMANDS), "wrong source, scope or authority")
     durations = {}
     inventory = {}
     for role, argv in COMMANDS.items():
         result = doc["roles"][role]
+        need(set(result) == {"argv", "version", "inputs", "ordinary", "projected", "observation", "projectionSeconds"},
+             "role fields")
         isolated = result["projected"]
+        need(set(isolated) == {"exit", "stdout", "stderr", "seconds", "image", "files", "environment"},
+             "projected result fields")
+        need(set(result["ordinary"]) == {"exit", "stdout", "stderr", "seconds", "scratchSummary"},
+             "ordinary result fields")
         need(result["argv"] == argv and isolated["environment"] == PROJECTION_ENV[role], "wrong command or environment")
         pattern = r"v24\.\d+\.\d+" if role == "identity" else r"Python 3\.12\.\d+"
         need(re.fullmatch(pattern, result["version"]), "wrong runtime")
@@ -86,6 +93,7 @@ def check_report(raw, expected):
         effects.validate_trace(result["observation"]["trace"])
         effects.validate(result["observation"], INPUTS[role], argv[-1] if role == "identity" else argv[2],
                          result["ordinary"]["seconds"])
+        effects.validate_scratch_summary(result["ordinary"]["scratchSummary"], result["observation"])
         need(type(result["projectionSeconds"]) in (float, int)
              and isolated["seconds"] <= result["projectionSeconds"] < 2400, "projection duration")
         durations[role + "/observedWall"] = result["observation"]["elapsedSeconds"]

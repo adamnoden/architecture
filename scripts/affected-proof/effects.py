@@ -5,6 +5,8 @@ Keep paths outside the reviewed input set and scratch contents out of artifacts.
 """
 from collections import Counter
 import ctypes
+import errno
+import re
 import hashlib
 import json
 import os
@@ -133,11 +135,15 @@ def measure(root, scratch, inputs, invoke):
 
 
 def validate(report, inputs, required, elapsed):
-    require(report["scope"] == "checkout-inotify/1" and report["closure"] == "UNPROVEN"
+    fields = {"scope", "checkout", "after", "observed", "outsideCount", "outsideSHA256",
+              "scratch", "scratchChangedEntries", "limits", "elapsedSeconds", "closure"}
+    require(type(report) is dict and set(report) in (fields, fields | {"trace"})
+            and report["scope"] == "checkout-inotify/1" and report["closure"] == "UNPROVEN"
             and report["limits"] == LIMITS, "unsupported observation claim")
     for key in ("checkout", "after", "scratch"):
         meta = report[key]
-        require(all(type(meta[k]) is int and meta[k] >= 0 for k in ("files", "aliases", "directories", "bytes")),
+        require(type(meta) is dict and set(meta) == {"files", "aliases", "directories", "bytes", "sha256"}
+                and all(type(meta[k]) is int and meta[k] >= 0 for k in ("files", "aliases", "directories", "bytes")),
                 "bad inventory")
         check_digest(meta["sha256"])
     require(report["checkout"] == report["after"] and report["checkout"]["files"] >= len(inputs),
@@ -154,6 +160,18 @@ def validate(report, inputs, required, elapsed):
             "observation duration")
 
 
+def scratch_summary(observation):
+    meta = observation["scratch"]
+    return {"files": meta["files"], "inventorySHA256": meta["sha256"]}
+
+
+def validate_scratch_summary(summary, observation):
+    require(type(summary) is dict and set(summary) == {"files", "inventorySHA256"}
+            and type(summary["files"]) is int and summary["files"] >= 0
+            and summary == scratch_summary(observation), "invalid scratch summary")
+    check_digest(summary["inventorySHA256"])
+
+
 def check_digest(value):
     require(isinstance(value, str) and len(value) == 64 and all(c in "0123456789abcdef" for c in value),
             "invalid inventory digest")
@@ -164,6 +182,75 @@ def check_digest(value):
 # credentials or payloads. Counts can falsify closure, never establish it.
 TRACE = ["-ff", "-q", "-yy", "-s", "0", "-e",
          "trace=%file,%process,getdents64,io_uring_setup,io_uring_register,io_uring_enter,sendmsg,recvmsg,connect"]
+
+
+# Only reviewed vocabulary may appear as a counter key, even for malformed lines.
+SYSCALLS = frozenset("""
+access acct chdir chmod chown chroot clone clone3 connect creat execve execveat
+exit exit_group faccessat faccessat2 fchdir fchmod fchmodat fchmodat2 fchown
+fchownat fstat fstat64 fstatat64 fstatfs fstatfs64 futimesat getcwd getdents
+getdents64 getxattr lgetxattr fgetxattr listxattr llistxattr flistxattr
+setxattr lsetxattr fsetxattr removexattr lremovexattr fremovexattr inotify_add_watch
+io_uring_setup io_uring_register io_uring_enter kill lchown link linkat lstat
+lstat64 mkdir mkdirat mknod mknodat mount mount_setattr move_mount name_to_handle_at
+newfstatat open openat openat2 open_by_handle_at open_tree pidfd_open
+pidfd_send_signal pivot_root readlink readlinkat recvmsg rename renameat renameat2
+rmdir sendmsg setns stat stat64 statfs statfs64 statx symlink symlinkat tgkill
+tkill truncate truncate64 umount umount2 unlink unlinkat unshare uselib utime
+utimensat utimes vfork fork wait4 waitid waitpid
+""".split())
+ERRNOS = frozenset(errno.errorcode.values()) | {
+    "EWOULDBLOCK", "EDEADLOCK", "ENOTSUP", "ERESTARTSYS", "ERESTARTNOHAND",
+    "ERESTARTNOINTR", "ERESTART_RESTARTBLOCK"}
+CALL = re.compile(rb"^([a-z][a-z0-9_]{0,63})\(")
+RESULT = re.compile(rb"^\s+=\s+\S")
+FAILED = re.compile(rb"^\s+=\s+-1(?:\s+([A-Z][A-Z0-9_]{0,63}))?(?=\s|$)")
+
+
+def trace_call(line):
+    """Find the result outside quotes, comments and nested parentheses."""
+    match = CALL.match(line)
+    if not match:
+        return None, None, True
+    token = match.group(1).decode("ascii")
+    name = token if token in SYSCALLS else "unknown"
+    at = match.end()
+    depth = 1
+    quote = None
+    while at < len(line):
+        ch = line[at]
+        if quote is not None:
+            if ch == 92:
+                at += 2
+                continue
+            if ch == quote:
+                quote = None
+        elif line[at:at+2] == b"/*":
+            end = line.find(b"*/", at+2)
+            if end < 0:
+                return name, None, True
+            at = end+2
+            continue
+        elif ch in (34, 39):
+            quote = ch
+        elif ch == 60:  # unquoted descriptor labels can contain arbitrary path syntax
+            return name, None, True
+        elif ch == 40:
+            depth += 1
+        elif ch == 41:
+            depth -= 1
+            if depth == 0:
+                tail = line[at+1:]
+                if not RESULT.match(tail):
+                    return name, None, True
+                failed = FAILED.match(tail)
+                if not failed:
+                    return name, None, False
+                raw = failed.group(1)
+                code = raw.decode("ascii") if raw else "unknown"
+                return name, code if code in ERRNOS else "unknown", False
+        at += 1
+    return name, None, True
 
 
 def summarize(folder):
@@ -180,14 +267,14 @@ def summarize(folder):
         if not rows or rows[-1] != b"+++ exited with 0 +++":
             incomplete += 1
         for line in rows:
-            name, delimiter, _ = line.partition(b"(")
-            if delimiter and name.replace(b"_", b"").isalnum():
-                counts[name.decode("ascii")] += 1
-                if b" = -1 " in line:
-                    code = line.rsplit(b" = -1 ", 1)[1].split(maxsplit=1)[0]
-                    errors[code.decode("ascii") if code.isalnum() else "unknown"] += 1
-            elif line != b"+++ exited with 0 +++":
-                incomplete += 1
+            if line == b"+++ exited with 0 +++":
+                continue
+            name, code, unresolved = trace_call(line)
+            if name is not None:
+                counts[name] += 1
+            if code is not None:
+                errors[code] += 1
+            incomplete += int(unresolved)
     require(threads and counts["execve"], "empty process observation")
     return dict(tasks=threads, calls=dict(counts), failures=dict(errors), unresolved=incomplete)
 
@@ -215,11 +302,12 @@ def ordinary(timed, argv, env):
 def validate_trace(trace):
     if trace == {"status": "unsupported"}:
         return
-    require(trace["status"] == "diagnostic" and trace["options"] == TRACE, "invalid tracer")
+    require(type(trace) is dict and set(trace) == {"status", "binary", "options", "tasks", "calls", "failures", "unresolved"}
+            and trace["status"] == "diagnostic" and trace["options"] == TRACE, "invalid tracer")
     check_digest(trace["binary"])
     require(type(trace["tasks"]) is int and 0 < trace["tasks"] <= 512
             and type(trace["unresolved"]) is int and trace["unresolved"] >= 0, "bad task count")
-    for group in ("calls", "failures"):
-        require(all(key.replace("_", "").isalnum() and type(n) is int and n > 0
+    for group, known in (("calls", SYSCALLS), ("failures", ERRNOS)):
+        require(type(trace[group]) is dict and all(key in known | {"unknown"} and type(n) is int and n > 0
                     for key, n in trace[group].items()), "invalid observation count")
     require(trace["calls"].get("execve", 0) > 0, "missing exec")
