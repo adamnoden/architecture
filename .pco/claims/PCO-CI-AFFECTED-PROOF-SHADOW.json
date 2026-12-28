@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T11:52:24.000Z",
-  "heartbeatAt": "2026-12-28T12:11:47.000Z",
-  "expiresAt": "2026-12-28T16:11:47.000Z",
+  "heartbeatAt": "2026-12-28T12:21:10.000Z",
+  "expiresAt": "2026-12-28T16:21:10.000Z",
   "checkpoint": {
-    "evidence": "PR #1909 exact 2402d605cb4ce525c4fe1c78bd513dae26c401c5 local cold parity 6156B, 4/4 twice, current eight saved docs, controls passed.",
-    "next": "Verify provider attempt, raw ZIP, review and all protected checks before exact preflight. FULL_COLD."
+    "evidence": "PR #1909 3b650189060c2c63912daf4b30bbe842fffb9036 tree 67cc61501e01d8f2e7c8fb054dff0eb48e9ffb6c live PR merge-ref reader validated on previous real attempt and 200 controls passed.",
+    "next": "Verify final hosted attempt, protected checks and independent review, immediate preflight, merge and handoff. FULL_COLD."
   },
   "branch": "work/pco-affected-proof-shadow-g2-20261228",
   "predecessor": {
