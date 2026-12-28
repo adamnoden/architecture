@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-LIGHTING-SIX-SIBLINGS",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cbcdfff4-eb32-45f5-97a4-036e93bf8e47",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T16:10:29.141Z",
-  "heartbeatAt": "2026-12-28T16:13:40.000Z",
-  "expiresAt": "2026-12-28T20:13:40.000Z",
+  "heartbeatAt": "2026-12-28T17:15:01.000Z",
+  "expiresAt": "2026-12-28T17:15:01.000Z",
   "checkpoint": {
     "evidence": "PR #1912 704160c694bb03ca0430bc6d61bd7ed7610457bb four paths, validation and 227 preserved nodes",
     "next": "Independent review, ordinary protected checks, immediate preflight, merge and release"
   },
   "branch": "work/pco-lighting-six-registry-g1-20261228",
   "note": "#1911 exceptional absent-node registry only on 776b1690. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1912
+  "pr": 1912,
+  "releasedAt": "2026-12-28T17:15:01.000Z",
+  "releaseReason": "handoff"
 }
