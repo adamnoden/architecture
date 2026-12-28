@@ -1,0 +1,71 @@
+name: Affected proof cold comparison (non-gating)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/shadow-affected-proof.yml'
+      - 'scripts/affected-proof/**'
+
+permissions:
+  contents: read
+
+jobs:
+  cold:
+    if: github.repository == 'adamnoden/architecture' && github.event.pull_request.head.repo.full_name == github.repository
+    name: Cold comparison
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+      digest: ${{ steps.upload.outputs.artifact-digest }}
+      member: ${{ steps.compare.outputs.member }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: npm ci --no-audit --no-fund
+      - name: Controls
+        id: controls
+        run: |
+          python3 -B scripts/affected-proof/test_provider.py
+          python3 -B scripts/affected-proof/test_zip.py
+          python3 -B scripts/affected-proof/test_pilot.py
+          python3 -B scripts/affected-proof/pilot.py --baseline
+      - name: Compare
+        id: compare
+        env:
+          EXPECTED_BASELINE: ${{ steps.controls.outputs.baseline }}
+        run: python3 -B scripts/affected-proof/pilot.py "$RUNNER_TEMP/cold.json"
+      - name: Upload
+        id: upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: affected-proof-${{ github.run_id }}-${{ github.run_attempt }}-pilot
+          path: ${{ runner.temp }}/cold.json
+          if-no-files-found: error
+          retention-days: 7
+
+  ledger:
+    needs: cold
+    # An authenticated, attempt-specific provider job name commits the upload
+    # outputs independently of the downloadable bytes and artifact listing.
+    name: Ledger ${{ needs.cold.outputs.artifact }} ${{ needs.cold.outputs.digest }} ${{ needs.cold.outputs.member }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Record shadow disposition
+        run: echo 'FULL_COLD. Independent post-run authentication required. No reuse.'

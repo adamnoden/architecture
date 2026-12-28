@@ -1,0 +1,34 @@
+TAP version 13
+# Subtest: canonical keys use code units, preserve Unicode spelling and obey JSON index-key order
+ok 1 - canonical keys use code units, preserve Unicode spelling and obey JSON index-key order
+  ---
+  duration_ms: TIME
+  type: 'test'
+  ...
+# Subtest: finite plain data retains canonical bytes, omitted optional fields and authored array order
+ok 2 - finite plain data retains canonical bytes, omitted optional fields and authored array order
+  ---
+  duration_ms: TIME
+  type: 'test'
+  ...
+# Subtest: exceptional numbers have distinct identities and cannot alias authored sentinel shapes
+ok 3 - exceptional numbers have distinct identities and cannot alias authored sentinel shapes
+  ---
+  duration_ms: TIME
+  type: 'test'
+  ...
+# Subtest: unsupported objects, values and cycles are rejected rather than losing information
+ok 4 - unsupported objects, values and cycles are rejected rather than losing information
+  ---
+  duration_ms: TIME
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms TIME
