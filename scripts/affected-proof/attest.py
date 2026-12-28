@@ -4,6 +4,7 @@ Use the reviewer's base/head and fetched refs/pull/N/merge. No receipt field
 selects a provider endpoint or a checkout. Even equivalence stays FULL_COLD.
 """
 import argparse
+from dataclasses import replace
 import json
 import math
 import os
@@ -11,6 +12,7 @@ from pathlib import Path
 import re
 import time
 
+import effects
 import provider
 from pilot import COMMANDS, PROJECTION_ENV, INPUTS, baseline_hash, check_stdout, git, need, sha
 from strict_zip import ExpectedMember, verify_zip_bytes
@@ -20,6 +22,7 @@ REPO_ID = 1400806405
 WORKFLOW = ".github/workflows/shadow-affected-proof.yml"
 STEPS = ("Set up job", "Checkout", "Node", "Python", "Install", "Controls", "Compare",
          "Upload", "Post Python", "Post Node", "Post Checkout", "Complete job")
+LEDGER_STEPS = ("Set up job", "Record shadow disposition", "Complete job")
 LIMIT = 8 * 1024 * 1024
 
 
@@ -54,14 +57,21 @@ def context():
 
 def check_report(raw, expected):
     doc = provider.strict_json(raw)
-    need(doc["schema"] == "affected-proof-cold-shadow/1" and doc["decision"] == "FULL_COLD"
+    need(set(doc) == {"schema", "decision", "reuseAuthorized", "source", "kernel", "machine", "roles", "baseline"}
+         and doc["schema"] == "affected-proof-cold-shadow/2" and doc["decision"] == "FULL_COLD"
          and doc["reuseAuthorized"] is False and doc["source"] == expected and doc["machine"] == "x86_64"
          and set(doc["roles"]) == set(COMMANDS), "wrong source, scope or authority")
     durations = {}
     inventory = {}
     for role, argv in COMMANDS.items():
         result = doc["roles"][role]
+        need(set(result) == {"argv", "version", "inputs", "ordinary", "projected", "observation", "projectionSeconds"},
+             "role fields")
         isolated = result["projected"]
+        need(set(isolated) == {"exit", "stdout", "stderr", "seconds", "image", "files", "environment"},
+             "projected result fields")
+        need(set(result["ordinary"]) == {"exit", "stdout", "stderr", "seconds", "scratchSummary"},
+             "ordinary result fields")
         need(result["argv"] == argv and isolated["environment"] == PROJECTION_ENV[role], "wrong command or environment")
         pattern = r"v24\.\d+\.\d+" if role == "identity" else r"Python 3\.12\.\d+"
         need(re.fullmatch(pattern, result["version"]), "wrong runtime")
@@ -80,6 +90,16 @@ def check_report(raw, expected):
                  and 0 < run["seconds"] <= 901, "unsuccessful or untimed command")
             check_stdout(role, run["stdout"].encode())
             durations[role + "/" + kind] = run["seconds"]
+        effects.validate_trace(result["observation"]["trace"])
+        effects.validate(result["observation"], INPUTS[role], argv[-1] if role == "identity" else argv[2],
+                         result["ordinary"]["seconds"])
+        effects.validate_scratch_summary(result["ordinary"]["scratchSummary"], result["observation"])
+        need(type(result["projectionSeconds"]) in (float, int)
+             and isolated["seconds"] <= result["projectionSeconds"] < 2400, "projection duration")
+        durations[role + "/observedWall"] = result["observation"]["elapsedSeconds"]
+        durations[role + "/projectionWall"] = result["projectionSeconds"]
+    need(doc["roles"]["identity"]["observation"]["checkout"] ==
+         doc["roles"]["outward"]["observation"]["checkout"], "checkout drift between roles")
     need(baseline_hash(inventory) == doc["baseline"], "pre-execution runtime or input mismatch")
     return durations
 
@@ -96,6 +116,29 @@ def check_live_pr(api, root, args):
          and pull["head"]["ref"] == args.branch, "stale PR")
 
 
+def ledger_projection(ledger, policy, origin):
+    need(provider.posid(ledger.get("id")) and ledger["id"] != policy.job_id,
+         "wrong ledger job ID")
+    ledger_policy = replace(policy, job_id=ledger["id"], job_name=ledger["name"],
+                            step_names=LEDGER_STEPS)
+    result = provider.job_projection(ledger, ledger_policy, origin)
+    need(provider.time(origin["jobCompletedAt"]) <= provider.time(result["jobStartedAt"]),
+         "ledger began before its cold dependency completed")
+    return result
+
+
+def check_ledger(api, root, path, ledger, policy, origin):
+    expected = ledger_projection(ledger, policy, origin)
+    jobs = provider.pages(api, path, "jobs")
+    need(len(jobs) == 2 and {job["id"] for job in jobs} == {policy.job_id, ledger["id"]},
+         "ledger attempt job set changed")
+    current = next(job for job in jobs if job["id"] == ledger["id"])
+    need(ledger_projection(current, policy, origin) == expected, "ledger attempt readback changed")
+    numeric = api.get(root + "/actions/jobs/" + str(ledger["id"]))
+    need(ledger_projection(numeric, policy, origin) == expected, "numeric ledger readback changed")
+    return expected
+
+
 def verify(args):
     source = checkout(args.base, args.head, args.merge, args.pr, args.branch, args.run, args.attempt)
     api = provider._GithubReadAPI(os.environ["GITHUB_TOKEN"])
@@ -105,9 +148,7 @@ def verify(args):
     jobs = provider.pages(api, path, "jobs")
     need(len(jobs) == 2, "unexpected job set")
     cold, ledger = sorted(jobs, key=lambda j:j["name"])
-    need(cold["name"] == "Cold comparison" and ledger["conclusion"] == "success"
-         and ledger["run_id"] == args.run and ledger["run_attempt"] == args.attempt
-         and ledger["head_sha"] == args.head, "wrong attempt ledger")
+    need(cold["name"] == "Cold comparison", "wrong cold job")
     # Independent of the artifact listing: job name comes directly from the
     # reviewed needs outputs, including the pre-upload raw member commitment.
     match = re.fullmatch(r"Ledger (\d+) (?:sha256:)?([a-f0-9]{64}) ([a-f0-9]{64})-(\d+)", ledger["name"])
@@ -121,13 +162,15 @@ def verify(args):
     need(0 < len(raw) <= LIMIT and sha(raw) == digest, "archive digest mismatch")
     upload = provider.UploadIdentity(int(aid), digest, len(raw))
     origin = provider.read_origin_metadata(os.environ["GITHUB_TOKEN"], policy, upload)
+    ledger_receipt = check_ledger(api, root, path, ledger, policy, origin)
     members = verify_zip_bytes(raw, len(raw), digest, {"cold.json": ExpectedMember(int(length), member)})
     timings = check_report(members["cold.json"], source)
-    need(api.get(root + "/actions/jobs/" + str(ledger["id"]))["name"] == ledger["name"], "ledger drift")
+    need(check_ledger(api, root, path, ledger, policy, origin) == ledger_receipt,
+         "ledger changed during archive verification")
     need(source == checkout(args.base, args.head, args.merge, args.pr, args.branch, args.run, args.attempt),
          "source drift")
     check_live_pr(provider._GithubReadAPI(os.environ["GITHUB_TOKEN"]), root, args)
-    return dict(origin=origin, sources=source, seconds=timings, memberSHA256=member)
+    return dict(origin=origin, ledger=ledger_receipt, sources=source, seconds=timings, memberSHA256=member)
 
 
 if __name__ == "__main__":

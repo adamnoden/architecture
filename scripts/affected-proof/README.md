@@ -65,3 +65,45 @@ or public admission follows from matching bytes.
 Run the focused controls with Python 3.12 after the ordinary locked install
 on Linux x64. Run each of `test_provider.py`, `test_zip.py` and
 `test_pilot.py` from the repository root with `python3 -B scripts/affected-proof/<file>`.
+
+## Ledger and host-effect measurements (schema 2)
+
+The verifier checks the ledger against the exact attempt list and numeric
+job endpoint before and after ZIP verification. It requires the three
+ordered successful steps, reviewed run, branch and head, and a start no
+earlier than cold job completion. The provider's documented absent-attempt
+field is accepted only with exact attempt membership and a start strictly
+later than the attempt start. A retry carrying an older successful job
+cannot supply a new origin.
+
+For each ordinary command, the worker hashes the whole worktree including
+ignored dependencies before and after execution, excluding Git internals.
+It records file types, modes, link counts and byte or link-target identities
+in the digest. Linux directory watches cover file opens, reads and writes
+within the original directory set. A dropped watch, event overflow,
+transient checkout write or inventory change refuses the measurement.
+Scratch is isolated per command. The record includes a digest of remaining
+scratch contents and the number of scratch entries observed changing.
+Only reviewed input paths are reported individually. The ordinary scratch
+summary repeats only the regular-file count and aggregate inventory digest.
+The verifier rejects older raw scratch-label lists.
+
+When the standard hosted image already supports unprivileged child tracing,
+the ordinary command runs under its stock strace with a minimal environment.
+An empty probe runs first. Unsupported tracing is explicit. A failed traced
+command is never repeated as an untraced success. Only task, syscall, error
+and unresolved-line counts plus tracer identity leave temporary storage.
+Fixed vocabularies bound syscall and errno keys. The parser recognises failure
+results only after the closing syscall parenthesis outside quoted arguments.
+Ambiguous angle annotations count as unresolved. Unknown tokens use a fixed
+category. Cold failure output retains only exit status and stderr size.
+The process observations are diagnostic. They do not establish exact path
+resolution, absence of transient reads or complete process-tree mediation.
+
+Command seconds include any tracing overhead. Observed wall time includes
+checkout scans. Projection wall time includes image construction, execution
+and teardown. None is a saved-time estimate. The projected container has
+a different environment from the host. An unchanged inventory or observed
+input subset cannot prove that unobserved changes are irrelevant. The
+decision remains FULL_COLD, including for exact matches. Schema 1 artifacts
+cannot satisfy the new verifier.
