@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-28T19:36:43.885Z",
-  "heartbeatAt": "2026-12-28T20:48:35.000Z",
-  "expiresAt": "2026-12-28T20:48:35.000Z",
+  "claimedAt": "2026-12-28T20:50:29.000Z",
+  "heartbeatAt": "2026-12-28T20:50:29.000Z",
+  "expiresAt": "2026-12-29T00:50:29.000Z",
   "checkpoint": {
-    "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
-    "next": "Independent review, protected checks, immediate preflight, merge and handoff"
+    "evidence": "Registry #1915 admitted, G1 released, current dispatcher SAFE",
+    "next": "Isolated non-gating cold candidate roles and independent ordinary same-source evidence"
   },
-  "branch": "work/pco-cold-fanout-registry-g1-20261228",
-  "note": "#1914 exceptional absent-node registry only on cce341db. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1915,
-  "releasedAt": "2026-12-28T20:48:35.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-cold-fanout-g2-20261228",
+  "predecessor": {
+    "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
+    "generation": 1,
+    "branch": "work/pco-cold-fanout-registry-g1-20261228",
+    "pr": 1915,
+    "checkpoint": {
+      "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
+      "next": "Independent review, protected checks, immediate preflight, merge and handoff"
+    }
+  },
+  "recoverySource": {
+    "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
+    "generation": 1,
+    "branch": "work/pco-cold-fanout-registry-g1-20261228",
+    "pr": 1915,
+    "checkpoint": {
+      "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
+      "next": "Independent review, protected checks, immediate preflight, merge and handoff"
+    }
+  }
 }
