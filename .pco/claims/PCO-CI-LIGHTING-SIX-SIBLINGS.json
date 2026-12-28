@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T17:16:54.000Z",
-  "heartbeatAt": "2026-12-28T17:16:54.000Z",
-  "expiresAt": "2026-12-28T21:16:54.000Z",
+  "heartbeatAt": "2026-12-28T17:49:48.000Z",
+  "expiresAt": "2026-12-28T21:49:48.000Z",
   "checkpoint": {
-    "evidence": "Registry #1912 merged and released, current dispatcher SAFE",
-    "next": "Current cold pair, dependent replay and exact review"
+    "evidence": "PR #1913 7893152766642685f8c69747b599b48f1b5ba012, local six cases 802.965s to 406.035s, dependent 15 outputs and seven STR replays verified",
+    "next": "Exact protected validation, independent review, immediate canonical preflight, merge and release"
   },
   "branch": "work/pco-lighting-six-g2-20261228",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1912 704160c694bb03ca0430bc6d61bd7ed7610457bb four paths, validation and 227 preserved nodes",
       "next": "Independent review, ordinary protected checks, immediate preflight, merge and release"
     }
-  }
+  },
+  "pr": 1913
 }
