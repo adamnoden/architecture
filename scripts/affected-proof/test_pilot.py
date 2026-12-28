@@ -32,9 +32,15 @@ class PilotTests(unittest.TestCase):
                 pilot.check_stdout(role, raw)
 
     def test_canonical_source(self):
-        with patch.object(attest, "git", return_value="b"*40 + " " + "a"*40):
+        with patch.object(attest, "git", side_effect=["H tracked\0", "b"*40 + " " + "a"*40]):
             with self.assertRaisesRegex(ValueError, "synthetic parents"):
                 attest.checkout("a"*40, "b"*40, "c"*40, 1, "feature", 1, 1)
+
+    def test_hidden_index(self):
+        for flag in ("h", "S", "s"):
+            with patch.object(attest, "git", return_value=f"H tracked\0{flag} hidden\0"):
+                with self.assertRaisesRegex(ValueError, "hidden index state"):
+                    attest.checkout("a"*40, "b"*40, "c"*40, 1, "feature", 1, 1)
 
     def test_role_and_command(self):
         report = dict(schema="affected-proof-cold-shadow/1", decision="FULL_COLD", reuseAuthorized=False,
