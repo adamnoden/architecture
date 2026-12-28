@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T13:46:28.000Z",
-  "heartbeatAt": "2026-12-28T13:46:28.000Z",
-  "expiresAt": "2026-12-28T17:46:28.000Z",
+  "heartbeatAt": "2026-12-28T13:59:35.000Z",
+  "expiresAt": "2026-12-28T17:59:35.000Z",
   "checkpoint": {
-    "evidence": "Verified G2 release, clean main 2c07013d, dispatcher safe and no other claimed packet.",
-    "next": "Full independent ledger chronology and endpoint checks, measure observed host effects and retain FULL_COLD where closure unproved."
+    "evidence": "PR #1910 6b571cb43f3b39f967bab67ca6354f2fb8cf8ce3. 206 focused cases, current eight documents and #1909 ledger verified.",
+    "next": "Authenticate hosted shadow, check independent review and protected results, then exact preflight, guarded merge and handoff."
   },
   "branch": "work/pco-affected-proof-shadow-g3-20261228",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1909 3b650189060c2c63912daf4b30bbe842fffb9036 tree 67cc61501e01d8f2e7c8fb054dff0eb48e9ffb6c live PR merge-ref reader validated on previous real attempt and 200 controls passed.",
       "next": "Verify final hosted attempt, protected checks and independent review, immediate preflight, merge and handoff. FULL_COLD."
     }
-  }
+  },
+  "pr": 1910
 }
