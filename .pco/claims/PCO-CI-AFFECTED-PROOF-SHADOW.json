@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T13:46:28.000Z",
-  "heartbeatAt": "2026-12-28T13:59:35.000Z",
-  "expiresAt": "2026-12-28T17:59:35.000Z",
+  "heartbeatAt": "2026-12-28T14:44:00.000Z",
+  "expiresAt": "2026-12-28T18:44:00.000Z",
   "checkpoint": {
-    "evidence": "PR #1910 6b571cb43f3b39f967bab67ca6354f2fb8cf8ce3. 206 focused cases, current eight documents and #1909 ledger verified.",
-    "next": "Authenticate hosted shadow, check independent review and protected results, then exact preflight, guarded merge and handoff."
+    "evidence": "PR #1910 08b9b34cc9baa8daaf1a6ec7154189b7db18380f privacy correction, 16 focused controls and 8 admissions passed",
+    "next": "Authenticate corrected hosted ZIP and ledger, independent review and all protected checks"
   },
   "branch": "work/pco-affected-proof-shadow-g3-20261228",
   "predecessor": {
