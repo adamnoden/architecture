@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T11:52:24.000Z",
-  "heartbeatAt": "2026-12-28T12:06:43.000Z",
-  "expiresAt": "2026-12-28T16:06:43.000Z",
+  "heartbeatAt": "2026-12-28T12:11:47.000Z",
+  "expiresAt": "2026-12-28T16:11:47.000Z",
   "checkpoint": {
-    "evidence": "Candidate 2402d605cb4ce525c4fe1c78bd513dae26c401c5 on 42ac9c624f9f85db44b05ceceb2a8577c92170f0. 17 source/workflow tests, typecheck, all eight saved documents, six pilot controls, 88 provider and 104 ZIP cases passed. Identity 4/4 twice.",
-    "next": "Finish isolated outward raw parity, then sole feature PR and post-attempt readback with independent review. FULL_COLD."
+    "evidence": "PR #1909 exact 2402d605cb4ce525c4fe1c78bd513dae26c401c5 local cold parity 6156B, 4/4 twice, current eight saved docs, controls passed.",
+    "next": "Verify provider attempt, raw ZIP, review and all protected checks before exact preflight. FULL_COLD."
   },
   "branch": "work/pco-affected-proof-shadow-g2-20261228",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1908 head 139faf457dfa5e6345c354e9471490bd73db7e2b four registry paths, 190 tests, typecheck and canonical validator passed.",
       "next": "Await protected results and independent review before immediate preflight and guarded merge."
     }
-  }
+  },
+  "pr": 1909
 }
