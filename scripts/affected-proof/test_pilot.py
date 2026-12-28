@@ -3,7 +3,10 @@ from copy import deepcopy
 from dataclasses import replace
 import json
 from pathlib import Path
+import tempfile
 import unittest
+
+import effects
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -58,7 +61,7 @@ class PilotTests(unittest.TestCase):
                     attest.checkout("a"*40, "b"*40, "c"*40, 1, "feature", 1, 1)
 
     def test_role_and_command(self):
-        report = dict(schema="affected-proof-cold-shadow/1", decision="FULL_COLD", reuseAuthorized=False,
+        report = dict(schema="affected-proof-cold-shadow/2", decision="FULL_COLD", reuseAuthorized=False,
                       source={"event": "pull_request"}, machine="x86_64", roles={
                           "identity": {"projected": {}, "argv": pilot.COMMANDS["outward"]}, "outward": {}})
         for replacement in ({"roles": {}}, {"source": {"event": "push"}}, {"reuseAuthorized": True},
@@ -135,6 +138,90 @@ class PilotTests(unittest.TestCase):
         changed["steps"][1]["name"] = "unexpected step"
         with self.assertRaisesRegex(ValueError, "reviewed job steps"):
             attest.ledger_projection(changed, policy, origin)
+
+    def test_observe_reads_and_scratch(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as tmp:
+            source, scratch = Path(root), Path(tmp)
+            (source / "input").write_bytes(b"a")
+            (source / "ignored").write_bytes(b"b")
+            (source / "alias").symlink_to("input")
+
+            def read():
+                (scratch / "cache").write_bytes((source / "ignored").read_bytes())
+                return (source / "input").read_bytes()
+
+            value, report = effects.measure(source, scratch, {"input"}, read)
+            self.assertEqual(value, b"a")
+            effects.validate(report, {"input"}, "input", 0)
+            self.assertEqual(report["outsideCount"], 1)
+            self.assertEqual(report["checkout"]["aliases"], 1)
+            self.assertEqual(report["scratch"]["files"], 1)
+            self.assertGreaterEqual(report["scratchChangedEntries"], 1)
+            for edit in (dict(closure="COMPLETE"), dict(limits=[]), dict(after=report["scratch"]),
+                         dict(observed=[]), dict(observed=["input", "unknown"]), dict(outsideCount=0),
+                         dict(scratchChangedEntries=-1), dict(elapsedSeconds=float("inf"))):
+                with self.subTest(edit=edit), self.assertRaises(ValueError):
+                    effects.validate(report | edit, {"input"}, "input", 0)
+
+    def test_reject_workspace_effects(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as tmp:
+            source, scratch = Path(root), Path(tmp)
+            (source / "nested").mkdir()
+            ignored = source / "nested" / "ignored"
+            ignored.write_bytes(b"original")
+
+            def restore():
+                ignored.write_bytes(b"changed")
+                ignored.write_bytes(b"original")
+
+            def transient():
+                file = source / "unused"
+                file.touch()
+                file.unlink()
+
+            for action in (restore, transient):
+                with self.assertRaisesRegex(ValueError, "transient checkout write"):
+                    effects.measure(source, scratch, {}, action)
+            with self.assertRaisesRegex(ValueError, "persistent checkout drift"):
+                effects.measure(source, scratch, {}, lambda: ignored.write_bytes(b"changed"))
+
+    def test_refuse_observer_loss(self):
+        for event in (b"short", effects.EVENT.pack(-1, 0x4000, 0, 0),
+                      effects.EVENT.pack(1, 0x8000, 0, 0), effects.EVENT.pack(1, 1, 0, 20),
+                      effects.EVENT.pack(99, 1, 0, 0)):
+            with self.assertRaises(ValueError):
+                list(effects.events(event, {1: Path(".")}))
+
+    def test_trace_summary_and_limits(self):
+        with tempfile.TemporaryDirectory() as folder:
+            directory = Path(folder)
+            with self.assertRaises(ValueError):
+                effects.summarize(directory)
+            (directory / "events.1").write_bytes(
+                b'execve("/bin/node", [], []) = 0\nopenat(0, "private", 0) = -1 ENOENT (missing)\n'
+                b'getdents64(3, [], 1) = 0\n+++ exited with 0 +++\n')
+            (directory / "events.2").write_bytes(b'io_uring_setup(1, {}) = 4\n')
+            report = dict(status="diagnostic", binary="1"*64, options=effects.TRACE,
+                          **effects.summarize(directory))
+            effects.validate_trace(report)
+            self.assertEqual(report["tasks"], 2)
+            self.assertEqual(report["unresolved"], 1)
+            self.assertEqual(report["failures"], {"ENOENT": 1})
+            self.assertEqual(report["calls"]["io_uring_setup"], 1)
+            self.assertNotIn("private", json.dumps(report))
+            for delta in (dict(status="complete"), dict(tasks=0), dict(calls={}),
+                          dict(options=[]), dict(failures={"ENOENT": -1})):
+                with self.assertRaises(ValueError):
+                    effects.validate_trace(report | delta)
+
+    def test_no_local_tracer(self):
+        with patch.dict("os.environ", {"RUNNER_ENVIRONMENT": "local"}):
+            calls = []
+            result, trace = effects.ordinary(lambda argv, env: calls.append(argv), ["tool"], {})
+            self.assertIsNone(result)
+            self.assertEqual(calls, [["tool"]])
+            self.assertEqual(trace, {"status": "unsupported"})
+            effects.validate_trace(trace)
 
     def test_projection_boundary(self):
         self.assertEqual(set(pilot.INPUTS), {"identity", "outward"})

@@ -1,4 +1,5 @@
 """Two full cold checks and two independent, read-only projected comparisons."""
+import effects
 import hashlib
 import io
 import json
@@ -167,16 +168,21 @@ def compare(role):
         env = dict(ENV, PATH=str(binary.parent) + ":/usr/bin:/bin", HOME=tmp, TMPDIR=tmp)
         if role == "outward":
             env["LD_LIBRARY_PATH"] = str(binary.parent.parent / "lib")
-        ordinary = timed(COMMANDS[role], env=env)
+        (ordinary, trace), observed = effects.measure(
+            Path.cwd(), Path(tmp), before, lambda: effects.ordinary(timed, COMMANDS[role], env))
+        observed["trace"] = trace
         check_stdout(role, ordinary["stdout"].encode())
         ordinary["temporaryFiles"] = sorted(str(p.relative_to(tmp)) for p in Path(tmp).rglob("*") if p.is_file())
+    start = time.monotonic()
     isolated = projected(role, before)
+    projected_elapsed = time.monotonic() - start
     check_stdout(role, isolated["stdout"].encode())
     packaged = {k: v for k, v in isolated["files"].items() if not k.startswith("src/")}
     need(original == packaged == runtime_manifest(role), "runtime drift")
     need(snapshot(role) == before, "input drift")
     return dict(argv=COMMANDS[role], version=output(exe, "--version"), inputs=before,
-                ordinary=ordinary, projected=isolated)
+                ordinary=ordinary, projected=isolated, observation=observed,
+                projectionSeconds=projected_elapsed)
 
 
 def baseline_hash(inventory):
@@ -194,7 +200,7 @@ if __name__ == "__main__":
         sys.exit(0)
     reports = {role: compare(role) for role in COMMANDS}
     need(before == context(), "checkout changed")
-    receipt = dict(schema="affected-proof-cold-shadow/1", decision="FULL_COLD", reuseAuthorized=False,
+    receipt = dict(schema="affected-proof-cold-shadow/2", decision="FULL_COLD", reuseAuthorized=False,
                    source=before, kernel=platform.release(), machine=platform.machine(), roles=reports)
     receipt["baseline"] = os.environ["EXPECTED_BASELINE"]
     raw = (json.dumps(receipt, sort_keys=True, separators=(",", ":")) + "\n").encode()

@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import time
 
+import effects
 import provider
 from pilot import COMMANDS, PROJECTION_ENV, INPUTS, baseline_hash, check_stdout, git, need, sha
 from strict_zip import ExpectedMember, verify_zip_bytes
@@ -56,7 +57,7 @@ def context():
 
 def check_report(raw, expected):
     doc = provider.strict_json(raw)
-    need(doc["schema"] == "affected-proof-cold-shadow/1" and doc["decision"] == "FULL_COLD"
+    need(doc["schema"] == "affected-proof-cold-shadow/2" and doc["decision"] == "FULL_COLD"
          and doc["reuseAuthorized"] is False and doc["source"] == expected and doc["machine"] == "x86_64"
          and set(doc["roles"]) == set(COMMANDS), "wrong source, scope or authority")
     durations = {}
@@ -82,6 +83,15 @@ def check_report(raw, expected):
                  and 0 < run["seconds"] <= 901, "unsuccessful or untimed command")
             check_stdout(role, run["stdout"].encode())
             durations[role + "/" + kind] = run["seconds"]
+        effects.validate_trace(result["observation"]["trace"])
+        effects.validate(result["observation"], INPUTS[role], argv[-1] if role == "identity" else argv[2],
+                         result["ordinary"]["seconds"])
+        need(type(result["projectionSeconds"]) in (float, int)
+             and isolated["seconds"] <= result["projectionSeconds"] < 2400, "projection duration")
+        durations[role + "/observedWall"] = result["observation"]["elapsedSeconds"]
+        durations[role + "/projectionWall"] = result["projectionSeconds"]
+    need(doc["roles"]["identity"]["observation"]["checkout"] ==
+         doc["roles"]["outward"]["observation"]["checkout"], "checkout drift between roles")
     need(baseline_hash(inventory) == doc["baseline"], "pre-execution runtime or input mismatch")
     return durations
 
