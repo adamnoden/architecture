@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T22:31:06.000Z",
-  "heartbeatAt": "2026-12-28T22:31:06.000Z",
-  "expiresAt": "2026-12-29T02:31:06.000Z",
+  "heartbeatAt": "2026-12-28T22:37:13.000Z",
+  "expiresAt": "2026-12-29T02:37:13.000Z",
   "checkpoint": {
-    "evidence": "Main 0971545d90850b00414ccaca5b7e900e495bdae4 SAFE at 22:30:11. Reviewed V2 reporter and four inventories, 262 file modes and bytes match.",
-    "next": "Qualify exact full RH baseline and 4 isolated whole-file roles, retain unchanged protected validation."
+    "evidence": "PR #1917 a231a600ccb80793939d6c456021c056ededc04a passed V2 corrected smoke, actual TS sample, inventory, control, typecheck and bindings",
+    "next": "Independently verify native parity and ordinary protected results, provider ZIP and review, exact preflight and handoff"
   },
   "branch": "work/pco-rh-four-g3-20261228",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1893, 87e5d0a7, 190 controls, Print and raw site observations recorded. Search index output ordering risk.",
       "next": "Require independent exact review, protected success, canonical preflight, default-branch adoption and separately authenticated W before one trial."
     }
-  }
+  },
+  "pr": 1917
 }
