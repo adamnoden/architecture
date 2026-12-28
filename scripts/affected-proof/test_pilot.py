@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import unittest
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import attest
@@ -35,6 +36,18 @@ class PilotTests(unittest.TestCase):
         with patch.object(attest, "git", side_effect=["H tracked\0", "b"*40 + " " + "a"*40]):
             with self.assertRaisesRegex(ValueError, "synthetic parents"):
                 attest.checkout("a"*40, "b"*40, "c"*40, 1, "feature", 1, 1)
+
+    def test_live_ref(self):
+        args = SimpleNamespace(pr=2, merge="c"*40, base="a"*40, head="b"*40, branch="feature")
+        pull = dict(number=2, state="open", head=dict(sha=args.head, ref=args.branch),
+                    base=dict(sha=args.base, ref="main"))
+        ref = dict(ref="refs/pull/2/merge", object=dict(type="commit", sha=args.merge))
+        routes = {"/pulls/2": pull, "/git/ref/pull/2/merge": ref}
+        attest.check_live_pr(routes, "", args)
+        for change in (dict(ref="refs/pull/3/merge"), dict(object=dict(type="tag", sha=args.merge)),
+                       dict(object=dict(type="commit", sha=args.head))):
+            with self.assertRaises(ValueError):
+                attest.check_live_pr(routes | {"/git/ref/pull/2/merge": ref | change}, "", args)
 
     def test_hidden_index(self):
         for flag in ("h", "S", "s"):

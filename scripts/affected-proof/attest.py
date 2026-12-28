@@ -84,14 +84,23 @@ def check_report(raw, expected):
     return durations
 
 
+def check_live_pr(api, root, args):
+    # REST 2026-03-10 omits merge_commit_sha from the pull response.
+    # Bind the current provider merge ref as well as the submitted tuple.
+    pull = api.get(root + "/pulls/" + str(args.pr))
+    ref = api.get(root + f"/git/ref/pull/{args.pr}/merge")
+    need(ref["ref"] == f"refs/pull/{args.pr}/merge" and ref["object"]["type"] == "commit"
+         and ref["object"]["sha"] == args.merge and pull["number"] == args.pr
+         and pull["state"] == "open" and pull["base"]["ref"] == "main"
+         and pull["head"]["sha"] == args.head and pull["base"]["sha"] == args.base
+         and pull["head"]["ref"] == args.branch, "stale PR")
+
+
 def verify(args):
     source = checkout(args.base, args.head, args.merge, args.pr, args.branch, args.run, args.attempt)
     api = provider._GithubReadAPI(os.environ["GITHUB_TOKEN"])
     root = "/repos/" + REPO
-    pull = api.get(root + "/pulls/" + str(args.pr))
-    need(pull["state"] == "open" and pull["merge_commit_sha"] == args.merge and pull["base"]["ref"] == "main"
-         and pull["head"]["sha"] == args.head and pull["base"]["sha"] == args.base
-         and pull["head"]["ref"] == args.branch, "stale PR")
+    check_live_pr(api, root, args)
     path = root + f"/actions/runs/{args.run}/attempts/{args.attempt}/jobs"
     jobs = provider.pages(api, path, "jobs")
     need(len(jobs) == 2, "unexpected job set")
@@ -117,6 +126,7 @@ def verify(args):
     need(api.get(root + "/actions/jobs/" + str(ledger["id"]))["name"] == ledger["name"], "ledger drift")
     need(source == checkout(args.base, args.head, args.merge, args.pr, args.branch, args.run, args.attempt),
          "source drift")
+    check_live_pr(provider._GithubReadAPI(os.environ["GITHUB_TOKEN"]), root, args)
     return dict(origin=origin, sources=source, seconds=timings, memberSHA256=member)
 
 
