@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T20:50:29.000Z",
-  "heartbeatAt": "2026-12-28T20:50:29.000Z",
-  "expiresAt": "2026-12-29T00:50:29.000Z",
+  "heartbeatAt": "2026-12-28T21:02:09.000Z",
+  "expiresAt": "2026-12-29T01:02:09.000Z",
   "checkpoint": {
-    "evidence": "Registry #1915 admitted, G1 released, current dispatcher SAFE",
-    "next": "Isolated non-gating cold candidate roles and independent ordinary same-source evidence"
+    "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
+    "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
   },
   "branch": "work/pco-cold-fanout-g2-20261228",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
       "next": "Independent review, protected checks, immediate preflight, merge and handoff"
     }
-  }
+  },
+  "pr": 1916
 }
