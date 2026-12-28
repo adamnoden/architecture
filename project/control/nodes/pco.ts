@@ -44,6 +44,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-shadow-v2-result.md']
   },
   {
+    id: 'PCO-CI-AFFECTED-PROOF-SHADOW', owners: ['PCO', 'CCR', 'STR'],
+    title: 'Qualify authenticated affected-proof shadow reuse for exact independent input closures',
+    dependencies: ['PCO-CI-VALIDATION-MAINTENANCE', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed PCO assignment with CCR and STR after registry-only admission and a fresh normal lease. Qualify one actual cold-origin and current identity test and one source-owned structural-interface numerical projection in non-gating shadow only, with fresh complete engineering and live control admission. Require independently authenticated exact source, runtime, role command, complete read/effect/coverage closure and raw cold evidence; reject changed-source, stale-attempt, cross-role and PR-versus-Pages substitutions. Preserve the unchanged ordinary oracle, every required job, existing protections and current publication checks. No protected reuse or promotion, test skip, scientific source change, physical admission, changed runner policy or paid capacity.' },
+    closeoutEvidence: ['project/pco/ci-affected-proof-shadow-result.md']
+  },
+  {
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],
