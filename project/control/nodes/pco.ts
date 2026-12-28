@@ -44,6 +44,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-shadow-v2-result.md']
   },
   {
+    id: 'PCO-CI-HEALTH-COLD-FANOUT', owners: ['PCO', 'CCR', 'STR', 'PUB'],
+    title: 'Qualify separate cold reference-house and remaining health jobs against full repository health',
+    dependencies: ['PCO-CI-SHADOW', 'PCO-CI-VALIDATION-MAINTENANCE', 'PCO-CI-LIGHTING-SIX-SIBLINGS'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed PCO qualification after registry admission and a fresh normal lease. Compare the complete reference-house suite and every remaining health command in original order on separate fresh VMs against the unchanged same-source ordinary run. Recreate full preparation in each VM. Authenticate provider, source, runtime, effects, raw outcomes, timing and memory. Require all workers to succeed. Preserve the protected health ID, Full repository health name, dependency edges, worker checks and protections. Non-gating only. No promotion, omissions, proof reuse, paid capacity or public or physical admission.' },
+    closeoutEvidence: ['project/pco/ci-health-cold-fanout-result.md']
+  },
+  {
     id: 'PCO-CI-LIGHTING-SIX-SIBLINGS', owners: ['PCO', 'CCR', 'IAS'],
     title: 'Schedule the six first-lighting lining cases in separate native test files',
     dependencies: ['PCO-CI-WAIT', 'PCO-NATIVE-LIGHTING-GEOMETRY'],
