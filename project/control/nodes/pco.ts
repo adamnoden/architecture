@@ -44,6 +44,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-shadow-v2-result.md']
   },
   {
+    id: 'PCO-CI-LIGHTING-SIX-SIBLINGS', owners: ['PCO', 'CCR', 'IAS'],
+    title: 'Schedule the six first-lighting lining cases in separate native test files',
+    dependencies: ['PCO-CI-WAIT', 'PCO-NATIVE-LIGHTING-GEOMETRY'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Explicit owner-directed PCO assignment with CCR and IAS after registry-only admission and a fresh normal lease. Retain the original path and add five siblings. Preserve all six test bodies, assertions, adverse cases and ordinary discovery. Update the IAS consumer list and ordered producer check. Require current cold parity, resource telemetry, all document admissions and owner-reviewed dependent RWT and STR replay evidence. Preserve source bindings, raw inputs, receipt checks and all required validation. No forced concurrency, skips, reuse, production design changes, paid capacity or public or physical admission.' },
+    closeoutEvidence: ['project/pco/ci-lighting-six-siblings-result.md']
+  },
+  {
     id: 'PCO-CI-AFFECTED-PROOF-SHADOW', owners: ['PCO', 'CCR', 'STR'],
     title: 'Qualify authenticated affected-proof shadow reuse for exact independent input closures',
     dependencies: ['PCO-CI-VALIDATION-MAINTENANCE', 'CCR-MUTATION-AUDIT'],
