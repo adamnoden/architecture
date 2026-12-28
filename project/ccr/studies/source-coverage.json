@@ -1321,6 +1321,11 @@
         "compiler/reference-house/current-design-study-lighting-circuit.test.ts",
         "compiler/reference-house/current-design-study-cable-installation.test.ts",
         "compiler/reference-house/current-design-first-lighting-lining.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration-01-parity.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration-02-choice.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration-03-adverse.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration-04-normal-reserve.test.ts",
+        "compiler/reference-house/current-design-first-lighting-lining-integration-05-straight-land.test.ts",
         "compiler/reference-house/current-design-first-lighting-lining-integration.test.ts",
         "project/ade/browser-editor/engineering-api.ts"
       ],
@@ -1333,7 +1338,7 @@
         "node --import tsx --test compiler/reference-house/current-design-first-lighting-whole-cut.test.ts",
         "node --import tsx project/ias/studies/first-lighting-lining.ts --check",
         "node --import tsx --test compiler/reference-house/current-design-first-lighting-lining.test.ts",
-        "node --import tsx --test compiler/reference-house/current-design-first-lighting-lining-integration.test.ts"
+        "node --import tsx --test compiler/reference-house/current-design-first-lighting-lining-integration-01-parity.test.ts compiler/reference-house/current-design-first-lighting-lining-integration-02-choice.test.ts compiler/reference-house/current-design-first-lighting-lining-integration-03-adverse.test.ts compiler/reference-house/current-design-first-lighting-lining-integration-04-normal-reserve.test.ts compiler/reference-house/current-design-first-lighting-lining-integration-05-straight-land.test.ts compiler/reference-house/current-design-first-lighting-lining-integration.test.ts"
       ]
     },
     {
