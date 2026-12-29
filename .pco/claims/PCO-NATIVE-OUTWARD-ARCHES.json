@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T17:59:09.000Z",
-  "expiresAt": "2026-12-29T21:59:09.000Z",
+  "heartbeatAt": "2026-12-29T18:10:19.000Z",
+  "expiresAt": "2026-12-29T22:10:19.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. Genuine 13-witness write/check and 96-case comparison, 14 focused controls and current 803-file admission passed at local 33f16c13. Output only data-case in one SVG. Test repo alias and prior protected siblings running, waiting for terminal before push.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Corrected 33f16c13 pushed after earlier runs terminal. Actual local npm run test:repo passed. Signed W 3f4edbfb verified. Await six new exact workflows and independent review.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
