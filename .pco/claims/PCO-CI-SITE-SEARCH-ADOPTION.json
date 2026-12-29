@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T06:39:12.000Z",
-  "heartbeatAt": "2026-12-29T06:39:12.000Z",
-  "expiresAt": "2026-12-29T10:39:12.000Z",
+  "heartbeatAt": "2026-12-29T06:45:28.000Z",
+  "expiresAt": "2026-12-29T10:45:28.000Z",
   "branch": "work/pco-site-search-adoption-g3-20261229",
   "predecessor": {
     "leaseId": "8e334609-8f29-4bcc-be03-79073733678e",
@@ -31,5 +31,6 @@
       "evidence": "Draft #1923 8472b6d8e8c16cef70b055673182e4abc04d9400 qualification only. Local tests and engineering admission passed.",
       "next": "Verify actual provider, raw site and dry assembly, independent review and handoff without deployment."
     }
-  }
+  },
+  "pr": 1924
 }
