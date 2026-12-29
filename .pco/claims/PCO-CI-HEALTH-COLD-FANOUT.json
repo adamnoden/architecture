@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "a9707c2a-ea0b-46c8-8cf2-6f582c8558a6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-28T20:50:29.000Z",
-  "heartbeatAt": "2026-12-28T22:27:42.000Z",
-  "expiresAt": "2026-12-28T22:27:42.000Z",
-  "checkpoint": {
-    "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
-    "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
-  },
-  "branch": "work/pco-cold-fanout-g2-20261228",
+  "claimedAt": "2026-12-29T08:37:20.000Z",
+  "heartbeatAt": "2026-12-29T08:37:20.000Z",
+  "expiresAt": "2026-12-29T12:37:20.000Z",
+  "branch": "work/pco-health-integrated-g3-20261229",
   "predecessor": {
-    "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
-    "generation": 1,
-    "branch": "work/pco-cold-fanout-registry-g1-20261228",
-    "pr": 1915,
+    "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
+    "generation": 2,
+    "branch": "work/pco-cold-fanout-g2-20261228",
+    "pr": 1916,
     "checkpoint": {
-      "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
-      "next": "Independent review, protected checks, immediate preflight, merge and handoff"
+      "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
+      "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
     }
   },
   "recoverySource": {
-    "leaseId": "769330ba-e130-4b8f-8030-b5c60f30d90c",
-    "generation": 1,
-    "branch": "work/pco-cold-fanout-registry-g1-20261228",
-    "pr": 1915,
+    "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
+    "generation": 2,
+    "branch": "work/pco-cold-fanout-g2-20261228",
+    "pr": 1916,
     "checkpoint": {
-      "evidence": "PR #1915 88963c36fff10940e82bd2253793aee6ca5c4206 four registry paths, 228 preceding nodes intact",
-      "next": "Independent review, protected checks, immediate preflight, merge and handoff"
+      "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
+      "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
     }
-  },
-  "pr": 1916,
-  "releasedAt": "2026-12-28T22:27:42.000Z",
-  "releaseReason": "handoff"
+  }
 }
