@@ -1,42 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "79256d3b-0967-48a4-af07-ba61aca5dfa3",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "066735fe-3eb1-4097-bfab-cadd94dd28fb",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T19:53:36.000Z",
-  "heartbeatAt": "2026-12-29T21:37:25.000Z",
-  "expiresAt": "2026-12-29T21:37:25.000Z",
-  "branch": "work/pco-health-cold-g6-20261229",
+  "claimedAt": "2026-12-29T21:40:34.000Z",
+  "heartbeatAt": "2026-12-29T21:40:34.000Z",
+  "expiresAt": "2026-12-30T01:40:34.000Z",
+  "branch": "work/pco-health-clean-g7-20261229",
+  "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
-    "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
-    "generation": 5,
-    "branch": "work/pco-fixture-input-g5-20261229",
-    "pr": 1926,
+    "leaseId": "79256d3b-0967-48a4-af07-ba61aca5dfa3",
+    "generation": 6,
+    "branch": "work/pco-health-cold-g6-20261229",
+    "pr": 1930,
     "checkpoint": {
-      "evidence": "Draft #1926 exact 8374a779. Exact first attempt Validate 52516565224 still executing unchanged health. No other live work. Report and adverse supplement prepared.",
-      "next": "Verify final timing from provider logs once available. No rerun or promotion."
+      "evidence": "G6 on f2c467c1. Draft 1930. 14 additional cache-root type and near-name challenges across lighting/east refused before scratch creation, including symlink and regular file. Full health still active. No workflow changes.",
+      "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
     }
   },
   "recoverySource": {
-    "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
-    "generation": 5,
-    "branch": "work/pco-fixture-input-g5-20261229",
-    "pr": 1926,
+    "leaseId": "79256d3b-0967-48a4-af07-ba61aca5dfa3",
+    "generation": 6,
+    "branch": "work/pco-health-cold-g6-20261229",
+    "pr": 1930,
     "checkpoint": {
-      "evidence": "Draft #1926 exact 8374a779. Exact first attempt Validate 52516565224 still executing unchanged health. No other live work. Report and adverse supplement prepared.",
-      "next": "Verify final timing from provider logs once available. No rerun or promotion."
+      "evidence": "G6 on f2c467c1. Draft 1930. 14 additional cache-root type and near-name challenges across lighting/east refused before scratch creation, including symlink and regular file. Full health still active. No workflow changes.",
+      "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
     }
-  },
-  "checkpoint": {
-    "evidence": "G6 on f2c467c1. Draft 1930. 14 additional cache-root type and near-name challenges across lighting/east refused before scratch creation, including symlink and regular file. Full health still active. No workflow changes.",
-    "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
-  },
-  "pr": 1930,
-  "releasedAt": "2026-12-29T21:37:25.000Z",
-  "releaseReason": "handoff"
+  }
 }
