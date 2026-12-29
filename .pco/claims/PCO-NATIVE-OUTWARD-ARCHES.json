@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T17:48:20.000Z",
-  "expiresAt": "2026-12-29T21:48:20.000Z",
+  "heartbeatAt": "2026-12-29T17:59:09.000Z",
+  "expiresAt": "2026-12-29T21:59:09.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. HOLD on failed full health 162683292831. Review confirmed stale retained-component-contact.svg. Authentic current-projection-witnesses writer and check running. No unchanged retry.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Genuine 13-witness write/check and 96-case comparison, 14 focused controls and current 803-file admission passed at local 33f16c13. Output only data-case in one SVG. Test repo alias and prior protected siblings running, waiting for terminal before push.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
