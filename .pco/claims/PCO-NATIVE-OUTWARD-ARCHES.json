@@ -1,41 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-OUTWARD-ARCHES",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "d61bb8c3-4e6a-42ab-9795-e7d09d0594e4",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "512af374-1214-4544-8387-de952f3a3e74",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T15:20:38.000Z",
-  "heartbeatAt": "2026-12-29T16:09:57.000Z",
-  "expiresAt": "2026-12-29T16:09:57.000Z",
+  "claimedAt": "2026-12-29T16:13:45.000Z",
+  "heartbeatAt": "2026-12-29T16:13:45.000Z",
+  "expiresAt": "2026-12-29T20:13:45.000Z",
   "checkpoint": {
-    "evidence": "Local a571976a2. ABBA all eight actual commands passed and parity verified. Checking adjacent --check and actual engineering admission before private handoff.",
-    "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
+    "evidence": "Verified G2 handoff and a571976a bundle on 0927c485. No other owner.",
+    "next": "Regenerate reviewed source-bound proofs and verify serial and opt-in controls before publication."
   },
-  "branch": "work/pco-native-outward-arches-g2-20261229",
+  "branch": "work/pco-native-outward-arches-g3-20261229",
   "predecessor": {
-    "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
-    "generation": 1,
-    "branch": "work/pco-native-outward-arches-registry-g1-20261229",
-    "pr": 1928,
+    "leaseId": "d61bb8c3-4e6a-42ab-9795-e7d09d0594e4",
+    "generation": 2,
+    "branch": "work/pco-native-outward-arches-g2-20261229",
     "checkpoint": {
-      "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
-      "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
+      "evidence": "Local a571976a2. ABBA all eight actual commands passed and parity verified. Checking adjacent --check and actual engineering admission before private handoff.",
+      "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
     }
   },
   "recoverySource": {
-    "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
-    "generation": 1,
-    "branch": "work/pco-native-outward-arches-registry-g1-20261229",
-    "pr": 1928,
+    "leaseId": "d61bb8c3-4e6a-42ab-9795-e7d09d0594e4",
+    "generation": 2,
+    "branch": "work/pco-native-outward-arches-g2-20261229",
     "checkpoint": {
-      "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
-      "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
+      "evidence": "Local a571976a2. ABBA all eight actual commands passed and parity verified. Checking adjacent --check and actual engineering admission before private handoff.",
+      "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
     }
-  },
-  "releasedAt": "2026-12-29T16:09:57.000Z",
-  "releaseReason": "handoff"
+  }
 }
