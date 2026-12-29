@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-OUTWARD-ARCHES",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "d61bb8c3-4e6a-42ab-9795-e7d09d0594e4",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T13:54:29.805Z",
-  "heartbeatAt": "2026-12-29T15:18:14.000Z",
-  "expiresAt": "2026-12-29T15:18:14.000Z",
+  "claimedAt": "2026-12-29T15:20:38.000Z",
+  "heartbeatAt": "2026-12-29T15:20:38.000Z",
+  "expiresAt": "2026-12-29T19:20:38.000Z",
   "checkpoint": {
-    "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
-    "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
+    "evidence": "Registration #1928 merged exact 0927c485, G1 handoff, safe and zero claims.",
+    "next": "Measure exact opt-in native outward and bearing workers against serial. Hold adoption on source or timing gap."
   },
-  "branch": "work/pco-native-outward-arches-registry-g1-20261229",
-  "note": "#1927 exceptional absent-node registration only on b100d746. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1928,
-  "releasedAt": "2026-12-29T15:18:14.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-native-outward-arches-g2-20261229",
+  "predecessor": {
+    "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
+    "generation": 1,
+    "branch": "work/pco-native-outward-arches-registry-g1-20261229",
+    "pr": 1928,
+    "checkpoint": {
+      "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
+      "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
+    "generation": 1,
+    "branch": "work/pco-native-outward-arches-registry-g1-20261229",
+    "pr": 1928,
+    "checkpoint": {
+      "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
+      "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
+    }
+  }
 }
