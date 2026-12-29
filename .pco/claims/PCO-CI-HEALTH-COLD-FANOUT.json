@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T19:53:36.000Z",
-  "heartbeatAt": "2026-12-29T21:17:56.000Z",
-  "expiresAt": "2026-12-30T01:17:56.000Z",
+  "heartbeatAt": "2026-12-29T21:28:09.000Z",
+  "expiresAt": "2026-12-30T01:28:09.000Z",
   "branch": "work/pco-health-cold-g6-20261229",
   "predecessor": {
     "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
@@ -33,7 +33,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "G6 on f2c467c1. Draft 1930. Independent review 8200051952 accepted retained diagnostic only. Hold physical namespace equality and timing. Current ordinary job 162780188391 still executing Check repository health. No re-run.",
+    "evidence": "G6 on f2c467c1. Draft 1930. 14 additional cache-root type and near-name challenges across lighting/east refused before scratch creation, including symlink and regular file. Full health still active. No workflow changes.",
     "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
   },
   "pr": 1930
