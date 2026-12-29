@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T23:41:30.145Z",
-  "heartbeatAt": "2026-12-29T23:46:01.000Z",
-  "expiresAt": "2026-12-30T03:46:01.000Z",
+  "heartbeatAt": "2026-12-29T23:56:15.000Z",
+  "expiresAt": "2026-12-30T03:56:15.000Z",
   "checkpoint": {
-    "evidence": "Registry #1933 fa38dd5c8. 190 controls, projections, validator and typecheck passed, four paths reviewed.",
+    "evidence": "Registry #1933 fa38dd5c8. Signed W b7bf0b26 ordered parents verified. 52639587257 attempt one source and publication green, four jobs running.",
     "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
   },
   "branch": "work/pco-ci-floor-section-g1-20261229",
