@@ -68,6 +68,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-affected-proof-shadow-result.md']
   },
   {
+    id: 'PCO-CI-ORDERED-SITE-SEARCH', owners: ['PCO', 'SWE', 'PUB'],
+    title: 'Qualify deterministic local search indexing during parallel VitePress rendering',
+    dependencies: ['PCO-CI-VALIDATION-MAINTENANCE', 'SWE-PUBLICATION'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed site-only comparison after registry admission and a fresh normal lease. Compare one clean locked original with two isolated ordered builds, preserving parallel rendering. Verify actual date inputs, source, dependencies, runtime, provider, raw index and site bytes, search results and browser evidence. Preserve all protected checks, Pages deployment and PDF gates. No production patch, proof reuse, promotion, public release or paid capacity.' },
+    closeoutEvidence: ['project/pco/ordered-site-search-result.md']
+  },
+  {
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],
