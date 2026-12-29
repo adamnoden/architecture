@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T15:20:38.000Z",
-  "heartbeatAt": "2026-12-29T15:56:20.000Z",
-  "expiresAt": "2026-12-29T19:56:20.000Z",
+  "heartbeatAt": "2026-12-29T16:07:44.000Z",
+  "expiresAt": "2026-12-29T20:07:44.000Z",
   "checkpoint": {
-    "evidence": "Local a571976a2. Both worker sets passed both invocations with equal output bytes, peak two children, no surviving child. Final serial BA in progress.",
+    "evidence": "Local a571976a2. ABBA all eight actual commands passed and parity verified. Checking adjacent --check and actual engineering admission before private handoff.",
     "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
   },
   "branch": "work/pco-native-outward-arches-g2-20261229",
