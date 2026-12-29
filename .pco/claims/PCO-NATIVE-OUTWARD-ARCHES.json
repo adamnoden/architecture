@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T18:42:53.000Z",
-  "expiresAt": "2026-12-29T22:42:53.000Z",
+  "heartbeatAt": "2026-12-29T18:53:33.000Z",
+  "expiresAt": "2026-12-29T22:53:33.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. All five companion workflows passed. 30 of 31 current jobs green including ground and editor. Only Full repository health 162701131532 remains active before aggregate and publication preflight.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Live PR #1929 still exact 33f16c13 signed source 3f4edbfb. All five companions successful. Required health 162701131532 still running on attempt 1. Retaining lease through completion and canonical preflight.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
