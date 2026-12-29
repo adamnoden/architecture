@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-NATIVE-OUTWARD-ARCHES",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-29T13:54:29.805Z",
+  "heartbeatAt": "2026-12-29T13:54:29.805Z",
+  "expiresAt": "2026-12-29T17:54:29.805Z",
+  "checkpoint": {
+    "evidence": "Issue #1927 recorded before CAS. Both prerequisites complete, dispatcher safe and retained path absent.",
+    "next": "Register one manual packet, review, protect, preflight and hand off."
+  },
+  "branch": "work/pco-native-outward-arches-registry-g1-20261229",
+  "note": "#1927 exceptional absent-node registration only on b100d746. Temporary fail-closed dispatch acknowledged. No implementation."
+}
