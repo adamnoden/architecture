@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T10:35:46.000Z",
-  "heartbeatAt": "2026-12-29T11:19:10.000Z",
-  "expiresAt": "2026-12-29T14:19:10.000Z",
+  "heartbeatAt": "2026-12-29T11:32:37.000Z",
+  "expiresAt": "2026-12-29T14:32:37.000Z",
   "branch": "work/pco-fixture-input-g4-20261229",
   "note": "Diagnostic only. Trace three cold mirror consumers against generated preview and STR CPython state. Preserve #1925. No routing.",
   "predecessor": {
@@ -30,7 +30,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "#1925 comment 8183178952. Isolated lighting reproduces all 4 exits and exact common scratch snapshots; 23 misses then reads per positive invocation. East downstream pair passed.",
-    "next": "Complete last east territory mirror. Audit exact evidence, note lighting timing and release handoff."
+    "evidence": "#1925 comment 8183178952. G4 offline comparator checks reconstructed input deltas, matching source activity and expected exits.",
+    "next": "Finalize independent evidence transfer, check live ownership and hand off. No CI run."
   }
 }
