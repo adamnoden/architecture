@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-OUTWARD-ARCHES",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "a9f8e7e1-5999-4b2c-8632-53c65231a459",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T13:54:29.805Z",
-  "heartbeatAt": "2026-12-29T15:13:40.000Z",
-  "expiresAt": "2026-12-29T19:13:40.000Z",
+  "heartbeatAt": "2026-12-29T15:18:14.000Z",
+  "expiresAt": "2026-12-29T15:18:14.000Z",
   "checkpoint": {
     "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
     "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
   },
   "branch": "work/pco-native-outward-arches-registry-g1-20261229",
   "note": "#1927 exceptional absent-node registration only on b100d746. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1928
+  "pr": 1928,
+  "releasedAt": "2026-12-29T15:18:14.000Z",
+  "releaseReason": "handoff"
 }
