@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T16:43:28.000Z",
-  "expiresAt": "2026-12-29T20:43:28.000Z",
+  "heartbeatAt": "2026-12-29T16:53:35.000Z",
+  "expiresAt": "2026-12-29T20:53:35.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. Fresh four-role Plant strict cold equality and pre/post guards passed. IAS whole-cut, lining, crafted, occupied and removable passed. Study baseline finite hit standard 900 s and local pilot timed out under concurrent load. Preserving failures for separate isolated qualification.",
+    "evidence": "G3 from 0927c485 and measured a571976a. All four drawing producers regenerated and checked on current inputs. 34-file substantive source eda19f6e, tree bbe8b468. New Study finite child exited cleanly. Print and STR controls active, then isolated original finite and serial Docker comparison.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
