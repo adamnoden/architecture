@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T21:40:34.000Z",
-  "heartbeatAt": "2026-12-29T23:18:11.000Z",
-  "expiresAt": "2026-12-30T03:18:11.000Z",
+  "heartbeatAt": "2026-12-29T23:27:37.000Z",
+  "expiresAt": "2026-12-30T03:27:37.000Z",
   "branch": "work/pco-health-clean-g7-20261229",
   "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
@@ -34,8 +34,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "G7 f2c467c1. 1931 protected check running since 21:55:42 and original prefix comparison since 22:14:56, 23:18 UTC both first attempts active. Keep FULL_COLD, kernel mismatch explicit.",
-    "next": "Verify clean role membership, live provenance, cold outcomes, actual resource costs and lighting deadline. Hold promotion."
+    "evidence": "G7 f2c467c1. 1931 ordinary 52621738485 green 2898 labels RH3505.62s STR998.95s lighting88.33s. Oracle pending.",
+    "next": "Authenticate remaining role ZIP and numeric provider metadata, report hold and release."
   },
   "pr": 1931
 }
