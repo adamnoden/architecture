@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-OUTWARD-ARCHES",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "d61bb8c3-4e6a-42ab-9795-e7d09d0594e4",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T15:20:38.000Z",
-  "heartbeatAt": "2026-12-29T16:07:44.000Z",
-  "expiresAt": "2026-12-29T20:07:44.000Z",
+  "heartbeatAt": "2026-12-29T16:09:57.000Z",
+  "expiresAt": "2026-12-29T16:09:57.000Z",
   "checkpoint": {
     "evidence": "Local a571976a2. ABBA all eight actual commands passed and parity verified. Checking adjacent --check and actual engineering admission before private handoff.",
     "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
@@ -35,5 +35,7 @@
       "evidence": "Registry PR #1928 2f440e2d only. Only active job 162544189707 still on first attempt at 15:13 UTC, waiting for aggregate and canonical validation.",
       "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
     }
-  }
+  },
+  "releasedAt": "2026-12-29T16:09:57.000Z",
+  "releaseReason": "handoff"
 }
