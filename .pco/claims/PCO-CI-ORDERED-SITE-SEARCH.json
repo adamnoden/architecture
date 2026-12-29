@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T00:09:44.234Z",
-  "heartbeatAt": "2026-12-29T00:09:44.234Z",
-  "expiresAt": "2026-12-29T04:09:44.234Z",
+  "heartbeatAt": "2026-12-29T00:12:18.000Z",
+  "expiresAt": "2026-12-29T04:12:18.000Z",
   "checkpoint": {
-    "evidence": "Issue #1918 records exceptional bootstrap before CAS, both prerequisites complete and dispatcher safe.",
-    "next": "Register one manual node, obtain independent review and protected checks, preflight and handoff."
+    "evidence": "Registry-only PR #1919 d59910c0e7d600a5782a693cb3ab1352e80053be, 190 controls, typecheck and projection checks passed",
+    "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
   },
   "branch": "work/pco-site-search-registry-g1-20261229",
-  "note": "#1918 exceptional absent-node registry only on b7ad7d02. Temporary fail-closed dispatch acknowledged. No implementation."
+  "note": "#1918 exceptional absent-node registry only on b7ad7d02. Temporary fail-closed dispatch acknowledged. No implementation.",
+  "pr": 1919
 }
