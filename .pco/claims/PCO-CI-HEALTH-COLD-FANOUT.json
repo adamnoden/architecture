@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T19:53:36.000Z",
-  "heartbeatAt": "2026-12-29T20:14:06.000Z",
-  "expiresAt": "2026-12-30T00:14:06.000Z",
+  "heartbeatAt": "2026-12-29T20:14:48.000Z",
+  "expiresAt": "2026-12-30T00:14:48.000Z",
   "branch": "work/pco-health-cold-g6-20261229",
   "predecessor": {
     "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
@@ -33,7 +33,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "G6 on f2c467c1. Private 3aae8c986 exact five paths. Independent scoped diagnostic source ACCEPT, 21 controls, 9 mutation refusals, 803 JSON 8 bindings and full typecheck passed. Local 231s and 364s both over lighting threshold. Actual source and generated input trace running.",
+    "evidence": "G6 on f2c467c1. Draft 1930 exact 3aae8c986. G5 adverse correction, actual CI and fresh local paired traces. No promotion.",
     "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
-  }
+  },
+  "pr": 1930
 }
