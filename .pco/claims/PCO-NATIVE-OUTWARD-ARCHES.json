@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T15:20:38.000Z",
-  "heartbeatAt": "2026-12-29T15:33:10.000Z",
-  "expiresAt": "2026-12-29T19:33:10.000Z",
+  "heartbeatAt": "2026-12-29T15:44:45.000Z",
+  "expiresAt": "2026-12-29T19:44:45.000Z",
   "checkpoint": {
-    "evidence": "Local a571976a2. Serial 8-row control passed in 512s. Five focused controls pass, exact case body SHA a79cf1cb. Remaining trials underway.",
+    "evidence": "Local a571976a2. First ordinary outward and bearing 512.017 and 258.98 seconds. First two-worker outward 372.55 seconds with identical stdout and receipt; two children reaped. ABBA not finished.",
     "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
   },
   "branch": "work/pco-native-outward-arches-g2-20261229",
