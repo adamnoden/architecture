@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW-V2",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b899abb5-54d6-4ff4-81b6-ed79d4e2c085",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-28T22:31:06.000Z",
-  "heartbeatAt": "2026-12-28T22:37:13.000Z",
-  "expiresAt": "2026-12-29T02:37:13.000Z",
+  "heartbeatAt": "2026-12-29T00:06:33.000Z",
+  "expiresAt": "2026-12-29T00:06:33.000Z",
   "checkpoint": {
     "evidence": "PR #1917 a231a600ccb80793939d6c456021c056ededc04a passed V2 corrected smoke, actual TS sample, inventory, control, typecheck and bindings",
     "next": "Independently verify native parity and ordinary protected results, provider ZIP and review, exact preflight and handoff"
@@ -36,5 +36,7 @@
       "next": "Require independent exact review, protected success, canonical preflight, default-branch adoption and separately authenticated W before one trial."
     }
   },
-  "pr": 1917
+  "pr": 1917,
+  "releasedAt": "2026-12-29T00:06:33.000Z",
+  "releaseReason": "handoff"
 }
