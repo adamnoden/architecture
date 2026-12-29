@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T18:21:08.000Z",
-  "expiresAt": "2026-12-29T22:21:08.000Z",
+  "heartbeatAt": "2026-12-29T18:31:56.000Z",
+  "expiresAt": "2026-12-29T22:31:56.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. Authenticated current artifact 18169394409 plus numeric job 162700342595 and ledger 162704003191 on exact signed W. FULL_COLD verified. Protected Validate and companion checks monitored under same G3.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Wick accepted corrected exact source at 8195325645 subject to protected validation. Current 28 checks passed including all finite-house programmes. Full health, ground and editor proof active. No rerun.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
