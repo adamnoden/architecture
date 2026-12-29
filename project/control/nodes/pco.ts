@@ -84,6 +84,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/site-search-adoption-result.md']
   },
   {
+    id: 'PCO-NATIVE-OUTWARD-ARCHES', owners: ['PCO', 'CCR', 'STR'],
+    title: 'Qualify opt-in two-worker outward arch cases against serial receipts',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed native CI qualification after registry admission and a fresh normal lease. Limit parallelism to two fresh processes for independent outward and bearing cases. Preserve serial default, traversal, tie order, both raw JSON products and every check. Require alternating native trials, resource and failure controls, actual source-bound dependent proof requalification and independent review. No spatial solver changes, default activation, proof reuse, gate weakening, paid capacity or physical admission.' },
+    closeoutEvidence: ['project/pco/native-outward-arches-result.md']
+  },
+  {
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],
