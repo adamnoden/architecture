@@ -6,6 +6,18 @@ import readback
 
 
 class Controls(unittest.TestCase):
+    def test_pages_steps(self):
+        # PR dry assembly must preserve every pre-upload Pages command.
+        live = r.Path('.github/workflows/docs-pages.yml').read_text()
+        shadow = r.Path(r.cold.WORKFLOW).read_text().split('  pages:\n',1)[1].split('  compare:\n',1)[0]
+        expected = live[live.index('      - name: Checkout'):live.index('      - name: Upload Pages artifact')]
+        actual = shadow[shadow.index('      - name: Checkout'):shadow.index('      - name: Measure')]
+        self.assertEqual(actual.replace('      - name: Bind original installation\n'
+            '        run: python3 -B scripts/site-search/pages.py begin\n\n',''),expected)
+        self.assertNotIn('deploy-pages',shadow)
+        self.assertNotIn('upload-pages',shadow)
+        self.assertNotIn('pages: write',shadow)
+
     def test_envelope(self):
         files = {'site/index.html': b'\x00\n', 'home/test': b''}
         raw = r.pack({},files)
