@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T04:39:17.000Z",
-  "heartbeatAt": "2026-12-29T04:39:17.000Z",
-  "expiresAt": "2026-12-29T08:39:17.000Z",
+  "heartbeatAt": "2026-12-29T04:47:10.000Z",
+  "expiresAt": "2026-12-29T08:47:10.000Z",
   "checkpoint": {
-    "evidence": "Main b100d746cbcdd472ce6376085c8549a27315c71c SAFE 04:38:47, G1 released, exact V3 and V2 plan authenticated",
-    "next": "Qualify on PR only, Pages-equivalent assembly without deployment, fresh cold receipts and independent handoff"
+    "evidence": "Draft #1923 8472b6d8e8c16cef70b055673182e4abc04d9400 qualification only. Local tests and engineering admission passed.",
+    "next": "Verify actual provider, raw site and dry assembly, independent review and handoff without deployment."
   },
   "branch": "work/pco-site-search-adoption-g2-20261229",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Registry only #1922 6c05c577ed0c1ec2b92d6eb50c09ebcb1868725e, 190 controls, validator and typecheck passed",
       "next": "Independent review, ordinary checks and exact preflight, merge and handoff."
     }
-  }
+  },
+  "pr": 1923
 }
