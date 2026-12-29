@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T11:57:03.000Z",
-  "heartbeatAt": "2026-12-29T12:30:53.000Z",
-  "expiresAt": "2026-12-29T15:30:53.000Z",
+  "heartbeatAt": "2026-12-29T12:43:59.000Z",
+  "expiresAt": "2026-12-29T15:43:59.000Z",
   "branch": "work/pco-fixture-input-g5-20261229",
   "note": "Non-gating three-fixture tracked copy qualification. Preserve required checks, compare scratch mirrors, no promotion.",
   "predecessor": {
@@ -33,7 +33,7 @@
   },
   "pr": 1926,
   "checkpoint": {
-    "evidence": "Draft #1926 exact 8374a779. Original 3 of 3 finished under trace. Proposed started sequentially. Ground Native Finite publication and PLT passed.",
-    "next": "Verify generated-state and consumer access deltas and actual ordinary timing. Hold immutable diagnostic only."
+    "evidence": "Draft #1926 exact 8374a779. Both candidate lighting and downstream passed with unchanged controls. 1875 generated inputs equal outside scratch. Private strict supplement 17 tests and synthetic hosted shape controls passed.",
+    "next": "Complete third consumer, validate access identity and protected results before handoff."
   }
 }
