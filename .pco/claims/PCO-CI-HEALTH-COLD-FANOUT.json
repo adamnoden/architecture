@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T19:53:36.000Z",
-  "heartbeatAt": "2026-12-29T20:25:33.000Z",
-  "expiresAt": "2026-12-30T00:25:33.000Z",
+  "heartbeatAt": "2026-12-29T20:36:12.000Z",
+  "expiresAt": "2026-12-30T00:36:12.000Z",
   "branch": "work/pco-health-cold-g6-20261229",
   "predecessor": {
     "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
@@ -33,7 +33,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "G6 on f2c467c1. Draft 1930 W 69e4ec8622 verified. Both local ordinary arms passed all three functional cases but missed lighting deadline. Hosted PLT 2/2, source and publication green, four jobs active. Child traces in progress.",
+    "evidence": "G6 on f2c467c1. Draft 1930. Exact 4 lighting child outcomes match, 23 pyc reads per successful command now misses with same-task source reads. PLT passed. Ground, native, publication and source passed. Finite and health active.",
     "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
   },
   "pr": 1930
