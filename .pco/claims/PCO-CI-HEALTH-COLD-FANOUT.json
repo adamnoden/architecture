@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T19:53:36.000Z",
-  "heartbeatAt": "2026-12-29T20:47:10.000Z",
-  "expiresAt": "2026-12-30T00:47:10.000Z",
+  "heartbeatAt": "2026-12-29T20:57:04.000Z",
+  "expiresAt": "2026-12-30T00:57:04.000Z",
   "branch": "work/pco-health-cold-g6-20261229",
   "predecessor": {
     "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
@@ -33,7 +33,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "G6 on f2c467c1. Exact draft 1930. Actual 5-file drift regenerated and verified, forged STATUS refused. Hosted finite, ground, publication, source, native and PLT green. Repository health active, paired territory traces pending. Independent 8198899402 HOLD.",
+    "evidence": "G6 on f2c467c1. Draft 1930 local 12 child traces: all six pairs agree, 815 pins intact, 8 refusals. Actual prior isolation observer on standalone clone: identical tracked scratch, zero generated file reads. Parent STR directory still enumerated. CI health running. Retain hold.",
     "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
   },
   "pr": 1930
