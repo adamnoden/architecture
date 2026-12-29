@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T21:40:34.000Z",
-  "heartbeatAt": "2026-12-29T21:40:34.000Z",
-  "expiresAt": "2026-12-30T01:40:34.000Z",
+  "heartbeatAt": "2026-12-29T21:50:38.000Z",
+  "expiresAt": "2026-12-30T01:50:38.000Z",
   "branch": "work/pco-health-clean-g7-20261229",
   "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
@@ -32,5 +32,9 @@
       "evidence": "G6 on f2c467c1. Draft 1930. 14 additional cache-root type and near-name challenges across lighting/east refused before scratch creation, including symlink and regular file. Full health still active. No workflow changes.",
       "next": "Compare exact source-fed consumer results, nominal wall limits and residual effect holds. Keep protected health unchanged."
     }
+  },
+  "checkpoint": {
+    "evidence": "G7 f2c467c1. Candidate 4feb9459. Two physical full Git clones separately installed 943 packages each. Both built docs. 26 comparison cases, three scoped original controls, Node controls and workflow guard passed. Checking parked inventories.",
+    "next": "Verify clean role membership, live provenance, cold outcomes, actual resource costs and lighting deadline. Hold promotion."
   }
 }
