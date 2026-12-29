@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T18:10:19.000Z",
-  "expiresAt": "2026-12-29T22:10:19.000Z",
+  "heartbeatAt": "2026-12-29T18:21:08.000Z",
+  "expiresAt": "2026-12-29T22:21:08.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. Corrected 33f16c13 pushed after earlier runs terminal. Actual local npm run test:repo passed. Signed W 3f4edbfb verified. Await six new exact workflows and independent review.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Authenticated current artifact 18169394409 plus numeric job 162700342595 and ledger 162704003191 on exact signed W. FULL_COLD verified. Protected Validate and companion checks monitored under same G3.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
