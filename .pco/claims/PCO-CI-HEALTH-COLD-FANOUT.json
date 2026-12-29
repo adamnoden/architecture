@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T10:35:46.000Z",
-  "heartbeatAt": "2026-12-29T11:32:37.000Z",
-  "expiresAt": "2026-12-29T14:32:37.000Z",
+  "heartbeatAt": "2026-12-29T11:42:44.000Z",
+  "expiresAt": "2026-12-29T14:42:44.000Z",
   "branch": "work/pco-fixture-input-g4-20261229",
   "note": "Diagnostic only. Trace three cold mirror consumers against generated preview and STR CPython state. Preserve #1925. No routing.",
   "predecessor": {
@@ -30,7 +30,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "#1925 comment 8183178952. G4 offline comparator checks reconstructed input deltas, matching source activity and expected exits.",
-    "next": "Finalize independent evidence transfer, check live ownership and hand off. No CI run."
+    "evidence": "#1925 comment 8183178952, paired downstream stdout/stderr and scratch verified. Only interrupted final case restarted with exact matching before/copy manifest.",
+    "next": "Complete retained evidence packaging, no further runs or PR, release as handoff."
   }
 }
