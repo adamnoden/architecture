@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T01:38:15.000Z",
-  "heartbeatAt": "2026-12-29T01:38:15.000Z",
-  "expiresAt": "2026-12-29T05:38:15.000Z",
+  "heartbeatAt": "2026-12-29T01:44:31.000Z",
+  "expiresAt": "2026-12-29T05:44:31.000Z",
   "checkpoint": {
-    "evidence": "Main b3f59c75222009d2ec85468e11f560d6fba6f8d0 SAFE, G1 released, 9 pins and transfers verified.",
-    "next": "Isolated original and 2 ordered builds, signed provider, raw browser and site comparison, protected checks and handoff."
+    "evidence": "PR #1920 01003ea059506d6b2020c50610548429de30f96a 8 additions, 190 control, typecheck, site smoke and 803 file guard passed",
+    "next": "Exact validation, signed proof, independent review, preflight, merge and handoff"
   },
   "branch": "work/pco-ordered-site-g2-20261229",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "Registry-only PR #1919 d59910c0e7d600a5782a693cb3ab1352e80053be, 190 controls, typecheck and projection checks passed",
       "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
     }
-  }
+  },
+  "pr": 1920
 }
