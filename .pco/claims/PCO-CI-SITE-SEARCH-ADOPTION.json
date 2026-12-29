@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SITE-SEARCH-ADOPTION",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "5436ade3-3ce8-45cd-b81f-4aafd76f74b4",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T06:39:12.000Z",
-  "heartbeatAt": "2026-12-29T06:45:28.000Z",
-  "expiresAt": "2026-12-29T10:45:28.000Z",
+  "heartbeatAt": "2026-12-29T08:34:52.000Z",
+  "expiresAt": "2026-12-29T08:34:52.000Z",
   "branch": "work/pco-site-search-adoption-g3-20261229",
   "predecessor": {
     "leaseId": "8e334609-8f29-4bcc-be03-79073733678e",
@@ -32,5 +32,7 @@
       "next": "Verify actual provider, raw site and dry assembly, independent review and handoff without deployment."
     }
   },
-  "pr": 1924
+  "pr": 1924,
+  "releasedAt": "2026-12-29T08:34:52.000Z",
+  "releaseReason": "handoff"
 }
