@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SITE-SEARCH-ADOPTION",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "978c889e-2f6b-4b43-a50c-d750574e7d9f",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T03:09:08.764Z",
-  "heartbeatAt": "2026-12-29T03:13:45.000Z",
-  "expiresAt": "2026-12-29T07:13:45.000Z",
+  "heartbeatAt": "2026-12-29T04:36:28.000Z",
+  "expiresAt": "2026-12-29T04:36:28.000Z",
   "checkpoint": {
     "evidence": "Registry only #1922 6c05c577ed0c1ec2b92d6eb50c09ebcb1868725e, 190 controls, validator and typecheck passed",
     "next": "Independent review, ordinary checks and exact preflight, merge and handoff."
   },
   "branch": "work/pco-site-search-adoption-registry-g1-20261229",
   "note": "#1921 exceptional absent-node registry only on c3de9218. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1922
+  "pr": 1922,
+  "releasedAt": "2026-12-29T04:36:28.000Z",
+  "releaseReason": "handoff"
 }
