@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T10:35:46.000Z",
-  "heartbeatAt": "2026-12-29T11:08:02.000Z",
-  "expiresAt": "2026-12-29T14:08:02.000Z",
+  "heartbeatAt": "2026-12-29T11:19:10.000Z",
+  "expiresAt": "2026-12-29T14:19:10.000Z",
   "branch": "work/pco-fixture-input-g4-20261229",
   "note": "Diagnostic only. Trace three cold mirror consumers against generated preview and STR CPython state. Preserve #1925. No routing.",
   "predecessor": {
@@ -30,7 +30,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "#1925 comment 8183178952. Generated role all three fixture assertions passed. Both east tests showed zero target data reads.",
-    "next": "Compare fresh isolated outputs and bytecode fallback, retain bounded evidence with wall overrun disclosed."
+    "evidence": "#1925 comment 8183178952. Isolated lighting reproduces all 4 exits and exact common scratch snapshots; 23 misses then reads per positive invocation. East downstream pair passed.",
+    "next": "Complete last east territory mirror. Audit exact evidence, note lighting timing and release handoff."
   }
 }
