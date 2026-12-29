@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T15:20:38.000Z",
-  "heartbeatAt": "2026-12-29T15:20:38.000Z",
-  "expiresAt": "2026-12-29T19:20:38.000Z",
+  "heartbeatAt": "2026-12-29T15:33:10.000Z",
+  "expiresAt": "2026-12-29T19:33:10.000Z",
   "checkpoint": {
-    "evidence": "Registration #1928 merged exact 0927c485, G1 handoff, safe and zero claims.",
-    "next": "Measure exact opt-in native outward and bearing workers against serial. Hold adoption on source or timing gap."
+    "evidence": "Local a571976a2. Serial 8-row control passed in 512s. Five focused controls pass, exact case body SHA a79cf1cb. Remaining trials underway.",
+    "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
   },
   "branch": "work/pco-native-outward-arches-g2-20261229",
   "predecessor": {
