@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T13:54:29.805Z",
-  "heartbeatAt": "2026-12-29T14:26:50.000Z",
-  "expiresAt": "2026-12-29T18:26:50.000Z",
+  "heartbeatAt": "2026-12-29T14:38:31.000Z",
+  "expiresAt": "2026-12-29T18:38:31.000Z",
   "checkpoint": {
-    "evidence": "Registry PR #1928 2f440e2d only. Native evidence, publication and saved bindings green. Ground, finite and Full repository health still underway. Independent registry diff verified.",
+    "evidence": "Registry PR #1928 2f440e2d only. Five hosted jobs green, including Ground and Finite. Awaiting health step and final aggregate, keeping one exact writer.",
     "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
   },
   "branch": "work/pco-native-outward-arches-registry-g1-20261229",
