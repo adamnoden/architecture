@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T08:37:20.000Z",
-  "heartbeatAt": "2026-12-29T08:37:20.000Z",
-  "expiresAt": "2026-12-29T12:37:20.000Z",
+  "heartbeatAt": "2026-12-29T08:46:36.000Z",
+  "expiresAt": "2026-12-29T12:46:36.000Z",
   "branch": "work/pco-health-integrated-g3-20261229",
   "predecessor": {
     "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
@@ -31,5 +31,6 @@
       "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
       "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
     }
-  }
+  },
+  "pr": 1925
 }
