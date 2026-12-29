@@ -22,7 +22,8 @@ ROLES = ('control', 'ordered-a', 'ordered-b')
 QUERIES = ['study','family bath','lighti','strucure','house house','FAÇADE','qzzxyyplk']
 cold.WORKFLOW = '.github/workflows/shadow-site-search.yml'
 cold.PINS = {
-  "package.json": "e26920dd2c4f54ee65ecbf5ccaae62c29bc31064",
+  "scripts/build-site.mjs": "2742a6152fa27c15762f3d716d78f12fc87ae0cd",
+  "package.json": "dd0b72626dc9d3ec9c110dd699dca007dad18449",
   "package-lock.json": "26468c355e680d8b25d5e8047813014225976ab4",
   ".vitepress/config.ts": "4f95cc30b14df19917d6c6753b9ecb91920b6a0c",
   ".github/workflows/validate-pr.yml": "c58a1674a980d20f34cf3c0c34dd7f3e7c185c47",
@@ -71,7 +72,7 @@ def unpack(raw):
     offset = 0
     last = ''
     for p,n,digest in entries:
-        need(p>last and p.startswith(('site/','home/')) and not set(p.split('/'))&{'','.','..'}
+        need(p>last and (p.startswith(('site/','home/')) or p=='ade/reference.html') and not set(p.split('/'))&{'','.','..'}
              and '\\' not in p and not any(ord(c)<32 for c in p), 'invalid path')
         need(type(n) is int and 0<=n<=len(body)-offset, 'length')
         data = body[offset:offset+n]
@@ -119,26 +120,65 @@ def measure():
                   boot=sha(Path('/proc/sys/kernel/random/boot_id').read_bytes()),
                   projections={p:cold.file_hash(Path(p)) for p in cold.PROJECTIONS},
                   initial=cold.inventory(cold.tracked(tree)),upstream=libraries())
+    import paired
+    report.update(binding=paired.binding(), tracked=paired.tracked(identity))
+    if role != 'control':
+        report['serial'], reference = paired.reference(identity,runtime)
+        paired.pristine()
+        from pages import installation
+        original = installation(ORIGINAL)
     install = ['node',str(HERE/'install.mjs')]
-    report['patch'] = provider.strict_json(subprocess.check_output(install))
-    report['prepared'] = libraries()
+    if role == 'control':
+        report['patch'] = provider.strict_json(subprocess.check_output(install))
+        report['prepared'] = libraries()
+        rejected = subprocess.run(['npm','run','docs:build'], capture_output=True, timeout=30)
+        need(rejected.returncode == 1 and b'unreviewed initial chunk (including serial control)' in rejected.stderr
+             and not SITE.exists(), 'production accepted control or threw unrelated error')
+        report['controlRejected'] = True
+    cli = Path('node_modules/vitepress/bin/vitepress.js').absolute()
+    need(cli.resolve(strict=True)==cli and cli.stat().st_nlink==1 and
+         cold.file_hash(cli)=='e31a81290d3be87ff6ee5709c560083ac6fde9ef01b9036d3407fee5edb7d01d',
+         'unreviewed reference CLI')
     # Read real UTC bounds around the uninstrumented config's new Date().
     # DEBUG would change Vue hydration flags. There is no timestamp hook.
     report['start'] = now()
     start = time.monotonic()
-    subprocess.run(['npm','run','docs:build'],check=True,timeout=360)
+    command = ['node',str(cli),'build','.'] if role=='control' else ['npm','run','docs:build']
+    subprocess.run(command,check=True,timeout=360)
     report['seconds'] = time.monotonic()-start
     report['end'] = now()
     site = gather(SITE)
+    if role != 'control':
+        report['patch'] = dict(original=original,installed=installation(ORDERED))
+        report['prepared'] = libraries()
+        need(site==reference,'serial/alias raw mismatch')
     subprocess.run(['node','scripts/validate-homepage.mjs'],check=True,timeout=240)
     report['browser'] = provider.strict_json(subprocess.check_output(
         ['node',str(HERE/'browser.mjs'),str(SITE)],timeout=180))
+    if role != 'control':
+        # Check the actual ADE override, including a directory containing spaces.
+        output = Path(e['RUNNER_TEMP'])/'door ordinary site'
+        admitted = role == 'ordered-a'
+        need(not os.path.lexists(output), 'stale ADE output')
+        subprocess.run(['npm','run','docs:build','--','--outDir',str(output)], check=True,
+                       env=dict(e, OVID_FAMILY_BATH_PAGES_ADMITTED=str(admitted).lower()), timeout=360)
+        import runpy
+        gate = runpy.run_path('scripts/assemble-family-bath-pages.py')
+        gate['require_reference_house_link'](output,admitted)
+        page = output/gate['REFERENCE_HOUSE']
+        report['ade'] = dict(admitted=admitted, page=cold.file_hash(page))
     report['final'] = cold.snapshot(tree)
     need(report['prepared']==libraries() and report['runtime']==runtime() and cold.event()==identity
          and report['patch']['installed']==provider.strict_json(subprocess.check_output(install+['verify']))
          and site==gather(SITE), 'changed during build/review')
     files = {'site/'+k:v for k,v in site.items()}
     files.update({'home/'+k:v for k,v in gather(HOME).items()})
+    if role != 'control':
+        files['ade/reference.html'] = page.read_bytes()
+    report['finalTracked'] = paired.tracked(identity)
+    need(report['binding']==paired.binding() and report['finalTracked']==report['tracked'], 'final binding')
+    if role!='control':
+        paired.same_pair(report,site,role)
     raw = pack(report,files)
     need(unpack(raw)==(report,files),'round trip')
     with (Path(e['RUNNER_TEMP'])/'cold.json').open('xb') as f:
@@ -164,6 +204,11 @@ def validate_ui(ui,files):
 
 
 def check(reports,identity):
+    need(len({encode(r['runtime']) for r,_ in reports.values()})==1, 'origin drift')
+    return common_checks(reports,identity)
+
+
+def common_checks(reports,identity):
     need(set(reports)==set(ROLES) and len({r['boot'] for r,_ in reports.values()})==3, 'roles')
     base,original = reports['control']
     summary = {}
@@ -172,7 +217,8 @@ def check(reports,identity):
         need(r['source']==identity and r['role']==role and r['decision']=='FULL_COLD'
              and provider.valid_digest(r['boot']) and r['runtime']['node']=='v24.24.0'
              and set(r['projections'])==set(cold.PROJECTIONS)
-             and all(r[k]==base[k] for k in ('runtime','projections','upstream','browser')), 'origin drift')
+             and r['runtime']==dict(base['runtime'],kernel=r['runtime']['kernel'])
+             and all(r[k]==base[k] for k in ('projections','upstream','browser')), 'origin drift')
         patch = r['patch']
         expected = CONTROL if role=='control' else ORDERED
         need(patch['original']==base['patch']['original'] and patch['original']['hashes'][-1]==ORIGINAL
@@ -195,19 +241,72 @@ def check(reports,identity):
                 index=base['browser']['hash'],ranking=sha(encode(base['browser']['results'])))
 
 
+def adoption(reports):
+    import runpy
+    import tempfile
+    gate = runpy.run_path('scripts/assemble-family-bath-pages.py')
+    pair = reports['control'][0]['browser']['tied']
+    need(len(pair)==2 and pair[0]['score']==pair[1]['score'] and pair[0]['rank']<pair[1]['rank']
+         and [p['id'] for p in pair]==['/architecture/computational/g01-cases/'+prefix+
+             '#architectural-grammar-moved' for prefix in ('76-dean-street','')], 'canonical tie')
+    need(reports['control'][0]['controlRejected'] is True, 'missing control refusal')
+    for role in ROLES[1:]:
+        r, files = reports[role]
+        raw = files['ade/reference.html']
+        need(r['ade']==dict(admitted=role=='ordered-a',page=sha(raw)), 'ADE proof')
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp)/gate['REFERENCE_HOUSE']
+            page.parent.mkdir()
+            page.write_bytes(raw)
+            gate['require_reference_house_link'](Path(tmp), role=='ordered-a')
+        need({k:v for k,v in files.items() if k.startswith('site/')} ==
+             {k:v for k,v in reports['control'][1].items() if k.startswith('site/')}, 'raw site drift')
+
+
+def disposition(all_reports, identity):
+    # Workers may qualify only their own within-boot comparisons. Retain the
+    # original independent-host refusal as a separate, stricter result.
+    import paired
+    from pages import validate
+    need(set(all_reports)==set(ROLES)|{'pages'},'unexpected job report')
+    reports = {role:all_reports[role] for role in ROLES}
+    adoption(reports)
+    within = {}
+    for role in ROLES:
+        r, files = reports[role]
+        need(r['binding']['job']==role and r['binding']['boot']==r['boot']
+             and r['binding']['admission'] is None and r['finalTracked']==r['tracked']
+             and provider.valid_digest(r['tracked']) and r['runtime']['kernel'], 'worker guard')
+        if role=='control':
+            continue
+        within[role] = paired.same_pair(r,{k[5:]:v for k,v in files.items() if k.startswith('site/')},role)
+    dry = validate(all_reports['pages'],reports,paired_only=True)
+    common_checks(reports,identity)
+    need(all(reports[k][0]['serial']['prepared']==reports['control'][0]['prepared']
+             for k in ROLES[1:]), 'serial dependency drift')
+    kernels = {role:r['runtime']['kernel'] for role,(r,_) in all_reports.items()}
+    result = dict(scope='WITHIN_BOOT_PAIRS_ONLY',decision='FULL_COLD',promotionAllowed=False,effects='UNPROVEN',
+                  withinBoot=within,pages=dry,kernels=kernels,
+                  separateBoot='REFUSED_KERNEL_MISMATCH')
+    if len(set(kernels.values()))==1:
+        validate(all_reports['pages'],reports)
+        result['separateBoot'] = check(reports,identity)
+    return result
+
+
 def compare():
     identity = cold.event()
     jobs = provider.strict_json(os.environ['JOBS'].encode())
-    need(set(jobs)==set(ROLES)|{'source-preflight'} and
+    need(set(jobs)==set(ROLES)|{'source-preflight','pages'} and
          all(j['result']=='success' for j in jobs.values()),'failed worker')
     reports = {}
-    for role in ROLES:
+    for role in (*ROLES,'pages'):
         p=Path(os.environ['RUNNER_TEMP'])/role
         need(list(p.iterdir())==[p/'cold.json'] and not (p/'cold.json').is_symlink(),'foreign output')
         raw=(p/'cold.json').read_bytes()
         need(sha(raw)+'-'+str(len(raw))==jobs[role]['outputs']['member'],'upload mismatch')
         reports[role]=unpack(raw)
-    print(json.dumps(check(reports,identity),indent=2))
+    print(json.dumps(disposition(reports,identity),indent=2))
 
 
 if __name__=='__main__':
