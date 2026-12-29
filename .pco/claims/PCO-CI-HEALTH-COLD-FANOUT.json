@@ -1,26 +1,23 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "a9707c2a-ea0b-46c8-8cf2-6f582c8558a6",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "2edc6192-1bd5-4fb7-88e0-ad6dd1d8e1c6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T08:37:20.000Z",
-  "heartbeatAt": "2026-12-29T10:31:53.000Z",
-  "expiresAt": "2026-12-29T10:31:53.000Z",
-  "branch": "work/pco-health-integrated-g3-20261229",
+  "claimedAt": "2026-12-29T10:35:46.000Z",
+  "heartbeatAt": "2026-12-29T10:35:46.000Z",
+  "expiresAt": "2026-12-29T13:35:46.000Z",
+  "branch": "work/pco-fixture-input-g4-20261229",
+  "note": "Diagnostic only. Trace three cold mirror consumers against generated preview and STR CPython state. Preserve #1925. No routing.",
   "predecessor": {
-    "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
-    "generation": 2,
-    "branch": "work/pco-cold-fanout-g2-20261228",
-    "pr": 1916,
-    "checkpoint": {
-      "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
-      "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
-    }
+    "leaseId": "a9707c2a-ea0b-46c8-8cf2-6f582c8558a6",
+    "generation": 3,
+    "branch": "work/pco-health-integrated-g3-20261229",
+    "pr": 1925
   },
   "recoverySource": {
     "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
@@ -31,8 +28,5 @@
       "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
       "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
     }
-  },
-  "pr": 1925,
-  "releasedAt": "2026-12-29T10:31:53.000Z",
-  "releaseReason": "handoff"
+  }
 }
