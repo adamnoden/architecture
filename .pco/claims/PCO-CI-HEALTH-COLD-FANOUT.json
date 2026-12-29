@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T11:57:03.000Z",
-  "heartbeatAt": "2026-12-29T13:44:28.000Z",
-  "expiresAt": "2026-12-29T16:44:28.000Z",
+  "heartbeatAt": "2026-12-29T13:49:54.000Z",
+  "expiresAt": "2026-12-29T13:49:54.000Z",
   "branch": "work/pco-fixture-input-g5-20261229",
   "note": "Non-gating three-fixture tracked copy qualification. Preserve required checks, compare scratch mirrors, no promotion.",
   "predecessor": {
@@ -35,5 +35,7 @@
   "checkpoint": {
     "evidence": "Draft #1926 exact 8374a779. Exact first attempt Validate 52516565224 still executing unchanged health. No other live work. Report and adverse supplement prepared.",
     "next": "Verify final timing from provider logs once available. No rerun or promotion."
-  }
+  },
+  "releasedAt": "2026-12-29T13:49:54.000Z",
+  "releaseReason": "handoff"
 }
