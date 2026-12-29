@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T17:24:48.000Z",
-  "expiresAt": "2026-12-29T21:24:48.000Z",
+  "heartbeatAt": "2026-12-29T17:34:08.000Z",
+  "expiresAt": "2026-12-29T21:34:08.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. The isolated serial pilot passed the original raw stdout check and has entered the no-network read-only Docker projection. All 57 same-host Study streams match. Final source remains eda19f6e.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Separate ordinary 469.67 s and Docker projected 440.06 s serial pilot passed with exact locked stdout. Typecheck, named floor proof and final 803 JSON preflight passed for eda19f6e. Completing focused binding tests and evidence archive.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
