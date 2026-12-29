@@ -1,23 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-ORDERED-SITE-SEARCH",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "12959174-3aa1-4fca-8a5d-2fdd202acd81",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "7be4ee64-72df-4255-bbae-d3559813bc80",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T00:09:44.234Z",
-  "heartbeatAt": "2026-12-29T01:34:19.000Z",
-  "expiresAt": "2026-12-29T01:34:19.000Z",
+  "claimedAt": "2026-12-29T01:38:15.000Z",
+  "heartbeatAt": "2026-12-29T01:38:15.000Z",
+  "expiresAt": "2026-12-29T05:38:15.000Z",
   "checkpoint": {
-    "evidence": "Registry-only PR #1919 d59910c0e7d600a5782a693cb3ab1352e80053be, 190 controls, typecheck and projection checks passed",
-    "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
+    "evidence": "Main b3f59c75222009d2ec85468e11f560d6fba6f8d0 SAFE, G1 released, 9 pins and transfers verified.",
+    "next": "Isolated original and 2 ordered builds, signed provider, raw browser and site comparison, protected checks and handoff."
   },
-  "branch": "work/pco-site-search-registry-g1-20261229",
-  "note": "#1918 exceptional absent-node registry only on b7ad7d02. Temporary fail-closed dispatch acknowledged. No implementation.",
-  "pr": 1919,
-  "releasedAt": "2026-12-29T01:34:19.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-ordered-site-g2-20261229",
+  "predecessor": {
+    "leaseId": "12959174-3aa1-4fca-8a5d-2fdd202acd81",
+    "generation": 1,
+    "branch": "work/pco-site-search-registry-g1-20261229",
+    "pr": 1919,
+    "checkpoint": {
+      "evidence": "Registry-only PR #1919 d59910c0e7d600a5782a693cb3ab1352e80053be, 190 controls, typecheck and projection checks passed",
+      "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "12959174-3aa1-4fca-8a5d-2fdd202acd81",
+    "generation": 1,
+    "branch": "work/pco-site-search-registry-g1-20261229",
+    "pr": 1919,
+    "checkpoint": {
+      "evidence": "Registry-only PR #1919 d59910c0e7d600a5782a693cb3ab1352e80053be, 190 controls, typecheck and projection checks passed",
+      "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
+    }
+  }
 }
