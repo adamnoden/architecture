@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T13:54:29.805Z",
-  "heartbeatAt": "2026-12-29T14:02:27.000Z",
-  "expiresAt": "2026-12-29T18:02:27.000Z",
+  "heartbeatAt": "2026-12-29T14:15:12.000Z",
+  "expiresAt": "2026-12-29T18:15:12.000Z",
   "checkpoint": {
-    "evidence": "Registry PR #1928 2f440e2d only. Validator, projection identity and typecheck passed. Local 189 of 190 HAD timed out; hosted required.",
+    "evidence": "Registry PR #1928 2f440e2d only. Signed W 2b6c2468 exact. Saved engineering and publication passed. Validate 52536702012 original attempt in progress.",
     "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
   },
   "branch": "work/pco-native-outward-arches-registry-g1-20261229",
