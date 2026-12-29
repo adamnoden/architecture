@@ -1,8 +1,9 @@
+import { copyTrackedFixture } from '../../scripts/copy-tracked-fixture.js'
 import assert from 'node:assert/strict'
 import {spawnSync} from 'node:child_process'
-import {cpSync,mkdtempSync,rmSync,symlinkSync,writeFileSync} from 'node:fs'
+import {mkdtempSync,rmSync,writeFileSync} from 'node:fs'
 import {tmpdir} from 'node:os'
-import {join,relative} from 'node:path'
+import {join} from 'node:path'
 import {fileURLToPath} from 'node:url'
 import test from 'node:test'
 
@@ -12,11 +13,7 @@ test('east downstream source edits invalidate saved evidence and recompute the a
  const root=fileURLToPath(new URL('../../',import.meta.url))
  const parent=mkdtempSync(join(tmpdir(),'rwt-east-downstream-')),mirror=join(parent,'repository')
  try {
-  cpSync(root,mirror,{recursive:true,filter:source=>{
-   const first=relative(root,source).split(/[\\/]/)[0]
-   return !['.git', 'node_modules', '.vitepress'].includes(first)
-  }})
-  symlinkSync(join(root,'node_modules'),join(mirror,'node_modules'),'dir')
+  copyTrackedFixture(root, mirror, 'east')
   writeFileSync(join(mirror,'.east-downstream-proof.ts'),PROOF)
   const result=spawnSync(process.execPath,['--import','tsx','.east-downstream-proof.ts'],{cwd:mirror,encoding:'utf8',maxBuffer:8*1024*1024})
   assert.equal(result.status,0,result.stdout+'\n'+result.stderr)
