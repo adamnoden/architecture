@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-OUTWARD-ARCHES",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "512af374-1214-4544-8387-de952f3a3e74",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T19:46:41.000Z",
-  "expiresAt": "2026-12-29T23:46:41.000Z",
+  "heartbeatAt": "2026-12-29T19:50:29.000Z",
+  "expiresAt": "2026-12-29T19:50:29.000Z",
   "checkpoint": {
     "evidence": "G3 from 0927c485 and measured a571976a. At 19:46 UTC full health remains in progress at 99 minutes on the same reviewed head. Other workflows remain successful. Maintaining queue through final result.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
@@ -34,5 +34,7 @@
       "next": "Verify both modes, raw parity, focused controls and actual source admission. No protected publication on stale source."
     }
   },
-  "pr": 1929
+  "pr": 1929,
+  "releasedAt": "2026-12-29T19:50:29.000Z",
+  "releaseReason": "handoff"
 }
