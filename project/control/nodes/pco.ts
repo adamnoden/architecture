@@ -76,6 +76,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ordered-site-search-result.md']
   },
   {
+    id: 'PCO-CI-SITE-SEARCH-ADOPTION', owners: ['PCO', 'SWE', 'PUB'],
+    title: 'Qualify ordered local search through the ordinary site build entry point',
+    dependencies: ['PCO-CI-VALIDATION-MAINTENANCE', 'SWE-PUBLICATION'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed successor to #1920 after registry admission and a fresh normal lease. Qualify one docs:build alias and strict runner with parallel rendering, canonical serial tie order, ADE arguments and environment preserved. Reject the control transform outside the private reference. Require fresh locked PR and Pages-equivalent builds, real clocks, provider, raw site, browser and recomputed dependent proofs. Retain full cold fallback, protected checks and PDF gates. No deployment, public release, promotion, proof reuse or paid capacity.' },
+    closeoutEvidence: ['project/pco/site-search-adoption-result.md']
+  },
+  {
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],

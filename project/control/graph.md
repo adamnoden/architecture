@@ -18,6 +18,7 @@ flowchart LR
     n_PCO_CI_HEALTH_COLD_FANOUT["PCO-CI-HEALTH-COLD-FANOUT<br/>Qualify separate cold reference-house and remaining health jobs against full repository health<br/><b>READY</b>"]
     n_PCO_CI_AFFECTED_PROOF_SHADOW["PCO-CI-AFFECTED-PROOF-SHADOW<br/>Qualify authenticated affected-proof shadow reuse for exact independent input closures<br/><b>READY</b>"]
     n_PCO_CI_ORDERED_SITE_SEARCH["PCO-CI-ORDERED-SITE-SEARCH<br/>Qualify deterministic local search indexing during parallel VitePress rendering<br/><b>READY</b>"]
+    n_PCO_CI_SITE_SEARCH_ADOPTION["PCO-CI-SITE-SEARCH-ADOPTION<br/>Qualify ordered local search through the ordinary site build entry point<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -213,6 +214,7 @@ flowchart LR
   class n_PCO_CI_HEALTH_COLD_FANOUT ready;
   class n_PCO_CI_AFFECTED_PROOF_SHADOW ready;
   class n_PCO_CI_ORDERED_SITE_SEARCH ready;
+  class n_PCO_CI_SITE_SEARCH_ADOPTION ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -294,6 +296,7 @@ flowchart LR
     n_PCO_CI_LIGHTING_SIX_SIBLINGS["PCO-CI-LIGHTING-SIX-SIBLINGS<br/>Schedule the six first-lighting lining cases in separate native test files<br/><b>DONE</b>"]
     n_PCO_CI_AFFECTED_PROOF_SHADOW["PCO-CI-AFFECTED-PROOF-SHADOW<br/>Qualify authenticated affected-proof shadow reuse for exact independent input closures<br/><b>READY</b>"]
     n_PCO_CI_ORDERED_SITE_SEARCH["PCO-CI-ORDERED-SITE-SEARCH<br/>Qualify deterministic local search indexing during parallel VitePress rendering<br/><b>READY</b>"]
+    n_PCO_CI_SITE_SEARCH_ADOPTION["PCO-CI-SITE-SEARCH-ADOPTION<br/>Qualify ordered local search through the ordinary site build entry point<br/><b>READY</b>"]
     n_PCO_NATIVE_FLOOR_SCHEDULER["PCO-NATIVE-FLOOR-SCHEDULER<br/>Integrate the measured opt-in native floor scheduler with current source-bound proofs<br/><b>DONE</b>"]
     n_PCO_NATIVE_LIGHTING_GEOMETRY["PCO-NATIVE-LIGHTING-GEOMETRY<br/>Qualify source-preserving reuse of exact cable-path broad-phase geometry<br/><b>DONE</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
@@ -638,6 +641,8 @@ flowchart LR
   n_CCR_MUTATION_AUDIT --> n_PCO_CI_AFFECTED_PROOF_SHADOW
   n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_ORDERED_SITE_SEARCH
   n_SWE_PUBLICATION --> n_PCO_CI_ORDERED_SITE_SEARCH
+  n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_SITE_SEARCH_ADOPTION
+  n_SWE_PUBLICATION --> n_PCO_CI_SITE_SEARCH_ADOPTION
   n_PCO_CI_WAIT --> n_PCO_NATIVE_FLOOR_SCHEDULER
   n_CCR_STRUCTURE_INTEGRATION --> n_PCO_NATIVE_FLOOR_SCHEDULER
   n_CCR_MUTATION_AUDIT --> n_PCO_NATIVE_FLOOR_SCHEDULER
@@ -1094,6 +1099,7 @@ flowchart LR
   class n_PCO_CI_LIGHTING_SIX_SIBLINGS done;
   class n_PCO_CI_AFFECTED_PROOF_SHADOW ready;
   class n_PCO_CI_ORDERED_SITE_SEARCH ready;
+  class n_PCO_CI_SITE_SEARCH_ADOPTION ready;
   class n_PCO_NATIVE_FLOOR_SCHEDULER done;
   class n_PCO_NATIVE_LIGHTING_GEOMETRY done;
   class n_PCO_RELEASE_SURFACES done;
