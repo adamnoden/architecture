@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T19:25:36.000Z",
-  "expiresAt": "2026-12-29T23:25:36.000Z",
+  "heartbeatAt": "2026-12-29T19:36:10.000Z",
+  "expiresAt": "2026-12-29T23:36:10.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. At 19:25 UTC only full repository health 162701131532 active. All companions green, unchanged reviewed head under live ownership. No new jobs launched.",
+    "evidence": "G3 from 0927c485 and measured a571976a. At 19:36 UTC provider reports 30 successes and remaining health job still running on attempt 1. Continuing guarded wait for all required checks with original source scope.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
