@@ -4,7 +4,7 @@
   "schema": "sw200-hung-face-access/1",
   "input": {
     "source": {
-      "document": "1bb0715d0802bc05f69774765e5c377c2b5a5831bd1caf0a2f0fec312f95d2c8",
+      "document": "c404e527ca0c1182fc8ce1624583bb6cfb2011f61be4bb658901bd7a5233e02d",
       "room": "9ca4d63094b2863d4fece636872cceceda0cfc88562a85f053e78fc79cea1936",
       "assembly": "0eed316ff77c576c6d4a3c3d32ae3fcc93f5c027205d31f43990961caab7f83d",
       "context": "b933b2d892cc512b799cb5774c71da4cd2833d1a6cbef9a3deb0ac91c13695b3",
@@ -435,5 +435,5 @@
   "continuousSupport": null,
   "accessProved": false,
   "operationQualified": false,
-  "digest": "89a54afeef94e43920eab999a93e44d610c4a32f439ef21d9148bc5c4d84ebc0"
+  "digest": "af10b85f3418938b85cc981152a440c58a13107b021c757fc715d52f4fd9552e"
 }

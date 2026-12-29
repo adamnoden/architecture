@@ -1,9 +1,9 @@
 {
   "schema": "ias-study-bay-plate-views/1",
   "document": {
-    "digest": "9a7b372f056856a2f540d77f4ee711cad7e22ec55c6316798b160b91a76a248a",
+    "digest": "1fbb4d503a9da4b0679e38aa3e2ffb6377a20e7b5f8bdb71fcce4cc19773f589",
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "sourceBindingsDigest": "cf02cd693baa4984a6abf1cd713fb8be4db6f9e112363991fba3c3b52c01a53f"
+    "sourceBindingsDigest": "599b37a307df20e1cc0026416af12100300cc453aec25b78262131494a670f43"
   },
   "current": {
     "trial": {

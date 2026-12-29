@@ -1,7 +1,7 @@
 {
   "independent": {
     "schema": "str-court-east-pin-first-comparison/1",
-    "sourceIdentity": "9a9912887da2d348a54b25e66c62476c6d900e378562d71a788cceaec33b310f",
+    "sourceIdentity": "a16c2c31f460d1a0cef245a72ab14d86a612c8d67e490ffc3aa95385d39e4301",
     "candidate": {
       "schema": "str-court-east-pin-first-choice/1",
       "reliefDepthMm": 3,
@@ -213,7 +213,7 @@
   },
   "measuredTwo": {
     "schema": "str-court-east-pin-first-comparison/1",
-    "sourceIdentity": "9a9912887da2d348a54b25e66c62476c6d900e378562d71a788cceaec33b310f",
+    "sourceIdentity": "a16c2c31f460d1a0cef245a72ab14d86a612c8d67e490ffc3aa95385d39e4301",
     "candidate": {
       "schema": "str-court-east-pin-first-choice/1",
       "reliefDepthMm": 2,
@@ -425,7 +425,7 @@
   },
   "independentTwo": {
     "schema": "str-court-east-pin-first-comparison/1",
-    "sourceIdentity": "9a9912887da2d348a54b25e66c62476c6d900e378562d71a788cceaec33b310f",
+    "sourceIdentity": "a16c2c31f460d1a0cef245a72ab14d86a612c8d67e490ffc3aa95385d39e4301",
     "candidate": {
       "schema": "str-court-east-pin-first-choice/1",
       "reliefDepthMm": 2,
@@ -637,7 +637,7 @@
   },
   "fullFaceTwo": {
     "schema": "str-court-east-pin-first-comparison/1",
-    "sourceIdentity": "9a9912887da2d348a54b25e66c62476c6d900e378562d71a788cceaec33b310f",
+    "sourceIdentity": "a16c2c31f460d1a0cef245a72ab14d86a612c8d67e490ffc3aa95385d39e4301",
     "candidate": {
       "schema": "str-court-east-pin-first-choice/1",
       "reliefDepthMm": 2,
@@ -849,7 +849,7 @@
   },
   "edgeTouchPin": {
     "schema": "str-court-east-pin-first-comparison/1",
-    "sourceIdentity": "9a9912887da2d348a54b25e66c62476c6d900e378562d71a788cceaec33b310f",
+    "sourceIdentity": "a16c2c31f460d1a0cef245a72ab14d86a612c8d67e490ffc3aa95385d39e4301",
     "candidate": {
       "schema": "str-court-east-pin-first-choice/1",
       "reliefDepthMm": 3,
