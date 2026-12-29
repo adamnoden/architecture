@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T16:13:45.000Z",
-  "expiresAt": "2026-12-29T20:13:45.000Z",
+  "heartbeatAt": "2026-12-29T16:23:08.000Z",
+  "expiresAt": "2026-12-29T20:23:08.000Z",
   "checkpoint": {
-    "evidence": "Verified G2 handoff and a571976a bundle on 0927c485. No other owner.",
-    "next": "Regenerate reviewed source-bound proofs and verify serial and opt-in controls before publication."
+    "evidence": "G3 from 0927c485 and measured a571976a. Eight saved documents recomputed at 5bdd6ff7. Source audit clean and 803 JSON preflight passed. Three rim bundles compiled. Fresh Plant, Study, STR and serial pilot running.",
+    "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
   "predecessor": {
