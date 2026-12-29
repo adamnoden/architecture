@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T16:13:45.000Z",
-  "heartbeatAt": "2026-12-29T16:23:08.000Z",
-  "expiresAt": "2026-12-29T20:23:08.000Z",
+  "heartbeatAt": "2026-12-29T16:33:42.000Z",
+  "expiresAt": "2026-12-29T20:33:42.000Z",
   "checkpoint": {
-    "evidence": "G3 from 0927c485 and measured a571976a. Eight saved documents recomputed at 5bdd6ff7. Source audit clean and 803 JSON preflight passed. Three rim bundles compiled. Fresh Plant, Study, STR and serial pilot running.",
+    "evidence": "G3 from 0927c485 and measured a571976a. Verified six fresh bundles and 15 byte-identical products, 7 STR writers and 8 checks with 19 provenance-only differences. Independent checks passed. Study native pair, lighting, ADE and pilot active.",
     "next": "Validate current dependent receipts and protect one independently reviewed exact branch, no default promotion."
   },
   "branch": "work/pco-native-outward-arches-g3-20261229",
