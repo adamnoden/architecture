@@ -84,6 +84,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/site-search-adoption-result.md']
   },
   {
+    id: 'PCO-CI-FLOOR-SECTION', owners: ['PCO', 'CCR', 'STR'],
+    title: 'Qualify bounded child scheduling inside the floor-section proof test',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed CI qualification after registry admission and a fresh normal lease. Limit opt-in concurrency to two proven independent children inside floor-section.test.mjs. Preserve serial default, outer test identity, all 28 fresh invocations, arguments, environment, statuses, native receipts and dispositions. Require source and effect checks, ordered results, descendant teardown and deadline refusals, resource limits, same-host alternating trials and actual STR alias timing. No solver changes, interpreter pooling, proof reuse, gate weakening, paid capacity or physical admission.' },
+    closeoutEvidence: ['project/pco/ci-floor-section-result.md']
+  },
+  {
     id: 'PCO-NATIVE-OUTWARD-ARCHES', owners: ['PCO', 'CCR', 'STR'],
     title: 'Qualify opt-in two-worker outward arch cases against serial receipts',
     dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
