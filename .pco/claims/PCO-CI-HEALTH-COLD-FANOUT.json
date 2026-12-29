@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T21:40:34.000Z",
-  "heartbeatAt": "2026-12-29T21:53:05.000Z",
-  "expiresAt": "2026-12-30T01:53:05.000Z",
+  "heartbeatAt": "2026-12-29T22:03:03.000Z",
+  "expiresAt": "2026-12-30T02:03:03.000Z",
   "branch": "work/pco-health-clean-g7-20261229",
   "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
@@ -34,7 +34,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "G7 f2c467c1. Draft 1931 exact 4feb9459. Two fresh full clones, independent offline installs, both site and browser checks and 4 native tests passed each, 230 visible directories and installed digests matched, separate parked inventories.",
+    "evidence": "G7 f2c467c1. Draft 1931 accepted for diagnostic review at 8201216844. Source preflight and publication passed. Core and RH1/2 all measuring; RH2 reached Measure after 6m01 setup. Two first-attempt runs, no other writer.",
     "next": "Verify clean role membership, live provenance, cold outcomes, actual resource costs and lighting deadline. Hold promotion."
   },
   "pr": 1931
