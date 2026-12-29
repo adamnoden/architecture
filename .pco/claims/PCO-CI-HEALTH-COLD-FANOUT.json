@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T11:57:03.000Z",
-  "heartbeatAt": "2026-12-29T13:26:47.000Z",
-  "expiresAt": "2026-12-29T16:26:47.000Z",
+  "heartbeatAt": "2026-12-29T13:44:28.000Z",
+  "expiresAt": "2026-12-29T16:44:28.000Z",
   "branch": "work/pco-fixture-input-g5-20261229",
   "note": "Non-gating three-fixture tracked copy qualification. Preserve required checks, compare scratch mirrors, no promotion.",
   "predecessor": {
@@ -33,7 +33,7 @@
   },
   "pr": 1926,
   "checkpoint": {
-    "evidence": "Draft #1926 exact 8374a779. Protected health job 162475766887 on exact first attempt remains in step 15 after 79 minutes, no second run. Other started jobs passed.",
-    "next": "Retain only existing claim through terminal, compare actual logs, keep timing and effects held."
+    "evidence": "Draft #1926 exact 8374a779. Exact first attempt Validate 52516565224 still executing unchanged health. No other live work. Report and adverse supplement prepared.",
+    "next": "Verify final timing from provider logs once available. No rerun or promotion."
   }
 }
