@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-ORDERED-SITE-SEARCH",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7be4ee64-72df-4255-bbae-d3559813bc80",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T01:38:15.000Z",
-  "heartbeatAt": "2026-12-29T01:44:31.000Z",
-  "expiresAt": "2026-12-29T05:44:31.000Z",
+  "heartbeatAt": "2026-12-29T03:05:43.000Z",
+  "expiresAt": "2026-12-29T03:05:43.000Z",
   "checkpoint": {
     "evidence": "PR #1920 01003ea059506d6b2020c50610548429de30f96a 8 additions, 190 control, typecheck, site smoke and 803 file guard passed",
     "next": "Exact validation, signed proof, independent review, preflight, merge and handoff"
@@ -36,5 +36,7 @@
       "next": "Exact validation and review, fresh preflight, expected-head merge, handoff."
     }
   },
-  "pr": 1920
+  "pr": 1920,
+  "releasedAt": "2026-12-29T03:05:43.000Z",
+  "releaseReason": "handoff"
 }
