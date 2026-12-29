@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "066735fe-3eb1-4097-bfab-cadd94dd28fb",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T21:40:34.000Z",
-  "heartbeatAt": "2026-12-29T23:27:37.000Z",
-  "expiresAt": "2026-12-30T03:27:37.000Z",
+  "heartbeatAt": "2026-12-29T23:37:23.000Z",
+  "expiresAt": "2026-12-29T23:37:23.000Z",
   "branch": "work/pco-health-clean-g7-20261229",
   "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "G7 f2c467c1. 1931 ordinary 52621738485 green 2898 labels RH3505.62s STR998.95s lighting88.33s. Oracle pending.",
     "next": "Authenticate remaining role ZIP and numeric provider metadata, report hold and release."
   },
-  "pr": 1931
+  "pr": 1931,
+  "releasedAt": "2026-12-29T23:37:23.000Z",
+  "releaseReason": "handoff"
 }
