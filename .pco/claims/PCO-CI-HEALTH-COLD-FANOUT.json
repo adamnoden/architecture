@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T21:40:34.000Z",
-  "heartbeatAt": "2026-12-29T22:23:56.000Z",
-  "expiresAt": "2026-12-30T02:23:56.000Z",
+  "heartbeatAt": "2026-12-29T22:35:04.000Z",
+  "expiresAt": "2026-12-30T02:35:04.000Z",
   "branch": "work/pco-health-clean-g7-20261229",
   "note": "G7 non-gating physical clone and cold comparison. Preserve prefix oracle and FULL_COLD.",
   "predecessor": {
@@ -34,7 +34,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "G7 f2c467c1. 1931 first wave actual 8201607926. Core 1027.98s, STR 661.298s, RH1+2 visible directory and installed identities matched. AWS vs Azure kernel mismatch, hold adoption. Ground and finite green. Second wave and ordinary live.",
+    "evidence": "G7 f2c467c1. 1931 split checkpoint 8202064135. Core and four clean groups finished 34m42 incl setup. Visible identities matched across all four and both local clones. AWS vs Azure kernel mismatch holds. Real oracle and ordinary still pending.",
     "next": "Verify clean role membership, live provenance, cold outcomes, actual resource costs and lighting deadline. Hold promotion."
   },
   "pr": 1931
