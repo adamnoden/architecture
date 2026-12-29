@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T13:54:29.805Z",
-  "heartbeatAt": "2026-12-29T13:54:29.805Z",
-  "expiresAt": "2026-12-29T17:54:29.805Z",
+  "heartbeatAt": "2026-12-29T14:02:27.000Z",
+  "expiresAt": "2026-12-29T18:02:27.000Z",
   "checkpoint": {
-    "evidence": "Issue #1927 recorded before CAS. Both prerequisites complete, dispatcher safe and retained path absent.",
-    "next": "Register one manual packet, review, protect, preflight and hand off."
+    "evidence": "Registry PR #1928 2f440e2d only. Validator, projection identity and typecheck passed. Local 189 of 190 HAD timed out; hosted required.",
+    "next": "Verify hosted HAD and all ordinary jobs, exact independent review, fresh canonical preflight, handoff."
   },
   "branch": "work/pco-native-outward-arches-registry-g1-20261229",
-  "note": "#1927 exceptional absent-node registration only on b100d746. Temporary fail-closed dispatch acknowledged. No implementation."
+  "note": "#1927 exceptional absent-node registration only on b100d746. Temporary fail-closed dispatch acknowledged. No implementation.",
+  "pr": 1928
 }
