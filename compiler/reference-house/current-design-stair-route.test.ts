@@ -352,6 +352,10 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(rebound.bindings.disciplines['ias-study-lighting'], '40a1d02198c6b6931fca99bcfcf81729915249e84bb21abfd0ffe821ec386fb4')
   rebound.bindings.implementations[cable] = 'f3c6d208f366a40937089d457b243dd67d5f6460'
   rebound.bindings.disciplines['ias-study-lighting'] = '8b228c0baa50d56e26777034375412b8c7bf642031ce7167de774185115b5ec5'
+  // Rebind only this in-memory historical comparator after the outward arch source review.
+  assert.equal(rebound.bindings.disciplines['str-conditional-interface'], 'fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd')
+  assert.equal(document.bindings.disciplines['str-conditional-interface'], 'e016b96fb57063219dc5ccffde25c2c9ae8ab10198079e7c8624671de151de10')
+  rebound.bindings.disciplines['str-conditional-interface'] = document.bindings.disciplines['str-conditional-interface']
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')

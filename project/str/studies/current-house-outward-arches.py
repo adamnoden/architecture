@@ -5,12 +5,24 @@ from pathlib import Path
 import json
 import hashlib
 import math
+import os
 import runpy
 import sys
 
 D=Path(__file__).resolve().parent
 arguments=sys.argv[:]
 bearing_trial='--bearing' in arguments
+# Only the explicit comparison may split. Generation stays on the serial path.
+workers=os.environ.get('STR_OUTWARD_WORKERS','1')
+if workers not in ('1','2') or (workers=='2' and arguments[1:] not in (['--check'],['--bearing','--check'])):
+    raise ValueError('expected serial default or opt-in two-worker --check')
+stripe=globals().get('_outward_stripe')
+parallel=workers=='2' and stripe is None
+cases=[(.2,.15,True,True),(.35,.25,True,True),(.2,.08,False,False),(.35,.25,False,True)]
+widths=(180,) if bearing_trial else (160,180)
+if parallel:
+    batch=runpy.run_path(str(D/'outward_arch_workers.py'))
+    baseline=batch['snapshot'](D)
 sys.argv=[arguments[0],'--check']
 Space=runpy.run_path(str(D/'arch-space-kernel.py'))['SpaceArch']
 Normal=runpy.run_path(str(D/'arch-normal-kernel.py'))['NormalArch']
@@ -58,7 +70,13 @@ def skewback_contact(reactions, offset, cosine, sine, width):
 
 
 controls=[]
-for width in ((180,) if bearing_trial else (160,180)):
+if parallel:
+    controls,messages=batch['collect'](widths,cases,baseline,arguments[1:])
+elif stripe is not None:
+    messages=[]
+for width in (() if parallel else widths):
+    if stripe is not None:
+        messages.append(sys.stdout.tell())
     s=runpy.run_path(str(D/'current-house-coupled-arches.py'),init_globals={
         'arch_model_only':True,'arch_normal_width':width
     })
@@ -67,7 +85,7 @@ for width in ((180,) if bearing_trial else (160,180)):
     })
     Structure=api['Structure'];capacity=api['mr'];p=s['p']
     width_results=[]
-    for cracked,torsion,all_bearings,yaw_join in [(.2,.15,True,True),(.35,.25,True,True),(.2,.08,False,False),(.35,.25,False,True)]:
+    for cracked,torsion,all_bearings,yaw_join in (cases if stripe is None else cases[stripe::2]):
         structure=Structure(s,torsion)
         member=Space(s,width,cracked,release_near_rotation=bearing_trial)
         normal=Normal(s,cracked)
@@ -299,7 +317,7 @@ for width in ((180,) if bearing_trial else (160,180)):
                                    'lastCreditedStation':last_credited_station,'freeTipStation':free_tip_station,
                                    'barDiameterMm':supplement_diameter,'stressCapMPa':supplement_cap}
         width_results.append(row)
-        print('OUTWARD ARCH',width,cracked,torsion,maxima,flush=True)
+        if stripe is None: print('OUTWARD ARCH',width,cracked,torsion,maxima,flush=True)
     controls.append({'geometry':geometry(width),'coupled':width_results})
 sys.argv=arguments
 source_names=['arch-space-kernel.py','arch-width-geometry.py','arch-space-flexibility.py','arch-normal-kernel.py','current-house-coupled-arches.py','current-house-spatial-arches.py','current-house-window-receivers.json','current-house-arch-detail.json']
@@ -309,7 +327,14 @@ if bearing_trial:
     result['role']='Trial near-spring joint releases rotation about the wall normal; all other nominal kinematics retained. Signed contact at each window with the other corner arm on the same state. No contact, joint or construction acceptance.'
 path=D/('current-house-arch-bearing.json' if bearing_trial else 'current-house-outward-arches.json')
 text=json.dumps(result,indent=2,sort_keys=True)+'\n'
-if '--check' in sys.argv:
-    assert path.read_text()==text
-else:
-    path.write_text(text)
+if stripe is None:
+    if parallel:
+        batch['verify'](D,baseline,path,text)
+        for width,control,message in zip(widths,controls,messages,strict=True):
+            sys.stdout.write(message)
+            for item in control['coupled']:
+                print('OUTWARD ARCH',width,item['crackedEI'],item['LAndUpstandTorsionFactor'],item['maximumSameStateActions'],flush=True)
+    elif '--check' in sys.argv:
+        assert path.read_text()==text
+    else:
+        path.write_text(text)
