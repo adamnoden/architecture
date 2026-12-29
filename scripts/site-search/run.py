@@ -22,7 +22,8 @@ ROLES = ('control', 'ordered-a', 'ordered-b')
 QUERIES = ['study','family bath','lighti','strucure','house house','FAÇADE','qzzxyyplk']
 cold.WORKFLOW = '.github/workflows/shadow-site-search.yml'
 cold.PINS = {
-  "package.json": "e26920dd2c4f54ee65ecbf5ccaae62c29bc31064",
+  "scripts/build-site.mjs": "2742a6152fa27c15762f3d716d78f12fc87ae0cd",
+  "package.json": "dd0b72626dc9d3ec9c110dd699dca007dad18449",
   "package-lock.json": "26468c355e680d8b25d5e8047813014225976ab4",
   ".vitepress/config.ts": "4f95cc30b14df19917d6c6753b9ecb91920b6a0c",
   ".github/workflows/validate-pr.yml": "c58a1674a980d20f34cf3c0c34dd7f3e7c185c47",
@@ -71,7 +72,7 @@ def unpack(raw):
     offset = 0
     last = ''
     for p,n,digest in entries:
-        need(p>last and p.startswith(('site/','home/')) and not set(p.split('/'))&{'','.','..'}
+        need(p>last and (p.startswith(('site/','home/')) or p=='ade/reference.html') and not set(p.split('/'))&{'','.','..'}
              and '\\' not in p and not any(ord(c)<32 for c in p), 'invalid path')
         need(type(n) is int and 0<=n<=len(body)-offset, 'length')
         data = body[offset:offset+n]
@@ -122,23 +123,46 @@ def measure():
     install = ['node',str(HERE/'install.mjs')]
     report['patch'] = provider.strict_json(subprocess.check_output(install))
     report['prepared'] = libraries()
+    if role == 'control':
+        rejected = subprocess.run(['npm','run','docs:build'], capture_output=True, timeout=30)
+        need(rejected.returncode == 1 and b'unreviewed initial chunk (including serial control)' in rejected.stderr
+             and not SITE.exists(), 'production accepted control or threw unrelated error')
+        report['controlRejected'] = True
+    cli = Path('node_modules/vitepress/bin/vitepress.js').absolute()
+    need(cli.resolve(strict=True)==cli and cli.stat().st_nlink==1 and
+         cold.file_hash(cli)=='e31a81290d3be87ff6ee5709c560083ac6fde9ef01b9036d3407fee5edb7d01d',
+         'unreviewed reference CLI')
     # Read real UTC bounds around the uninstrumented config's new Date().
     # DEBUG would change Vue hydration flags. There is no timestamp hook.
     report['start'] = now()
     start = time.monotonic()
-    subprocess.run(['npm','run','docs:build'],check=True,timeout=360)
+    subprocess.run(['node',str(cli),'build','.'],check=True,timeout=360)
     report['seconds'] = time.monotonic()-start
     report['end'] = now()
     site = gather(SITE)
     subprocess.run(['node','scripts/validate-homepage.mjs'],check=True,timeout=240)
     report['browser'] = provider.strict_json(subprocess.check_output(
         ['node',str(HERE/'browser.mjs'),str(SITE)],timeout=180))
+    if role != 'control':
+        # Check the actual ADE override, including a directory containing spaces.
+        output = Path(e['RUNNER_TEMP'])/'door ordinary site'
+        admitted = role == 'ordered-a'
+        need(not os.path.lexists(output), 'stale ADE output')
+        subprocess.run(['npm','run','docs:build','--','--outDir',str(output)], check=True,
+                       env=dict(e, OVID_FAMILY_BATH_PAGES_ADMITTED=str(admitted).lower()), timeout=360)
+        import runpy
+        gate = runpy.run_path('scripts/assemble-family-bath-pages.py')
+        gate['require_reference_house_link'](output,admitted)
+        page = output/gate['REFERENCE_HOUSE']
+        report['ade'] = dict(admitted=admitted, page=cold.file_hash(page))
     report['final'] = cold.snapshot(tree)
     need(report['prepared']==libraries() and report['runtime']==runtime() and cold.event()==identity
          and report['patch']['installed']==provider.strict_json(subprocess.check_output(install+['verify']))
          and site==gather(SITE), 'changed during build/review')
     files = {'site/'+k:v for k,v in site.items()}
     files.update({'home/'+k:v for k,v in gather(HOME).items()})
+    if role != 'control':
+        files['ade/reference.html'] = page.read_bytes()
     raw = pack(report,files)
     need(unpack(raw)==(report,files),'round trip')
     with (Path(e['RUNNER_TEMP'])/'cold.json').open('xb') as f:
@@ -195,19 +219,44 @@ def check(reports,identity):
                 index=base['browser']['hash'],ranking=sha(encode(base['browser']['results'])))
 
 
+def adoption(reports):
+    import runpy
+    import tempfile
+    gate = runpy.run_path('scripts/assemble-family-bath-pages.py')
+    pair = reports['control'][0]['browser']['tied']
+    need(len(pair)==2 and pair[0]['score']==pair[1]['score'] and pair[0]['rank']<pair[1]['rank']
+         and [p['id'] for p in pair]==['/architecture/computational/g01-cases/'+prefix+
+             '#architectural-grammar-moved' for prefix in ('76-dean-street','')], 'canonical tie')
+    need(reports['control'][0]['controlRejected'] is True, 'missing control refusal')
+    for role in ROLES[1:]:
+        r, files = reports[role]
+        raw = files['ade/reference.html']
+        need(r['ade']==dict(admitted=role=='ordered-a',page=sha(raw)), 'ADE proof')
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp)/gate['REFERENCE_HOUSE']
+            page.parent.mkdir()
+            page.write_bytes(raw)
+            gate['require_reference_house_link'](Path(tmp), role=='ordered-a')
+        need({k:v for k,v in files.items() if k.startswith('site/')} ==
+             {k:v for k,v in reports['control'][1].items() if k.startswith('site/')}, 'raw site drift')
+
+
 def compare():
     identity = cold.event()
     jobs = provider.strict_json(os.environ['JOBS'].encode())
-    need(set(jobs)==set(ROLES)|{'source-preflight'} and
+    need(set(jobs)==set(ROLES)|{'source-preflight','pages'} and
          all(j['result']=='success' for j in jobs.values()),'failed worker')
     reports = {}
-    for role in ROLES:
+    for role in (*ROLES,'pages'):
         p=Path(os.environ['RUNNER_TEMP'])/role
         need(list(p.iterdir())==[p/'cold.json'] and not (p/'cold.json').is_symlink(),'foreign output')
         raw=(p/'cold.json').read_bytes()
         need(sha(raw)+'-'+str(len(raw))==jobs[role]['outputs']['member'],'upload mismatch')
         reports[role]=unpack(raw)
-    print(json.dumps(check(reports,identity),indent=2))
+    from pages import validate
+    dry = validate(reports.pop('pages'), reports)
+    adoption(reports)
+    print(json.dumps(dict(check(reports,identity),pages=dry),indent=2))
 
 
 if __name__=='__main__':

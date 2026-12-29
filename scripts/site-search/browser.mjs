@@ -78,6 +78,16 @@ try {
     for(const [id,count] of Object.entries(counts)) assert(data.documentIds[id] && Number.isInteger(count) && count>0)
   const machine = MiniSearch.loadJSON(serialized,{fields:['title','titles','text'],storeFields:['title','titles'],
     searchOptions:{fuzzy:0.2,prefix:true,boost:{title:4,text:2,titles:1}}})
+  // Preserve the established equal-score encounter order, not a secondary ID sort.
+  const bath = machine.search('family bath')
+  const tied = ['/architecture/computational/g01-cases/76-dean-street#architectural-grammar-moved',
+    '/architecture/computational/g01-cases/#architectural-grammar-moved'].map(id=>{
+    const i=bath.findIndex(item=>item.id===id)
+    assert(i>=0)
+    return {id,rank:i+1,score:bath[i].score}
+  })
+  assert(tied[0].rank<tied[1].rank)
+  assert.equal(tied[0].score,tied[1].score)
   async function search(query) {
     const hits = machine.search(query)
     const expected = hits.slice(0,16).map(p=>[p.id,[...p.titles,p.title].join(' > ')])
@@ -118,7 +128,7 @@ try {
   const click=await navigate(false)
   assert.deepEqual(errors,[])
   console.log(JSON.stringify({index,hash:sha(raw),documents:documents.length,terms:data.index.length,
-    results,keyboard,click,errors,executable,chrome:await browser.version(),binary:sha(readFileSync(executable))}))
+    results,tied,keyboard,click,errors,executable,chrome:await browser.version(),binary:sha(readFileSync(executable))}))
 } finally {
   await browser.close()
   server.close()
