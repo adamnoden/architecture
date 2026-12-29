@@ -1,38 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-HEALTH-COLD-FANOUT",
-  "generation": 4,
-  "state": "released",
-  "leaseId": "2edc6192-1bd5-4fb7-88e0-ad6dd1d8e1c6",
+  "generation": 5,
+  "state": "claimed",
+  "leaseId": "c160cde1-6150-43ec-8627-139ea4785a3c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T10:35:46.000Z",
-  "heartbeatAt": "2026-12-29T11:52:49.000Z",
-  "expiresAt": "2026-12-29T11:52:49.000Z",
-  "branch": "work/pco-fixture-input-g4-20261229",
-  "note": "Diagnostic only. Trace three cold mirror consumers against generated preview and STR CPython state. Preserve #1925. No routing.",
+  "claimedAt": "2026-12-29T11:57:03.000Z",
+  "heartbeatAt": "2026-12-29T11:57:03.000Z",
+  "expiresAt": "2026-12-29T15:47:03.000Z",
+  "branch": "work/pco-fixture-input-g5-20261229",
+  "note": "Non-gating three-fixture tracked copy qualification. Preserve required checks, compare scratch mirrors, no promotion.",
   "predecessor": {
-    "leaseId": "a9707c2a-ea0b-46c8-8cf2-6f582c8558a6",
-    "generation": 3,
-    "branch": "work/pco-health-integrated-g3-20261229",
-    "pr": 1925
-  },
-  "recoverySource": {
-    "leaseId": "cd053df6-bb4f-4490-a1db-635ab5ec7c33",
-    "generation": 2,
-    "branch": "work/pco-cold-fanout-g2-20261228",
-    "pr": 1916,
+    "leaseId": "2edc6192-1bd5-4fb7-88e0-ad6dd1d8e1c6",
+    "generation": 4,
+    "branch": "work/pco-fixture-input-g4-20261229",
     "checkpoint": {
-      "evidence": "PR #1916 3bab8cb8c6bbef29f65cecd97e5e7a8a63758371 passed local controls, source preflight and independent checkout inspection",
-      "next": "Exact protected validation, hosted comparison, independent review, preflight, merge and release"
+      "evidence": "#1925 comment 8183178952, paired downstream stdout/stderr and scratch verified. Only interrupted final case restarted with exact matching before/copy manifest.",
+      "next": "Complete retained evidence packaging, no further runs or PR, release as handoff."
     }
   },
-  "checkpoint": {
-    "evidence": "#1925 comment 8183178952, paired downstream stdout/stderr and scratch verified. Only interrupted final case restarted with exact matching before/copy manifest.",
-    "next": "Complete retained evidence packaging, no further runs or PR, release as handoff."
-  },
-  "releasedAt": "2026-12-29T11:52:49.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "2edc6192-1bd5-4fb7-88e0-ad6dd1d8e1c6",
+    "generation": 4,
+    "branch": "work/pco-fixture-input-g4-20261229",
+    "checkpoint": {
+      "evidence": "#1925 comment 8183178952, paired downstream stdout/stderr and scratch verified. Only interrupted final case restarted with exact matching before/copy manifest.",
+      "next": "Complete retained evidence packaging, no further runs or PR, release as handoff."
+    }
+  }
 }
