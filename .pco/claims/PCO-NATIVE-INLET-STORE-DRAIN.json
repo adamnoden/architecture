@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-INLET-STORE-DRAIN",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4cf593a3-df92-41d1-b6bc-36f2349ca6b3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T18:10:02.000Z",
-  "heartbeatAt": "2026-12-30T18:10:02.000Z",
-  "expiresAt": "2026-12-30T22:10:02.000Z",
+  "heartbeatAt": "2026-12-30T19:46:03.000Z",
+  "expiresAt": "2026-12-30T19:46:03.000Z",
   "branch": "work/pco-native-inlet-store-drain-g2",
   "note": "Ordinary store-drain scalar G2 after #1940. Preserve full cold proof and held design.",
   "predecessor": {
@@ -30,5 +30,7 @@
       "evidence": "Decision #1939 recorded before CAS. Both prerequisites complete, dispatcher safe, no target history.",
       "next": "Register planned node only, validate and hand off."
     }
-  }
+  },
+  "releasedAt": "2026-12-30T19:46:03.000Z",
+  "releaseReason": "completed"
 }
