@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-MANIFEST-PAIR",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "a141368a-7960-4430-baf2-31b1fcb66871",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T11:48:24.000Z",
-  "heartbeatAt": "2026-12-30T11:48:24.000Z",
-  "expiresAt": "2026-12-30T15:48:24.000Z",
+  "heartbeatAt": "2026-12-30T13:19:50.000Z",
+  "expiresAt": "2026-12-30T13:19:50.000Z",
   "branch": "work/pco-manifest-pair-g2-20261230",
   "note": "Dry absent-finite pair qualification only per #1937, serial default and preserved failures.",
   "predecessor": {
@@ -30,5 +30,7 @@
       "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
       "next": "Register planned node only, validate and hand off."
     }
-  }
+  },
+  "releasedAt": "2026-12-30T13:19:50.000Z",
+  "releaseReason": "handoff"
 }
