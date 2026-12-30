@@ -108,6 +108,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/native-outward-arches-result.md']
   },
   {
+    id: 'PCO-NATIVE-FLOOR-MANIFEST-PAIR', owners: ['PCO', 'CCR', 'STR', 'PUB'],
+    title: 'Qualify independent floor model and corner manifest execution for ordinary saved edits',
+    dependencies: ['PCO-NATIVE-FLOOR-SCHEDULER', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed CI qualification after registration and a fresh normal lease. Limit opt-in overlap to two fresh ordinary floor and manifest processes for a single dry request without a finite comparison. Preserve serial default, process containment, exact later request and case ID checks, existing special paths, independent baseline, CLI edit and undo. Require measured whole-file benefit, raw output and effect parity, genuine source and receipt migration, eight saved documents and affected publication proofs. No reuse, skipped checks, altered design, physical admission or paid capacity.' },
+    closeoutEvidence: ['project/pco/native-floor-manifest-pair-result.md']
+  },
+  {
     id: 'PCO-NATIVE-FLOOR-SCHEDULER', owners: ['PCO', 'CCR', 'STR', 'PUB'],
     title: 'Integrate the measured opt-in native floor scheduler with current source-bound proofs',
     dependencies: ['PCO-CI-WAIT', 'CCR-STRUCTURE-INTEGRATION', 'CCR-MUTATION-AUDIT'],

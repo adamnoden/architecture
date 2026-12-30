@@ -13,7 +13,7 @@ Structural execution state is derived from `project/control/`; this Markdown is 
 
 Visual dependency map: [`project/control/graph.md`](project/control/graph.md). For the same graph with live ACO occupancy overlaid, run `npm run control:graph:live`.
 
-**Structurally ready:** 18 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 183 · **Cancelled:** 0
+**Structurally ready:** 19 · **Active:** 0 · **Blocked:** 31 · **Held:** 2 · **Done:** 183 · **Cancelled:** 0
 
 ### Structurally ready frontier
 
@@ -28,6 +28,7 @@ These nodes satisfy hard dependencies. A structurally ready node may already hav
 | `PCO-CI-SITE-SEARCH-ADOPTION` | Qualify ordered local search through the ordinary site build entry point | PCO / SWE / PUB | — |
 | `PCO-CI-FLOOR-SECTION` | Qualify bounded child scheduling inside the floor-section proof test | PCO / CCR / STR | — |
 | `PCO-NATIVE-OUTWARD-ARCHES` | Qualify opt-in two-worker outward arch cases against serial receipts | PCO / CCR / STR | — |
+| `PCO-NATIVE-FLOOR-MANIFEST-PAIR` | Qualify independent floor model and corner manifest execution for ordinary saved edits | PCO / CCR / STR / PUB | — |
 | `HAD-INLET-RESOLUTION` | Resolve the selected incoming-water route and isolation station | HAD / MAT / IAS | — |
 | `IAS-ROOM-LIGHTING` | Adaptable room lighting and services | IAS / HAD | — |
 | `RWT-FAILURE-REPLAY` | Compare failed outlets and replay pre-site receiving boundaries | RWT / CCR | — |
