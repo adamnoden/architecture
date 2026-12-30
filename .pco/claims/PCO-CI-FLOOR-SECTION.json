@@ -1,39 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "654d957c-6567-450b-a017-8a34087f4c49",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "be98a59e-5f83-495b-89fd-ee2aa2abf727",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T01:31:41.000Z",
-  "heartbeatAt": "2026-12-30T01:44:58.000Z",
-  "expiresAt": "2026-12-30T01:44:58.000Z",
-  "branch": "work/pco-ci-floor-section-g3-20261230",
+  "claimedAt": "2026-12-30T06:38:22.000Z",
+  "heartbeatAt": "2026-12-30T06:38:22.000Z",
+  "expiresAt": "2026-12-30T10:08:22.000Z",
+  "branch": "work/pco-ci-floor-section-g4-20261230",
   "predecessor": {
-    "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
-    "generation": 2,
-    "branch": "work/pco-ci-floor-section-g2-20261230",
+    "leaseId": "654d957c-6567-450b-a017-8a34087f4c49",
+    "generation": 3,
+    "branch": "work/pco-ci-floor-section-g3-20261230",
     "checkpoint": {
-      "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
-      "next": "Inspect trace parity and resource contention. No default activation or promotion."
+      "evidence": "Original command 16 9/9. Independent private geometry ABBA 124.319/77.464/79.563/117.361 identical result. 8 controls passed. No solver edits.",
+      "next": "Check full ordered pair streams and provenance holds. Release without promotion."
     }
   },
   "recoverySource": {
-    "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
-    "generation": 2,
-    "branch": "work/pco-ci-floor-section-g2-20261230",
+    "leaseId": "654d957c-6567-450b-a017-8a34087f4c49",
+    "generation": 3,
+    "branch": "work/pco-ci-floor-section-g3-20261230",
     "checkpoint": {
-      "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
-      "next": "Inspect trace parity and resource contention. No default activation or promotion."
+      "evidence": "Original command 16 9/9. Independent private geometry ABBA 124.319/77.464/79.563/117.361 identical result. 8 controls passed. No solver edits.",
+      "next": "Check full ordered pair streams and provenance holds. Release without promotion."
     }
-  },
-  "checkpoint": {
-    "evidence": "Original command 16 9/9. Independent private geometry ABBA 124.319/77.464/79.563/117.361 identical result. 8 controls passed. No solver edits.",
-    "next": "Check full ordered pair streams and provenance holds. Release without promotion."
-  },
-  "releasedAt": "2026-12-30T01:44:58.000Z",
-  "releaseReason": "handoff"
+  }
 }
