@@ -68,6 +68,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-affected-proof-shadow-result.md']
   },
   {
+    id: 'PCO-CI-REGISTRY-PAGES-SHADOW', owners: ['PCO', 'PUB', 'SWE', 'ADE'],
+    title: 'Measure repeated Pages health checks after registry-only merges',
+    dependencies: ['PCO-CI-WAIT', 'PCO-CI-VALIDATION-MAINTENANCE'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed diagnostic after registration and a fresh normal lease. Compare full PR health, full postmerge Pages and isolated fresh site and PDF assembly for an exact registry-only merge. Authenticate ordered parents, source, provider, roles, runtime, actual reads, effects and raw outputs. Record omitted tests as unexecuted. Keep full cold validation on every production path. No shadow Pages permissions, deployment, lease replay, proof reuse, promotion, gate change or paid capacity.' },
+    closeoutEvidence: ['project/pco/ci-registry-pages-shadow-result.md']
+  },
+  {
     id: 'PCO-CI-ORDERED-SITE-SEARCH', owners: ['PCO', 'SWE', 'PUB'],
     title: 'Qualify deterministic local search indexing during parallel VitePress rendering',
     dependencies: ['PCO-CI-VALIDATION-MAINTENANCE', 'SWE-PUBLICATION'],
