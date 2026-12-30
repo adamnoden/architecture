@@ -92,6 +92,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-floor-section-result.md']
   },
   {
+    id: 'PCO-NATIVE-WET-POST', owners: ['PCO', 'CCR', 'STR', 'PUB'],
+    title: 'Qualify exact path preparation for wet-post collision reviews',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed native CI improvement after registry admission and a fresh normal lease. Limit preparation to immutable path data within one collision report. Preserve serial arithmetic, ordered pairs, ties, exceptions, every variant and failure witness. Require measured native parity and timing, canonical verification of all eleven captures, genuine dependent proof regeneration, current source account, all eight saved documents and affected publication provenance. No cross-report cache, hash-only refresh, altered design, gate weakening, paid capacity or physical admission.' },
+    closeoutEvidence: ['project/pco/native-wet-post-result.md']
+  },
+  {
     id: 'PCO-NATIVE-OUTWARD-ARCHES', owners: ['PCO', 'CCR', 'STR'],
     title: 'Qualify opt-in two-worker outward arch cases against serial receipts',
     dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
