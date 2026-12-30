@@ -119,8 +119,8 @@
     },
     "families": {
       "path": "project/ccr/studies/source-coverage.json",
-      "blob": "4f89f1f3bcad491a06a346cb977f9961c235e96e",
-      "projectionSha256": "338114c651bb99e79424c13125c14b058902514d7e583e1a88e29f977294098e"
+      "blob": "283c2229b362e685280b86108186fb104974004d",
+      "projectionSha256": "7dc26aceb09718a5177f409f808e3bb64763995c27c928aefffccf45584ae085"
     }
   },
   "haunch": {
