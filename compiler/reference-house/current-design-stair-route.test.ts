@@ -359,6 +359,13 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(rebound.bindings.disciplines[masonry], '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7')
   assert.equal(document.bindings.disciplines[masonry], '8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e')
   rebound.bindings.disciplines[masonry] = document.bindings.disciplines[masonry]
+  // Only the drain removal method and its fixed-inlet receipts transition here.
+  const drainMethod = 'compiler/reference-house/current-design/inlet-store-drain.ts'
+  const fixedInlet = 'had-fixed-inlet-arrangement'
+  assert.equal(rebound.bindings.implementations[drainMethod], '23e863185acc740248e05929482059d46d386532')
+  assert.equal(rebound.bindings.disciplines[fixedInlet], 'f7911015752505ed2b12f58420999b05a926e2cd07552af65fef19cc1bdf6885')
+  rebound.bindings.implementations[drainMethod] = 'd5c70caf3e84923a2df7358cb0332b7e41362984'
+  rebound.bindings.disciplines[fixedInlet] = '70de98d1f898aa7de6a36183d1e31e3fc65c51cf5c09befd5310647a0e8b3019'
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')

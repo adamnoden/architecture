@@ -1,7 +1,7 @@
 {
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+    "bindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
     "inputs": {
       "project/had/studies/south-inlet-under-sill.json": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
       "project/had/studies/south-inlet-wet-box.json": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
@@ -23,7 +23,7 @@
     },
     "methods": {
       "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
-      "compiler/reference-house/current-design/inlet-store-drain.ts": "23e863185acc740248e05929482059d46d386532",
+      "compiler/reference-house/current-design/inlet-store-drain.ts": "d5c70caf3e84923a2df7358cb0332b7e41362984",
       "compiler/reference-house/current-design/inlet-open-closed-outfall.ts": "2561bc047ea2b2a0428b26e732fefe8dd9c9ffaa",
       "compiler/reference-house/current-design/inlet-known-gravity.ts": "e35e1229c3de48f7911ea2252d2eb3a2186b9969",
       "compiler/reference-house/current-design/inlet-store-impulse.ts": "f378afdf23c3e4d673b33c63f3d952e6dac679fe",

@@ -1090,7 +1090,7 @@
   "bindings": {
     "disciplines": {
       "had-closed-service-floor": "0ed3aa9a9ba2be2680eeaf5e21710b91f0f4bfc7b18bfccb2fbd10b2e9e5e3bd",
-      "had-fixed-inlet-arrangement": "f7911015752505ed2b12f58420999b05a926e2cd07552af65fef19cc1bdf6885",
+      "had-fixed-inlet-arrangement": "70de98d1f898aa7de6a36183d1e31e3fc65c51cf5c09befd5310647a0e8b3019",
       "had-house-vertical-profile": "6eeee59a1f2024e2bd6433faf1dd2b0e13d30518aed0a0f27318676547f733a0",
       "had-inlet-indoor-reference": "17c2db4157befd9b00eab6e7d18e3fe46a2d7e9145581fc387c62c2f1475e732",
       "had-inlet-south-development": "0519b492e2ef81c613841a8878a9435a2fe3986149e8ba16e251108029eeba58",
@@ -1262,7 +1262,7 @@
       "compiler/reference-house/current-design/inlet-split-plant-room.ts": "d5d388a990dadd4f62d278df8fc3a221276243c1",
       "compiler/reference-house/current-design/inlet-split-roof.ts": "545622e71fe44aa630e5b10255205099f87ce542",
       "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
-      "compiler/reference-house/current-design/inlet-store-drain.ts": "23e863185acc740248e05929482059d46d386532",
+      "compiler/reference-house/current-design/inlet-store-drain.ts": "d5c70caf3e84923a2df7358cb0332b7e41362984",
       "compiler/reference-house/current-design/inlet-store-impulse.ts": "f378afdf23c3e4d673b33c63f3d952e6dac679fe",
       "compiler/reference-house/current-design/inlet-support.ts": "a2404befdbeda6464bc9f772d25bccd8d78d2479",
       "compiler/reference-house/current-design/masonry-spine-kernel.ts": "87fdb5ed4d96e5183e15ade7318de69e1c501821",

@@ -1,7 +1,7 @@
 {
   "schema": "water-failure-proof-receipt/1",
-  "baselineMain": "32e70cf9c67fb68b0bd53b0ec391ecfbbcabb9be",
-  "recordedAt": "2026-12-30T04:50:26.269Z",
+  "baselineMain": "64c4da34735ceb3a5684520f8cc975a57b9b5ec3",
+  "recordedAt": "2026-12-30T16:15:30.582Z",
   "sourceBlobs": {
     "compiler/reference-house/current-design/east-ground-receiving.ts": "a07298c9faba5c83ad520b37883294651a7075b7",
     "compiler/reference-house/current-design/engineering-document.ts": "135e7f96c56b22d08d9719b2b5810d4f721062a6",
@@ -10,7 +10,7 @@
     "project/rwt/studies/selected-receiving-interface.json": "847eecc74b95fc189dab3f45e02f54cdb41c6d29",
     "project/rwt/studies/east-ground-outfall.mjs": "85fc0521a066d24570806238407189edbbacb8df",
     "project/rwt/studies/court-service-selection.json": "96aa5b061c0fd38138ccb38dded3749355213b94",
-    "project/ccr/studies/source-coverage.json": "4f89f1f3bcad491a06a346cb977f9961c235e96e",
+    "project/ccr/studies/source-coverage.json": "283c2229b362e685280b86108186fb104974004d",
     "compiler/reference-house/current-design/east-ground-warning.ts": "429819186ddae8dc04280791434ec6576a8f502c",
     "compiler/reference-house/current-design/stair-route.ts": "c2f0bf5e4ca526bbc063b6850283615207c46b94",
     "compiler/publication-drawing-v2/svg.ts": "55f7d764aed56638cc97400f69ef69a5c2c20a5b",
@@ -20,7 +20,7 @@
   },
   "cases": {
     "existing": {
-      "documentSha256": "6dd516b9bc17ca2c2a486d4c2f055833b15d54396f011fbfca56f16d4e292f44",
+      "documentSha256": "bac8677faee8a3c6d7cc72f620937712834b17995f8ff559beb6f32ca5fec148",
       "resultSha256": "b3accda4c457c3f0f8c5ba965039768edb5e70b1906cdef72bb3cd8c4b64783d",
       "caseDigest": "8ae63c65fb4b46050f70ee13d63821aab9d94bc032bcb285105ee5f08b37c8c6",
       "comparisonStatus": "withheld",
@@ -28,19 +28,19 @@
         "plan": "5df49bdbbc45b4f974a80935892b74b6f8a80bc30d69a5f3a8430f48d57fd292",
         "section": "71b0908e6423540fe8aceb31a081a6491dd665b14145dc4f2188990b970ebbf2"
       },
-      "reproducedAt": "2026-12-30T04:24:00.991798Z",
-      "executionStartedAt": "2026-12-30T04:23:46.648376Z",
-      "bundleSha256": "c1bb69d93a91bf17f0fd4a92e32aa0918eee567c64275600d90c9e6a070ded4c",
+      "reproducedAt": "2026-12-30T15:27:00.066936Z",
+      "executionStartedAt": "2026-12-30T15:26:36.210699Z",
+      "bundleSha256": "d64dee3b448f74c0dd546c0df8f4b25ccc5ffb66065e4b4b7e04887c9610abc6",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 14.343008608993841,
-      "maximumChildRssKiB": 510548
+      "executionWallSeconds": 23.856001943990123,
+      "maximumChildRssKiB": 535076
     },
     "higher-rims": {
-      "documentSha256": "b07c2b9d2b0f521510e0b037750136c1e80add6d754206d5ea0aa7e9604249a0",
+      "documentSha256": "07b57a19071fec6e62e693717bb2448e405917500578717fe1ceafffe62e1982",
       "resultSha256": "cfbebfb78952063b528d7d2810b6f21d4c666aa5dc23a70a5d3a7da6e7c1d55a",
       "caseDigest": "e09bf9b41ba85a7b5523449a7340fe9cf0cb743469bae21396cc47fe71407630",
       "comparisonStatus": "within-declared-comparison",
@@ -48,19 +48,19 @@
         "plan": "b731c6bf60a33ef84a9ff42917c6a389b41b0cbc2fb3251f6bb53d6b0184710f",
         "section": "486a7ee439cd80012a8c7062fc315df2b7cb27d948d0be7235ff1d4beea7938b"
       },
-      "reproducedAt": "2026-12-30T04:24:18.036131Z",
-      "executionStartedAt": "2026-12-30T04:24:00.996196Z",
-      "bundleSha256": "b7158c865006fb42ac92e54de34d17463118cb6508b0d1754a9d6d9678b683f9",
+      "reproducedAt": "2026-12-30T15:27:19.425771Z",
+      "executionStartedAt": "2026-12-30T15:27:00.070315Z",
+      "bundleSha256": "c98dc64c92bb8f6140f4ef6a47ff0047bf97a3600533a8cc89e92290c8c1ce63",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 17.039737512997817,
-      "maximumChildRssKiB": 504308
+      "executionWallSeconds": 19.355361426016316,
+      "maximumChildRssKiB": 531076
     },
     "low-rims": {
-      "documentSha256": "c68e46daa878ffcc1c9f4e5e581ece071005d5ed6445684cb856453079d81600",
+      "documentSha256": "cab711dfc2460ad0c39e4cc5324c6343cc5871a3d860213b4487c084291f69a3",
       "resultSha256": "1d217faf8021b98d5d2319bf02fb993c90aa037bc0c45f109e5d15d0d37d0eef",
       "caseDigest": "80fb85826d3f1a5f1f30793c802559cfef123badcf049369ba2e30f118f0bdbd",
       "comparisonStatus": "rejected",
@@ -68,16 +68,16 @@
         "plan": "61aa652d420d788ea795e39ea8e2bc4df9ad71fb6c7c96d9797534fdaac55888",
         "section": "c9acf7d53892ad3d505ea3ff83cf7d274cb0f3a1abdcc5d8fe1c43bae40fcad2"
       },
-      "reproducedAt": "2026-12-30T04:24:33.453994Z",
-      "executionStartedAt": "2026-12-30T04:24:18.038929Z",
-      "bundleSha256": "f408c3f96f0216883507dd744a9b204ec61ea39df1391414328c42726dbd6def",
+      "reproducedAt": "2026-12-30T15:27:48.236024Z",
+      "executionStartedAt": "2026-12-30T15:27:19.435686Z",
+      "bundleSha256": "eae8b6d4f9f56fabae6c2d296a4bf54bef98d6ee51b864a47688425d4d746ca9",
       "historicalOutputByteIdentical": {
         "result": true,
         "plan": true,
         "section": true
       },
-      "executionWallSeconds": 15.414933134015882,
-      "maximumChildRssKiB": 517256
+      "executionWallSeconds": 28.800270792999072,
+      "maximumChildRssKiB": 459292
     }
   },
   "wholeRouteAdmission": "withheld",
@@ -88,25 +88,30 @@
     "identicalResultJsonAndSvgOutputs": 9,
     "normalReaderBindingChecks": 3,
     "staleOriginalRejections": 3,
-    "authoredDesignStagesDefaults": "Preserved all designs, stages and authored defaults. Only the str-masonry-frame-comparison discipline digest changed in each saved document.",
-    "reviewedImplementationBindingUpdates": {},
-    "reviewedDisciplineBindingUpdates": {
-      "str-masonry-frame-comparison": {
-        "before": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7",
-        "after": "8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e"
+    "authoredDesignStagesDefaults": "All authored designs, stages and defaults preserved. Only the fixed inlet family and store-drain implementation bindings changed.",
+    "reviewedImplementationBindingUpdates": {
+      "compiler/reference-house/current-design/inlet-store-drain.ts": {
+        "before": "23e863185acc740248e05929482059d46d386532",
+        "after": "d5c70caf3e84923a2df7358cb0332b7e41362984"
       }
     },
-    "exactHeadHostedHealth": "Local replay evidence only. Final integrated head requires independent protected validation.",
+    "reviewedDisciplineBindingUpdates": {
+      "had-fixed-inlet-arrangement": {
+        "before": "f7911015752505ed2b12f58420999b05a926e2cd07552af65fef19cc1bdf6885",
+        "after": "70de98d1f898aa7de6a36183d1e31e3fc65c51cf5c09befd5310647a0e8b3019"
+      }
+    },
+    "exactHeadHostedHealth": "Private replay only. Integrated head and protected validation pending.",
     "physicalEventPerformed": false,
     "replayCommands": [
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/existing.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/higher-rims.json",
       "node --import tsx scripts/compile-current-design.ts --bundle project/rwt/studies/failure-replay/low-rims.json"
     ],
-    "schedulerMode": "Serial default (STR_FLOOR_NATIVE_WORKERS unset)."
+    "schedulerMode": "No floor stage in the rim cases. The CLI timing records do not attest scheduler environment."
   },
-  "integrationBaseline": "32e70cf9c67fb68b0bd53b0ec391ecfbbcabb9be",
-  "previousReceiptRecordedAt": "2026-12-29T16:26:26.509Z",
+  "integrationBaseline": "64c4da34735ceb3a5684520f8cc975a57b9b5ec3",
+  "previousReceiptRecordedAt": "2026-12-30T04:50:26.269Z",
   "historicalEvidence": {
     "acceptedMain": "0d9940a84ae897f5909cb67131e751c83dec3f4a",
     "failedIndependentTerritoriesHead": "124a965aa3fd2ac8c84da005cfe52da7b4d424fc",
@@ -164,11 +169,18 @@
       "replayHead": "5bdd6ff7056effb3fbb61bffe48505ab266b6c6c",
       "receiptSha256": "6fbc83cd0b477d81ef1ae6c396c435afcac3e211c6b68921049f1bb7b76101cf",
       "recordedAt": "2026-12-29T16:26:26.509Z"
+    },
+    "beforeStoreDrainPreparation": {
+      "head": "64c4da34735ceb3a5684520f8cc975a57b9b5ec3",
+      "receiptBlob": "c0604223687580d08c9644d1449a464202d2cde7",
+      "replayHead": "9d872542b32a310562c0f5e87958e082396f98a3",
+      "receiptSha256": "88df8432bbf873c3160c9edb858ea18b0f3b7e4ebb2be8f201d8eb51b3c95836",
+      "recordedAt": "2026-12-30T04:50:26.269Z"
     }
   },
-  "replayHead": "9d872542b32a310562c0f5e87958e082396f98a3",
-  "replayTree": "5e41d458cdc66a8492de6443ebb15445ce3ea083",
-  "replayCodeBaselineHead": "9d872542b32a310562c0f5e87958e082396f98a3",
-  "replaySource": "Ordinary CLI bundles for all three saved rim cases after qualifying wet-post path preparation and dependent masonry proofs. No warning stage in the saved rim cases.",
-  "replayWorkspaceState": "Clean replay input commit before output receipts. Each result, plan and section was extracted or rendered from its new bundle and compared with the prior main bytes."
+  "replayHead": "833053da593dfdc06952132f02c87b4ee7e1508e",
+  "replayTree": "5d6ca64c09f8fee94b7c4ae81f79369f648b343f",
+  "replayCodeBaselineHead": "833053da593dfdc06952132f02c87b4ee7e1508e",
+  "replaySource": "Three ordinary saved rim CLI bundles on the private store-drain qualification input. No warning stage in these cases.",
+  "replayWorkspaceState": "Private input commit before receipt updates. The three results and six SVGs match prior main byte for byte."
 }

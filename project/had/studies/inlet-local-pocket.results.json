@@ -2,7 +2,7 @@
   "schema": "had-local-room-pocket-receipt/1",
   "source": {
     "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-    "bindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+    "bindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
     "inputs": {
       "project/had/studies/south-inlet-under-sill.json": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
       "project/had/studies/south-inlet-wet-box.json": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
@@ -24,7 +24,7 @@
     },
     "methods": {
       "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
-      "compiler/reference-house/current-design/inlet-store-drain.ts": "23e863185acc740248e05929482059d46d386532",
+      "compiler/reference-house/current-design/inlet-store-drain.ts": "d5c70caf3e84923a2df7358cb0332b7e41362984",
       "compiler/reference-house/current-design/inlet-open-closed-outfall.ts": "2561bc047ea2b2a0428b26e732fefe8dd9c9ffaa",
       "compiler/reference-house/current-design/inlet-known-gravity.ts": "e35e1229c3de48f7911ea2252d2eb3a2186b9969",
       "compiler/reference-house/current-design/inlet-store-impulse.ts": "f378afdf23c3e4d673b33c63f3d952e6dac679fe",
@@ -306,7 +306,7 @@
     "inputChange": "Omit only the recomputed houseVerticalProfile; same530ground, source settings and complete Plant choice.",
     "source": {
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
-      "bindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+      "bindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
       "inputs": {
         "project/had/studies/south-inlet-under-sill.json": "42d8c81826b036a68e8a03aa6e3e1e7f33a1deb9",
         "project/had/studies/south-inlet-wet-box.json": "0fd78b5fd807351913fdb1333f6ecb4d667025e2",
@@ -328,7 +328,7 @@
       },
       "methods": {
         "compiler/reference-house/current-design/inlet-store-drain-choice.ts": "0f3ef1be0842f384c3871783e29f6bcabbc195ec",
-        "compiler/reference-house/current-design/inlet-store-drain.ts": "23e863185acc740248e05929482059d46d386532",
+        "compiler/reference-house/current-design/inlet-store-drain.ts": "d5c70caf3e84923a2df7358cb0332b7e41362984",
         "compiler/reference-house/current-design/inlet-open-closed-outfall.ts": "2561bc047ea2b2a0428b26e732fefe8dd9c9ffaa",
         "compiler/reference-house/current-design/inlet-known-gravity.ts": "e35e1229c3de48f7911ea2252d2eb3a2186b9969",
         "compiler/reference-house/current-design/inlet-store-impulse.ts": "f378afdf23c3e4d673b33c63f3d952e6dac679fe",
@@ -25652,7 +25652,7 @@
             "storeDropBendRadiusMm": 75,
             "storeTerminalBendRadiusMm": 25
           },
-          "sourceBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+          "sourceBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
           "resolvedInput": {
             "choice": {
               "schema": "had-split-plant-branch/1",
@@ -25790,7 +25790,7 @@
               "storeDropBendRadiusMm": 75,
               "storeTerminalBendRadiusMm": 25
             },
-            "sourceBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+            "sourceBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
             "groundFflMm": 530,
             "roomPlanMm": [
               9397,
@@ -36580,7 +36580,7 @@
           "deckGuardIntrusionMm": 50
         }
       },
-      "sourceBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+      "sourceBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
       "groundFflMm": 530,
       "selected": false,
       "rawArchVerticalReservation": {
@@ -36616,7 +36616,7 @@
       },
       "branchIdentity": "HAD/plant-independent-east-entry-development",
       "branchPrerequisites": {
-        "sameCurrentSource": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+        "sameCurrentSource": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
         "connections": [
           {
             "id": "source-entry",
@@ -36915,7 +36915,7 @@
             "storeDropBendRadiusMm": 75,
             "storeTerminalBendRadiusMm": 25
           },
-          "sourceBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+          "sourceBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
           "resolvedInput": {
             "choice": {
               "schema": "had-split-plant-branch/1",
@@ -37053,7 +37053,7 @@
               "storeDropBendRadiusMm": 75,
               "storeTerminalBendRadiusMm": 25
             },
-            "sourceBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+            "sourceBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
             "groundFflMm": 530,
             "roomPlanMm": [
               9397,
@@ -61934,7 +61934,7 @@
         "supportOtherMassBudgetKg": 4
       },
       "source": {
-        "branchBinding": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
+        "branchBinding": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
         "branchId": "HAD/plant-independent-east-entry-development",
         "plantRoomId": "HAD/plant-wet-floor-threshold-successor",
         "groundFflMm": 530,
@@ -139886,8 +139886,8 @@
   "knownGravityInventory": {
     "schema": "had-known-gravity-components/1",
     "source": {
-      "inletBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
-      "inletCaseDigest": "f8c729c844f56346c5de8457603b5d7e980fd65afd8b60597c95b1c119cb39b8",
+      "inletBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
+      "inletCaseDigest": "07b2f9bfd1cc55ce6f96d220e67d171ebc833ee5c5c85eba090299f939adca81",
       "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
       "groundCaseDigest": "b9e70cc4479e70aa662bafe082c085eae54cec262cd3e90b2f985f5fa1ebcc1e"
     },
@@ -139916,8 +139916,8 @@
         "sourceObjectId": "HAD/local-utility-service-pocket",
         "sourceObjectDigest": "f233772f5af534684fe22d226fe43eb9d206907c6a0cbf086eecdb67f4b52f8c",
         "source": {
-          "inletBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
-          "inletCaseDigest": "f8c729c844f56346c5de8457603b5d7e980fd65afd8b60597c95b1c119cb39b8",
+          "inletBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
+          "inletCaseDigest": "07b2f9bfd1cc55ce6f96d220e67d171ebc833ee5c5c85eba090299f939adca81",
           "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
           "groundCaseDigest": "b9e70cc4479e70aa662bafe082c085eae54cec262cd3e90b2f985f5fa1ebcc1e"
         },
@@ -140465,8 +140465,8 @@
         "sourceObjectId": "HAD/local-plant-service-pocket",
         "sourceObjectDigest": "328c823f4acbcdde4e148fe49b86f17aea87d3a8fe35d565e23e6521410c7453",
         "source": {
-          "inletBindingDigest": "cb242712e567fdb7957ed215cf133bb421df7c6e2341dacd92cb05f77f2f706c",
-          "inletCaseDigest": "f8c729c844f56346c5de8457603b5d7e980fd65afd8b60597c95b1c119cb39b8",
+          "inletBindingDigest": "c3e20e757fdeb7554435bd2ec6ee0c497c1dbb56e731b738376dcff5907607ee",
+          "inletCaseDigest": "07b2f9bfd1cc55ce6f96d220e67d171ebc833ee5c5c85eba090299f939adca81",
           "planDigest": "073ac3949a842baee9f81c2b0118df3a1872429013d800d9318477931c24488e",
           "groundCaseDigest": "b9e70cc4479e70aa662bafe082c085eae54cec262cd3e90b2f985f5fa1ebcc1e"
         },

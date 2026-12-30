@@ -53,7 +53,7 @@ export function inletStoreDrain(i:{choice:StoreDrainChoice;plant:ReturnType<type
   offsets:readonly P[]=[[0,0,0],[c.removalAxialDrawMm,0,0],[c.removalAxialDrawMm,0,c.removalLiftMm],[c.removalAxialDrawMm,c.removalNorthShiftMm,c.removalLiftMm],[c.removalAxialDrawMm-c.restWestDrawMm,c.removalNorthShiftMm,c.removalLiftMm]],
   removalPhases=offsets.slice(1).map((to,k)=>{const from=offsets[k],distance=Math.hypot(...to.map((v,j)=>v-from[j])),n=Math.max(1,Math.ceil(distance/5)),allowance=distance/n/2,minimum=new Map<string,number>();let panMinimum=Infinity,floorFinal:number|null=null
    for(let m=0;m<=n;m++){const shift=from.map((v,j)=>v+(to[j]-v)*m/n),points=formed.path.map(a=>a.map((v,j)=>v+shift[j]) as unknown as P)
-    for(const line of segments(points))for(const o of [...operatingObstacles,...fixedParts.map(v=>({id:v.id,boxMm:v.box}))]){const reserve=segmentBoxDistance(line.a,line.b,o.boxMm)-tr-s-allowance-formed.hausdorffError;minimum.set(o.id,Math.min(minimum.get(o.id)??Infinity,reserve))}
+    for(const line of segments(points))for(const o of [...operatingObstacles,...fixedParts.map(v=>({id:v.id,boxMm:v.box}))]){const reserve=removalDistance(line.a,line.b,o.boxMm)-tr-s-allowance-formed.hausdorffError;minimum.set(o.id,Math.min(minimum.get(o.id)??Infinity,reserve))}
     const end=points.at(-1)!;if(end[2]<tr+s){const z=panSurface(p.pan!.cells,end[0],end[1]);panMinimum=Math.min(panMinimum,z===null?-Infinity:end[2]+p.ground!.ffl-Math.max(z,p.pan!.surfaceMm[1])-tr-s-allowance-formed.hausdorffError)}
     if(k>=1&&m===n)floorFinal=end[2]-tr-s-allowance-formed.hausdorffError
    }
@@ -91,4 +91,22 @@ export function drawInletStoreDrain(r:ReturnType<typeof inletStoreDrain>){
  const port=r.factoryDesign.newDedicatedPortLocalMm,axis=r.proposal.valveAxisLocalMm,low=r.factoryDesign.lowestWettedPointLocalMm,points=r.proposal.temporaryContinuationLocalMm,k=.30,X=(x:number)=>200+(x-low[0])*k,Y=(y:number)=>350-(y-low[1])*k,
   text=(x:number,y:number,s:string,size=16)=>`<text x="${x}" y="${y}" font-size="${size}">${s.replaceAll('&','&amp;').replaceAll('<','&lt;')}</text>`,line=(p:readonly P[],c:string)=>`<polyline points="${p.map(a=>`${X(a[0])},${Y(a[1])}`).join(' ')}" fill="none" stroke="${c}" stroke-width="4"/>`
  return`<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820"><rect width="1280" height="820" fill="#f5f1e6"/><g font-family="Arial,sans-serif" fill="#29271f">${text(35,40,'Empty the vessel before releasing its cold terminal',26)}${text(35,75,'Dedicated factory lowest-point drain; original SE cold route and safety ports retained. Unselected design.')}${line([low,port,...r.proposal.permanentDrainPathLocalMm],'#985941')}${line([r.proposal.permanentDrainPathLocalMm.at(-1)!,r.proposal.cappedRestrictionTailLocalMm[0],r.proposal.cappedRestrictionTailLocalMm[1]],'#985941')}${line(points,'#4a856a')}${r.supportComparison.parts.map(v=>`<rect x="${X(v.boxMm[0])}" y="${Y(v.boxMm[1]+v.boxMm[4])}" width="${v.boxMm[3]*k}" height="${v.boxMm[4]*k}" fill="none" stroke="#76726b"/>`).join('')}<circle cx="${X(low[0])}" cy="${Y(low[1])}" r="${r.factoryDesign.outerRadiusMm*k}" fill="none" stroke="#76726b" stroke-width="2"/>${text(85,205,'Plan · separate front cock and removable cradle')}${text(740,145,`Lowest wet point ${low[2]}mm; factory outlet ${port[2]}mm local.`)}${text(740,185,`Continuous factory fall ${r.factoryDesign.requiredContinuousFallMm}mm; no raised siphon crest.`)}${text(740,225,`Full energy upper ${r.coldEnergy.maximumLmin.toFixed(3)}L/min through${r.choice.restrictionMaximumBoreMm}mm max.`)}${text(740,265,`Actual exit ${r.coldEnergy.actualOpenExitAbsoluteMm.toFixed(1)}mm absolute.`)}${text(740,305,`Cold control reach ${r.geometry.reachMm.toFixed(2)}mm; comparison650mm.`)}${text(740,345,`After-setting free air ${r.receiving.independentAirGapAfterTwoSettingsMm.toFixed(2)}mm.`)}${text(740,385,`Residual upper ${r.finiteInventory.maximumCargoResidualWaterKg.toFixed(4)}kg; budget${r.choice.cargoResidualBudgetKg}kg.`)}${text(35,525,'Brown: specified factory bottom passage and capped closed drain. Green: removable continuation to actual pan mouth.')}${text(35,565,'Cool, isolate and relieve pressure. Attach and capture continuation with cock CLOSED, then open; verify air admission.')}${text(35,605,'Drain first. Capture and remove external module; restore low-profile metal blank, then release the unchanged SEterminal.')}${text(35,645,`Cargo ${r.cargoDemand.completeColdCargoDesignCeilingKg}kg; wheel ${r.cargoInterface.appliedReferenceWheelN.toFixed(2)}N; bridge ${r.cargoInterface.bridgeThicknessMm}mm / channel ${r.cargoInterface.outfallClearHeightMm}mm.`)}${text(35,720,`Outer envelope upper ${r.finiteInventory.outerCylindricalEnvelopeUpperLitres.toFixed(2)}L is distinct from minimum usable volume and actual inventory.`)}${text(35,685,`Known assembly/removal geometry ${r.coldMaintenanceNecessaryComparisons?'within comparisons':'REJECTED'}; real pressure, seams, support, materials and cargo qualification remain.`)}${text(35,765,'HAD OPEN · no charged fault, installed-product, physical or owner acceptance',18)}</g></svg>`
+}
+
+// Same 70-step segmentBoxDistance search on the formed 3D removal path.
+// Keep the original subtraction order, tie rule and residual interval allowance.
+function removalDistance(a:P,b:P,box:readonly number[]){
+  const dx=b[0]-a[0],dy=b[1]-a[1],dz=b[2]-a[2],length=Math.hypot(dx,dy,dz)
+  const value=(t:number)=>{
+    const x=a[0]+t*dx,rx=Math.max(box[0]-x,x-box[0]-box[3],0)
+    const y=a[1]+t*dy,ry=Math.max(box[1]-y,y-box[1]-box[4],0)
+    const z=a[2]+t*dz,rz=Math.max(box[2]-z,z-box[2]-box[5],0)
+    return Math.hypot(rx,ry,rz)
+  }
+  let lo=0,hi=1
+  for(let i=0;i<70;i++){
+    const left=(2*lo+hi)/3,right=(lo+2*hi)/3
+    if(value(left)<value(right))hi=right;else lo=left
+  }
+  return Math.min(value(0),value(1),value((lo+hi)/2))-length*(hi-lo)/2
 }
