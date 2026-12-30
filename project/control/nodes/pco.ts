@@ -68,6 +68,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/ci-affected-proof-shadow-result.md']
   },
   {
+    id: 'PCO-CI-LOCAL-DEV-FEEDBACK', owners: ['PCO', 'CCR'],
+    title: 'Give developers quick local feedback on changed files and saved engineering bindings',
+    dependencies: ['PCO-CI-WAIT', 'PCO-CI-VALIDATION-MAINTENANCE'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed local feedback after registration and a fresh normal lease. Limit work to a local command, typed controls and scoped evidence. Check source and runtime before and after focused tests, bound child cleanup and report incomplete coverage explicitly. Leave every protected job pending. No package, workflow, engineering binding or deployment changes, proof reuse or paid capacity.' },
+    closeoutEvidence: ['project/pco/ci-local-dev-feedback-result.md']
+  },
+  {
     id: 'PCO-CI-REGISTRY-PAGES-SHADOW', owners: ['PCO', 'PUB', 'SWE', 'ADE'],
     title: 'Measure repeated Pages health checks after registry-only merges',
     dependencies: ['PCO-CI-WAIT', 'PCO-CI-VALIDATION-MAINTENANCE'],
