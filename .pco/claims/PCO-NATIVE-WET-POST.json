@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T04:11:12.000Z",
-  "expiresAt": "2026-12-30T08:11:12.000Z",
+  "heartbeatAt": "2026-12-30T04:24:58.000Z",
+  "expiresAt": "2026-12-30T08:24:58.000Z",
   "checkpoint": {
-    "evidence": "Shared solver 85667bc8. 112812 exact ordered pairs, 114.817 to 74.595s review ABBA. Canonical eleven baseline captures and parent verified. Direct producers running.",
+    "evidence": "Replay stage 9d872542. Six direct replays, 20 family audit, 803 JSON and eight admissions, seven STR replays, 38 B5 pages and 13 plates verified.",
     "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
   },
   "branch": "work/pco-native-wet-post-g2-20261230",
