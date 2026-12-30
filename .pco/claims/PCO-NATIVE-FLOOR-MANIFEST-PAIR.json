@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-MANIFEST-PAIR",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "e8d8dc82-4244-4b5d-a16b-2fbc7c7b49e3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T13:23:21.000Z",
-  "heartbeatAt": "2026-12-30T13:23:21.000Z",
-  "expiresAt": "2026-12-30T17:23:21.000Z",
+  "heartbeatAt": "2026-12-30T13:28:30.000Z",
+  "expiresAt": "2026-12-30T13:28:30.000Z",
   "branch": "work/pco-manifest-pair-g3-20261230",
   "note": "G3 shared RSS census, lifecycle and cold loader refusal first per #1937.",
   "predecessor": {
@@ -26,5 +26,7 @@
       "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
       "next": "Register planned node only, validate and hand off."
     }
-  }
+  },
+  "releasedAt": "2026-12-30T13:28:30.000Z",
+  "releaseReason": "handoff"
 }
