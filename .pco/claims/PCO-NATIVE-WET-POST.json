@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T04:51:04.000Z",
-  "expiresAt": "2026-12-30T08:51:04.000Z",
+  "heartbeatAt": "2026-12-30T05:11:18.000Z",
+  "expiresAt": "2026-12-30T09:11:18.000Z",
   "checkpoint": {
-    "evidence": "Replay 9d872542 and consumer head 571f1ad0. Eight CLI success with 15 raw preserved products. Print and TS green. Testing original STR alias.",
+    "evidence": "571f1ad0 independently reviewed. All 245 Node STR tests green including actual floor-section 452.138s, original serial arch checks continuing. Typecheck passed.",
     "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
   },
   "branch": "work/pco-native-wet-post-g2-20261230",
