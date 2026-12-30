@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T04:00:18.000Z",
-  "expiresAt": "2026-12-30T08:00:18.000Z",
+  "heartbeatAt": "2026-12-30T04:11:12.000Z",
+  "expiresAt": "2026-12-30T08:11:12.000Z",
   "checkpoint": {
-    "evidence": "Registry #1935 live. Clean source 32e70cf9, dispatcher safe and no active claim.",
-    "next": "Authenticate captures and measure ordered pairs before source migration."
+    "evidence": "Shared solver 85667bc8. 112812 exact ordered pairs, 114.817 to 74.595s review ABBA. Canonical eleven baseline captures and parent verified. Direct producers running.",
+    "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
   },
   "branch": "work/pco-native-wet-post-g2-20261230",
   "note": "Wet-post per-report preparation, canonical capture and dependent qualification under #1934",
