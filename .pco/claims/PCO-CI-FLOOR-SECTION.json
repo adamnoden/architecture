@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "654d957c-6567-450b-a017-8a34087f4c49",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T01:31:41.000Z",
-  "heartbeatAt": "2026-12-30T01:41:22.000Z",
-  "expiresAt": "2026-12-30T05:41:22.000Z",
+  "heartbeatAt": "2026-12-30T01:44:58.000Z",
+  "expiresAt": "2026-12-30T01:44:58.000Z",
   "branch": "work/pco-ci-floor-section-g3-20261230",
   "predecessor": {
     "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
@@ -33,5 +33,7 @@
   "checkpoint": {
     "evidence": "Original command 16 9/9. Independent private geometry ABBA 124.319/77.464/79.563/117.361 identical result. 8 controls passed. No solver edits.",
     "next": "Check full ordered pair streams and provenance holds. Release without promotion."
-  }
+  },
+  "releasedAt": "2026-12-30T01:44:58.000Z",
+  "releaseReason": "handoff"
 }
