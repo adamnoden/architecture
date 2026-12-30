@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T23:41:30.145Z",
-  "heartbeatAt": "2026-12-30T00:07:39.000Z",
-  "expiresAt": "2026-12-30T04:07:39.000Z",
+  "heartbeatAt": "2026-12-30T00:19:36.000Z",
+  "expiresAt": "2026-12-30T04:19:36.000Z",
   "checkpoint": {
-    "evidence": "Registry #1933 fa38dd5c8. Independent registration review 8204068841 ACCEPT scope. Four green incl native and finite. Ground and full health still running on first attempt.",
+    "evidence": "Registry #1933 fa38dd5c8. Ground now green, five completed. Full health on first attempt. Final validation and canonical publication job pending.",
     "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
   },
   "branch": "work/pco-ci-floor-section-g1-20261229",
