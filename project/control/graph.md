@@ -17,6 +17,7 @@ flowchart LR
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_PCO_CI_HEALTH_COLD_FANOUT["PCO-CI-HEALTH-COLD-FANOUT<br/>Qualify separate cold reference-house and remaining health jobs against full repository health<br/><b>READY</b>"]
     n_PCO_CI_AFFECTED_PROOF_SHADOW["PCO-CI-AFFECTED-PROOF-SHADOW<br/>Qualify authenticated affected-proof shadow reuse for exact independent input closures<br/><b>READY</b>"]
+    n_PCO_CI_REGISTRY_PAGES_SHADOW["PCO-CI-REGISTRY-PAGES-SHADOW<br/>Measure repeated Pages health checks after registry-only merges<br/><b>READY</b>"]
     n_PCO_CI_ORDERED_SITE_SEARCH["PCO-CI-ORDERED-SITE-SEARCH<br/>Qualify deterministic local search indexing during parallel VitePress rendering<br/><b>READY</b>"]
     n_PCO_CI_SITE_SEARCH_ADOPTION["PCO-CI-SITE-SEARCH-ADOPTION<br/>Qualify ordered local search through the ordinary site build entry point<br/><b>READY</b>"]
     n_PCO_CI_FLOOR_SECTION["PCO-CI-FLOOR-SECTION<br/>Qualify bounded child scheduling inside the floor-section proof test<br/><b>READY</b>"]
@@ -216,6 +217,7 @@ flowchart LR
   class n_PCO_CI_SHADOW_V2 ready;
   class n_PCO_CI_HEALTH_COLD_FANOUT ready;
   class n_PCO_CI_AFFECTED_PROOF_SHADOW ready;
+  class n_PCO_CI_REGISTRY_PAGES_SHADOW ready;
   class n_PCO_CI_ORDERED_SITE_SEARCH ready;
   class n_PCO_CI_SITE_SEARCH_ADOPTION ready;
   class n_PCO_CI_FLOOR_SECTION ready;
@@ -301,6 +303,7 @@ flowchart LR
     n_PCO_CI_HEALTH_COLD_FANOUT["PCO-CI-HEALTH-COLD-FANOUT<br/>Qualify separate cold reference-house and remaining health jobs against full repository health<br/><b>READY</b>"]
     n_PCO_CI_LIGHTING_SIX_SIBLINGS["PCO-CI-LIGHTING-SIX-SIBLINGS<br/>Schedule the six first-lighting lining cases in separate native test files<br/><b>DONE</b>"]
     n_PCO_CI_AFFECTED_PROOF_SHADOW["PCO-CI-AFFECTED-PROOF-SHADOW<br/>Qualify authenticated affected-proof shadow reuse for exact independent input closures<br/><b>READY</b>"]
+    n_PCO_CI_REGISTRY_PAGES_SHADOW["PCO-CI-REGISTRY-PAGES-SHADOW<br/>Measure repeated Pages health checks after registry-only merges<br/><b>READY</b>"]
     n_PCO_CI_ORDERED_SITE_SEARCH["PCO-CI-ORDERED-SITE-SEARCH<br/>Qualify deterministic local search indexing during parallel VitePress rendering<br/><b>READY</b>"]
     n_PCO_CI_SITE_SEARCH_ADOPTION["PCO-CI-SITE-SEARCH-ADOPTION<br/>Qualify ordered local search through the ordinary site build entry point<br/><b>READY</b>"]
     n_PCO_CI_FLOOR_SECTION["PCO-CI-FLOOR-SECTION<br/>Qualify bounded child scheduling inside the floor-section proof test<br/><b>READY</b>"]
@@ -650,6 +653,8 @@ flowchart LR
   n_PCO_NATIVE_LIGHTING_GEOMETRY --> n_PCO_CI_LIGHTING_SIX_SIBLINGS
   n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_AFFECTED_PROOF_SHADOW
   n_CCR_MUTATION_AUDIT --> n_PCO_CI_AFFECTED_PROOF_SHADOW
+  n_PCO_CI_WAIT --> n_PCO_CI_REGISTRY_PAGES_SHADOW
+  n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_REGISTRY_PAGES_SHADOW
   n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_ORDERED_SITE_SEARCH
   n_SWE_PUBLICATION --> n_PCO_CI_ORDERED_SITE_SEARCH
   n_PCO_CI_VALIDATION_MAINTENANCE --> n_PCO_CI_SITE_SEARCH_ADOPTION
@@ -1119,6 +1124,7 @@ flowchart LR
   class n_PCO_CI_HEALTH_COLD_FANOUT ready;
   class n_PCO_CI_LIGHTING_SIX_SIBLINGS done;
   class n_PCO_CI_AFFECTED_PROOF_SHADOW ready;
+  class n_PCO_CI_REGISTRY_PAGES_SHADOW ready;
   class n_PCO_CI_ORDERED_SITE_SEARCH ready;
   class n_PCO_CI_SITE_SEARCH_ADOPTION ready;
   class n_PCO_CI_FLOOR_SECTION ready;
