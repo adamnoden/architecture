@@ -132,6 +132,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/native-lighting-geometry-result.md']
   },
   {
+    id: 'PCO-NATIVE-INLET-STORE-DRAIN', owners: ['PCO', 'HAD', 'CCR', 'STR', 'RWT', 'IAS', 'PUB'],
+    title: 'Qualify exact scalar moving-segment evaluation for inlet store-drain removal',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed qualification after registry admission and a fresh normal lease. Limit arithmetic changes to removing intermediate allocations in the store-drain moving-segment loop. Preserve every sample, operation, order, witness and refusal. Recompute six source receipts, HAD predecessors, eight saved documents and affected HAD, RWT, STR, IAS and publication proofs. Measure intact-file parity and timing. No shared point-distance shortcut, cache, gate change, physical admission or paid capacity.' },
+    closeoutEvidence: ['project/pco/native-inlet-store-drain-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
