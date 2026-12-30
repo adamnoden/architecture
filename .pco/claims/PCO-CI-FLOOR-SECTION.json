@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T01:11:07.000Z",
-  "heartbeatAt": "2026-12-30T01:19:57.000Z",
-  "expiresAt": "2026-12-30T05:19:57.000Z",
+  "heartbeatAt": "2026-12-30T01:28:50.000Z",
+  "expiresAt": "2026-12-30T01:28:50.000Z",
   "branch": "work/pco-ci-floor-section-g2-20261230",
   "predecessor": {
     "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
@@ -35,5 +35,7 @@
   "checkpoint": {
     "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
     "next": "Inspect trace parity and resource contention. No default activation or promotion."
-  }
+  },
+  "releasedAt": "2026-12-30T01:28:50.000Z",
+  "releaseReason": "handoff"
 }
