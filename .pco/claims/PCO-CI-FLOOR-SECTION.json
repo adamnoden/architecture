@@ -1,41 +1,33 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "654d957c-6567-450b-a017-8a34087f4c49",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T01:11:07.000Z",
-  "heartbeatAt": "2026-12-30T01:28:50.000Z",
-  "expiresAt": "2026-12-30T01:28:50.000Z",
-  "branch": "work/pco-ci-floor-section-g2-20261230",
+  "claimedAt": "2026-12-30T01:31:41.000Z",
+  "heartbeatAt": "2026-12-30T01:31:41.000Z",
+  "expiresAt": "2026-12-30T05:31:41.000Z",
+  "branch": "work/pco-ci-floor-section-g3-20261230",
   "predecessor": {
-    "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
-    "generation": 1,
-    "branch": "work/pco-ci-floor-section-g1-20261229",
-    "pr": 1933,
+    "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
+    "generation": 2,
+    "branch": "work/pco-ci-floor-section-g2-20261230",
     "checkpoint": {
-      "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
-      "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
+      "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
+      "next": "Inspect trace parity and resource contention. No default activation or promotion."
     }
   },
   "recoverySource": {
-    "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
-    "generation": 1,
-    "branch": "work/pco-ci-floor-section-g1-20261229",
-    "pr": 1933,
+    "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
+    "generation": 2,
+    "branch": "work/pco-ci-floor-section-g2-20261230",
     "checkpoint": {
-      "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
-      "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
+      "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
+      "next": "Inspect trace parity and resource contention. No default activation or promotion."
     }
-  },
-  "checkpoint": {
-    "evidence": "26bc3d8c. Original traced 28/28 child exits, 128 methods, 482.085s. Private alternate with ordered shared TSX consumers and guarded cleanup now running.",
-    "next": "Inspect trace parity and resource contention. No default activation or promotion."
-  },
-  "releasedAt": "2026-12-30T01:28:50.000Z",
-  "releaseReason": "handoff"
+  }
 }
