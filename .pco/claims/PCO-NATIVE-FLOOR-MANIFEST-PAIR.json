@@ -1,26 +1,22 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-MANIFEST-PAIR",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "a141368a-7960-4430-baf2-31b1fcb66871",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "e8d8dc82-4244-4b5d-a16b-2fbc7c7b49e3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T11:48:24.000Z",
-  "heartbeatAt": "2026-12-30T13:19:50.000Z",
-  "expiresAt": "2026-12-30T13:19:50.000Z",
-  "branch": "work/pco-manifest-pair-g2-20261230",
-  "note": "Dry absent-finite pair qualification only per #1937, serial default and preserved failures.",
+  "claimedAt": "2026-12-30T13:23:21.000Z",
+  "heartbeatAt": "2026-12-30T13:23:21.000Z",
+  "expiresAt": "2026-12-30T17:23:21.000Z",
+  "branch": "work/pco-manifest-pair-g3-20261230",
+  "note": "G3 shared RSS census, lifecycle and cold loader refusal first per #1937.",
   "predecessor": {
-    "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
-    "generation": 1,
-    "branch": "work/pco-floor-manifest-registry-g1-20261230",
-    "checkpoint": {
-      "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
-      "next": "Register planned node only, validate and hand off."
-    }
+    "leaseId": "a141368a-7960-4430-baf2-31b1fcb66871",
+    "generation": 2,
+    "branch": "work/pco-manifest-pair-g2-20261230"
   },
   "recoverySource": {
     "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
@@ -30,7 +26,5 @@
       "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
       "next": "Register planned node only, validate and hand off."
     }
-  },
-  "releasedAt": "2026-12-30T13:19:50.000Z",
-  "releaseReason": "handoff"
+  }
 }
