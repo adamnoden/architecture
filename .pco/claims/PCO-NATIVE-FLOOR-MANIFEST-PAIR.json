@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-MANIFEST-PAIR",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T09:52:54.268Z",
-  "heartbeatAt": "2026-12-30T09:52:54.268Z",
-  "expiresAt": "2026-12-30T13:52:54.268Z",
+  "heartbeatAt": "2026-12-30T11:44:13.000Z",
+  "expiresAt": "2026-12-30T11:44:13.000Z",
   "checkpoint": {
     "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
     "next": "Register planned node only, validate and hand off."
   },
   "branch": "work/pco-floor-manifest-registry-g1-20261230",
-  "note": "#1937 registry-only exceptional bootstrap at 0daf1834. Temporary fail-closed dispatch acknowledged."
+  "note": "#1937 registry-only exceptional bootstrap at 0daf1834. Temporary fail-closed dispatch acknowledged.",
+  "releasedAt": "2026-12-30T11:44:13.000Z",
+  "releaseReason": "handoff"
 }
