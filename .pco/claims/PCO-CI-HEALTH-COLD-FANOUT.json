@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T01:48:09.000Z",
-  "heartbeatAt": "2026-12-30T01:48:09.000Z",
-  "expiresAt": "2026-12-30T05:48:09.000Z",
+  "heartbeatAt": "2026-12-30T01:57:20.000Z",
+  "expiresAt": "2026-12-30T05:57:20.000Z",
   "branch": "work/pco-lighting-input-g8-20261230",
   "predecessor": {
     "leaseId": "066735fe-3eb1-4097-bfab-cadd94dd28fb",
@@ -31,5 +31,9 @@
       "evidence": "G7 f2c467c1. 1931 ordinary 52621738485 green 2898 labels RH3505.62s STR998.95s lighting88.33s. Oracle pending.",
       "next": "Authenticate remaining role ZIP and numeric provider metadata, report hold and release."
     }
+  },
+  "checkpoint": {
+    "evidence": "26bc3d8c G8. 803 JSON and eight docs passed on clean checkout, 50 synthetic boundary refusals. Traced original regeneration 131.09s alone exceeds 120s. Comparing private access outcomes only.",
+    "next": "Compare lighting effects and actual costs. Preserve 120s, FULL_COLD and no routing. Handoff."
   }
 }
