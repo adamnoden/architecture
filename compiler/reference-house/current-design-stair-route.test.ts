@@ -325,15 +325,14 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   // The bounded native scheduler changes only floor transport/provenance,
   // not the deliberately historical stair stage. Review these exact six
   // wrapper changes; any other source drift must still fail closed below.
-  const schedulerDisciplines = [
-    ['str-finite-joint-development', 'b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b', 'b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7'],
-    ['str-masonry-frame-comparison', '8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d', '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7'],
-  ] as const
-  for (const [key, before, after] of schedulerDisciplines) {
-    assert.equal(rebound.bindings.disciplines[key], before)
-    assert.equal(document.bindings.disciplines[key], after)
-    rebound.bindings.disciplines[key] = after
-  }
+  const finite = 'str-finite-joint-development'
+  assert.equal(rebound.bindings.disciplines[finite], 'b027b512708d53632c63921af4d93375aa6d86219c10d1fbbf96d60a10b6a93b')
+  assert.equal(document.bindings.disciplines[finite], 'b43f54b7e5dcc1306c8674fbdfaf4df1c88a00ffa92508605341d4caa948b4b7')
+  rebound.bindings.disciplines[finite] = document.bindings.disciplines[finite]
+  // The scheduler-era masonry digest is an intermediate value before wet-post preparation.
+  const masonry = 'str-masonry-frame-comparison'
+  assert.equal(rebound.bindings.disciplines[masonry], '8308f14229517000dd124467ddf7b5858788620eaaccbe932f72284eee863e6d')
+  rebound.bindings.disciplines[masonry] = '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7'
   const schedulerImplementations = [
     ['compiler/reference-house/current-design/structural-current-finite-joint.ts', '4f3e2ad1bfb67a92aa105dd8931ef4f5510cd33e', 'd31bf745b8f54c783b15de3612a113626c27cd25'],
     ['compiler/reference-house/current-design/structural-floor-interface-adapter.ts', '1dcedb315d084683ce9f423029cc1e260e7ff34f', 'c05086aa26928c67d26c23ae51c31c5b90c54c47'],
@@ -357,9 +356,9 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(document.bindings.disciplines['str-conditional-interface'], 'e016b96fb57063219dc5ccffde25c2c9ae8ab10198079e7c8624671de151de10')
   rebound.bindings.disciplines['str-conditional-interface'] = document.bindings.disciplines['str-conditional-interface']
   // Only the wet-post method and its reviewed masonry family receipts have changed here.
-  assert.equal(rebound.bindings.disciplines['str-masonry-frame-comparison'], '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7')
-  assert.equal(document.bindings.disciplines['str-masonry-frame-comparison'], '8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e')
-  rebound.bindings.disciplines['str-masonry-frame-comparison'] = document.bindings.disciplines['str-masonry-frame-comparison']
+  assert.equal(rebound.bindings.disciplines[masonry], '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7')
+  assert.equal(document.bindings.disciplines[masonry], '8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e')
+  rebound.bindings.disciplines[masonry] = document.bindings.disciplines[masonry]
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
