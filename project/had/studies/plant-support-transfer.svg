@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1040" role="img" aria-labelledby="title description">
 <title id="title">Plant vessel · first change of support</title>
 <desc id="description">The occupied Plant comparison stops at the proposed overlap between native and mobile supports. The swept geometry to the shifted exterior rest remains conditional.</desc>
-<metadata id="plant-source-bindings">{"reviewSourceDigest":"114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7","guardCaseDigest":"ff129082767b8390c18dc3156b350853d00573e058f210bd979c15c62046a096","supportCaseState":"held","topTpCentreZMm":1730,"restMm":[12690,4575],"movingGuardClearanceMm":35,"openGuardClearanceMm":40.0,"requiredGuardClearanceMm":25}</metadata>
+<metadata id="plant-source-bindings">{"reviewSourceDigest":"d1b9b8af3e749af7e1aa2430a3c3a544d667d9d6ae04364d71d08fe835e7e01f","guardCaseDigest":"ff129082767b8390c18dc3156b350853d00573e058f210bd979c15c62046a096","supportCaseState":"held","topTpCentreZMm":1730,"restMm":[12690,4575],"movingGuardClearanceMm":35,"openGuardClearanceMm":40.0,"requiredGuardClearanceMm":25}</metadata>
 <defs>
       <pattern id="fixed" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
         <rect width="7" height="7" fill="#e7e9e6"/><path d="M0 0v7" stroke="#b3bbb7" stroke-width="2"/>
@@ -175,5 +175,5 @@
 <text x="834" y="938" class="tiny muted" >Conditional moving envelope</text>
 <line x1="800" y1="957" x2="825" y2="957" class="datum"/>
 <text x="834" y="961" class="tiny muted" >Occupied FFL datum in indoor sections</text>
-<text x="780" y="1000" class="tiny muted" >Main fa75345a5be8 · occupied review 114766f04c763510 · guard #1779</text>
+<text x="780" y="1000" class="tiny muted" >Replay 833053da593d · occupied review d1b9b8af3e749af7 · guard #1779</text>
 </svg>
