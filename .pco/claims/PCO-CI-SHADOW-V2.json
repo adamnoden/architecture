@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-SHADOW-V2",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "b899abb5-54d6-4ff4-81b6-ed79d4e2c085",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "49f29c93-246b-4764-b457-b7faaf0b262c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-28T22:31:06.000Z",
-  "heartbeatAt": "2026-12-29T00:06:33.000Z",
-  "expiresAt": "2026-12-29T00:06:33.000Z",
-  "checkpoint": {
-    "evidence": "PR #1917 a231a600ccb80793939d6c456021c056ededc04a passed V2 corrected smoke, actual TS sample, inventory, control, typecheck and bindings",
-    "next": "Independently verify native parity and ordinary protected results, provider ZIP and review, exact preflight and handoff"
-  },
-  "branch": "work/pco-rh-four-g3-20261228",
+  "claimedAt": "2026-12-30T09:13:54.000Z",
+  "heartbeatAt": "2026-12-30T09:13:54.000Z",
+  "expiresAt": "2026-12-30T12:43:54.000Z",
+  "branch": "work/pco-rh-phase-g4-20261230",
   "predecessor": {
-    "leaseId": "62c151dc-84d6-4bdd-af48-7ad0ca252e89",
-    "generation": 2,
-    "branch": "work/pco-ci-shadow-v2-q1-g2-20261226",
-    "pr": 1893,
+    "leaseId": "b899abb5-54d6-4ff4-81b6-ed79d4e2c085",
+    "generation": 3,
+    "branch": "work/pco-rh-four-g3-20261228",
+    "pr": 1917,
     "checkpoint": {
-      "evidence": "PR #1893, 87e5d0a7, 190 controls, Print and raw site observations recorded. Search index output ordering risk.",
-      "next": "Require independent exact review, protected success, canonical preflight, default-branch adoption and separately authenticated W before one trial."
+      "evidence": "PR #1917 a231a600ccb80793939d6c456021c056ededc04a passed V2 corrected smoke, actual TS sample, inventory, control, typecheck and bindings",
+      "next": "Independently verify native parity and ordinary protected results, provider ZIP and review, exact preflight and handoff"
     }
   },
   "recoverySource": {
-    "leaseId": "62c151dc-84d6-4bdd-af48-7ad0ca252e89",
-    "generation": 2,
-    "branch": "work/pco-ci-shadow-v2-q1-g2-20261226",
-    "pr": 1893,
+    "leaseId": "b899abb5-54d6-4ff4-81b6-ed79d4e2c085",
+    "generation": 3,
+    "branch": "work/pco-rh-four-g3-20261228",
+    "pr": 1917,
     "checkpoint": {
-      "evidence": "PR #1893, 87e5d0a7, 190 controls, Print and raw site observations recorded. Search index output ordering risk.",
-      "next": "Require independent exact review, protected success, canonical preflight, default-branch adoption and separately authenticated W before one trial."
+      "evidence": "PR #1917 a231a600ccb80793939d6c456021c056ededc04a passed V2 corrected smoke, actual TS sample, inventory, control, typecheck and bindings",
+      "next": "Independently verify native parity and ordinary protected results, provider ZIP and review, exact preflight and handoff"
     }
-  },
-  "pr": 1917,
-  "releasedAt": "2026-12-29T00:06:33.000Z",
-  "releaseReason": "handoff"
+  }
 }
