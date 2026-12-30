@@ -1,22 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-REGISTRY-PAGES-SHADOW",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "9f1fccf5-6cee-4bdd-a0d5-a2834e2c1539",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "70b72b04-f230-4d68-ad39-9aaf1885ac6e",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T19:49:00.733Z",
-  "heartbeatAt": "2026-12-30T21:35:37.000Z",
-  "expiresAt": "2026-12-30T21:35:37.000Z",
+  "claimedAt": "2026-12-30T21:38:19.000Z",
+  "heartbeatAt": "2026-12-30T21:38:19.000Z",
+  "expiresAt": "2026-12-31T00:38:19.000Z",
   "checkpoint": {
-    "evidence": "Decision #1942 recorded before CAS. Prerequisites complete, dispatcher safe and no target history.",
-    "next": "Register one planned manual node, validate and release handoff."
+    "evidence": "G1 #1943 released. Current main cf22e5c3, SAFE and zero claims. #1942 diagnostic held.",
+    "next": "Compare authenticated same-day provider artifacts, renderer, role and search order. No production or dispatch."
   },
-  "branch": "work/pco-ci-registry-pages-shadow-g1",
-  "note": "#1942 registry-only bootstrap at 102f51ca, temporary fail-closed dispatch acknowledged.",
-  "releasedAt": "2026-12-30T21:35:37.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-ci-registry-pages-shadow-g2",
+  "predecessor": {
+    "leaseId": "9f1fccf5-6cee-4bdd-a0d5-a2834e2c1539",
+    "generation": 1,
+    "branch": "work/pco-ci-registry-pages-shadow-g1",
+    "checkpoint": {
+      "evidence": "Decision #1942 recorded before CAS. Prerequisites complete, dispatcher safe and no target history.",
+      "next": "Register one planned manual node, validate and release handoff."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "9f1fccf5-6cee-4bdd-a0d5-a2834e2c1539",
+    "generation": 1,
+    "branch": "work/pco-ci-registry-pages-shadow-g1",
+    "checkpoint": {
+      "evidence": "Decision #1942 recorded before CAS. Prerequisites complete, dispatcher safe and no target history.",
+      "next": "Register one planned manual node, validate and release handoff."
+    }
+  }
 }
