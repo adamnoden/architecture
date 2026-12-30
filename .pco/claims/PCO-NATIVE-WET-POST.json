@@ -1,23 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-WET-POST",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "82998622-80a9-40b7-b2f7-8537a3ec15a2",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "553c685c-aa03-4818-8496-8cc9b4cb93f3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T02:10:03.605Z",
-  "heartbeatAt": "2026-12-30T03:57:58.000Z",
-  "expiresAt": "2026-12-30T03:57:58.000Z",
+  "claimedAt": "2026-12-30T04:00:18.000Z",
+  "heartbeatAt": "2026-12-30T04:00:18.000Z",
+  "expiresAt": "2026-12-30T08:00:18.000Z",
   "checkpoint": {
-    "evidence": "Registry #1935 2cf84fa3. Live after monitor reconnect. Same PR, 5 successes, ongoing full health run 52661019799.",
-    "next": "Wait for remaining checks, verify signed merge and current ownership before preflight and handoff."
+    "evidence": "Registry #1935 live. Clean source 32e70cf9, dispatcher safe and no active claim.",
+    "next": "Authenticate captures and measure ordered pairs before source migration."
   },
-  "branch": "work/pco-native-wet-post-registry-g1-20261230",
-  "note": "#1934 registry-only exceptional bootstrap at 26bc3d8c. Temporary fail-closed dispatch acknowledged.",
-  "pr": 1935,
-  "releasedAt": "2026-12-30T03:57:58.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-native-wet-post-g2-20261230",
+  "note": "Wet-post per-report preparation, canonical capture and dependent qualification under #1934",
+  "predecessor": {
+    "leaseId": "82998622-80a9-40b7-b2f7-8537a3ec15a2",
+    "generation": 1,
+    "branch": "work/pco-native-wet-post-registry-g1-20261230",
+    "pr": 1935,
+    "checkpoint": {
+      "evidence": "Registry #1935 2cf84fa3. Live after monitor reconnect. Same PR, 5 successes, ongoing full health run 52661019799.",
+      "next": "Wait for remaining checks, verify signed merge and current ownership before preflight and handoff."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "82998622-80a9-40b7-b2f7-8537a3ec15a2",
+    "generation": 1,
+    "branch": "work/pco-native-wet-post-registry-g1-20261230",
+    "pr": 1935,
+    "checkpoint": {
+      "evidence": "Registry #1935 2cf84fa3. Live after monitor reconnect. Same PR, 5 successes, ongoing full health run 52661019799.",
+      "next": "Wait for remaining checks, verify signed merge and current ownership before preflight and handoff."
+    }
+  }
 }
