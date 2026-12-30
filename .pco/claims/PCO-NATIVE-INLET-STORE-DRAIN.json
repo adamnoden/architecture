@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-INLET-STORE-DRAIN",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7533315f-0990-4290-8019-f0a9250820f3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T16:14:50.942Z",
-  "heartbeatAt": "2026-12-30T16:14:50.945Z",
-  "expiresAt": "2026-12-30T20:14:50.945Z",
+  "heartbeatAt": "2026-12-30T18:07:40.000Z",
+  "expiresAt": "2026-12-30T18:07:40.000Z",
   "checkpoint": {
     "evidence": "Decision #1939 recorded before CAS. Both prerequisites complete, dispatcher safe, no target history.",
     "next": "Register planned node only, validate and hand off."
   },
   "branch": "work/pco-native-inlet-store-drain-registry-g1",
-  "note": "#1939 registry-only exceptional bootstrap at 64c4da34. Temporary fail-closed dispatch acknowledged."
+  "note": "#1939 registry-only exceptional bootstrap at 64c4da34. Temporary fail-closed dispatch acknowledged.",
+  "releasedAt": "2026-12-30T18:07:40.000Z",
+  "releaseReason": "handoff"
 }
