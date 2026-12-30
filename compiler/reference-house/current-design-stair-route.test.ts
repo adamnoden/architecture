@@ -356,6 +356,10 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(rebound.bindings.disciplines['str-conditional-interface'], 'fde2949d312682c7ca0273912b4d7ae5ba2f237f154835dfe950581b6c6f84cd')
   assert.equal(document.bindings.disciplines['str-conditional-interface'], 'e016b96fb57063219dc5ccffde25c2c9ae8ab10198079e7c8624671de151de10')
   rebound.bindings.disciplines['str-conditional-interface'] = document.bindings.disciplines['str-conditional-interface']
+  // Only the wet-post method and its reviewed masonry family receipts have changed here.
+  assert.equal(rebound.bindings.disciplines['str-masonry-frame-comparison'], '3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7')
+  assert.equal(document.bindings.disciplines['str-masonry-frame-comparison'], '8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e')
+  rebound.bindings.disciplines['str-masonry-frame-comparison'] = document.bindings.disciplines['str-masonry-frame-comparison']
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
