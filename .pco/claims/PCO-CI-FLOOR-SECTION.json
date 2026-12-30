@@ -1,23 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "806a07a9-d15f-4ce0-a14a-2d457db9ace5",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-29T23:41:30.145Z",
-  "heartbeatAt": "2026-12-30T01:08:00.000Z",
-  "expiresAt": "2026-12-30T01:08:00.000Z",
-  "checkpoint": {
-    "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
-    "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
+  "claimedAt": "2026-12-30T01:11:07.000Z",
+  "heartbeatAt": "2026-12-30T01:11:07.000Z",
+  "expiresAt": "2026-12-30T05:11:07.000Z",
+  "branch": "work/pco-ci-floor-section-g2-20261230",
+  "predecessor": {
+    "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
+    "generation": 1,
+    "branch": "work/pco-ci-floor-section-g1-20261229",
+    "pr": 1933,
+    "checkpoint": {
+      "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
+      "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
+    }
   },
-  "branch": "work/pco-ci-floor-section-g1-20261229",
-  "note": "#1932 registry-only exceptional bootstrap on f2c467c1. Temporary fail-closed dispatch acknowledged.",
-  "pr": 1933,
-  "releasedAt": "2026-12-30T01:08:00.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
+    "generation": 1,
+    "branch": "work/pco-ci-floor-section-g1-20261229",
+    "pr": 1933,
+    "checkpoint": {
+      "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
+      "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
+    }
+  }
 }
