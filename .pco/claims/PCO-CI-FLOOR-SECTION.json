@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T23:41:30.145Z",
-  "heartbeatAt": "2026-12-30T00:44:30.000Z",
-  "expiresAt": "2026-12-30T04:44:30.000Z",
+  "heartbeatAt": "2026-12-30T00:55:44.000Z",
+  "expiresAt": "2026-12-30T04:55:44.000Z",
   "checkpoint": {
-    "evidence": "Registry #1933 fa38dd5c8. 00:44 UTC same 162898153497 in progress. Other five green. Hold implementation until release.",
+    "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
     "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
   },
   "branch": "work/pco-ci-floor-section-g1-20261229",
