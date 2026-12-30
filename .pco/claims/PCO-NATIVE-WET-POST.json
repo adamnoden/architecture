@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T04:39:53.000Z",
-  "expiresAt": "2026-12-30T08:39:53.000Z",
+  "heartbeatAt": "2026-12-30T04:51:04.000Z",
+  "expiresAt": "2026-12-30T08:51:04.000Z",
   "checkpoint": {
-    "evidence": "Stage 9d872542. IAS producers checked and six water cases plus Study compiled, working-house running. Current contact witness regenerated unchanged.",
+    "evidence": "Replay 9d872542 and consumer head 571f1ad0. Eight CLI success with 15 raw preserved products. Print and TS green. Testing original STR alias.",
     "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
   },
   "branch": "work/pco-native-wet-post-g2-20261230",
