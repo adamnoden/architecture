@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-WET-POST",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "553c685c-aa03-4818-8496-8cc9b4cb93f3",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T05:11:18.000Z",
-  "expiresAt": "2026-12-30T09:11:18.000Z",
+  "heartbeatAt": "2026-12-30T06:35:17.000Z",
+  "expiresAt": "2026-12-30T06:35:17.000Z",
   "checkpoint": {
     "evidence": "571f1ad0 independently reviewed. All 245 Node STR tests green including actual floor-section 452.138s, original serial arch checks continuing. Typecheck passed.",
     "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
@@ -36,5 +36,7 @@
       "evidence": "Registry #1935 2cf84fa3. Live after monitor reconnect. Same PR, 5 successes, ongoing full health run 52661019799.",
       "next": "Wait for remaining checks, verify signed merge and current ownership before preflight and handoff."
     }
-  }
+  },
+  "releasedAt": "2026-12-30T06:35:17.000Z",
+  "releaseReason": "completed"
 }
