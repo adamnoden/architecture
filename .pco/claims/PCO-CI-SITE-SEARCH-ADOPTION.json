@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-CI-SITE-SEARCH-ADOPTION",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "515d36f5-af99-4ada-bc9d-c514cb2b5520",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T22:17:56.000Z",
-  "heartbeatAt": "2026-12-30T22:17:56.000Z",
-  "expiresAt": "2026-12-31T00:17:56.000Z",
+  "heartbeatAt": "2026-12-30T22:31:20.000Z",
+  "expiresAt": "2026-12-30T22:31:20.000Z",
   "checkpoint": {
     "evidence": "G3 #1924 released. Current cf22e5c3 SAFE and no owner. #1942 needs deterministic ordering prerequisite.",
     "next": "Private current-base alias and ordered search qualification only. No protected dispatch, deployment or promotion."
@@ -31,5 +31,7 @@
       "evidence": "Draft #1923 8472b6d8e8c16cef70b055673182e4abc04d9400 qualification only. Local tests and engineering admission passed.",
       "next": "Verify actual provider, raw site and dry assembly, independent review and handoff without deployment."
     }
-  }
+  },
+  "releasedAt": "2026-12-30T22:31:20.000Z",
+  "releaseReason": "handoff"
 }
