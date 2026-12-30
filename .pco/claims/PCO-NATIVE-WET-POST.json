@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T02:10:03.605Z",
-  "heartbeatAt": "2026-12-30T02:46:44.000Z",
-  "expiresAt": "2026-12-30T06:46:44.000Z",
+  "heartbeatAt": "2026-12-30T03:18:55.000Z",
+  "expiresAt": "2026-12-30T07:18:55.000Z",
   "checkpoint": {
-    "evidence": "Registry #1935 2cf84fa3. Independent #1935 review 8207352584 accepted scope. Five jobs green including ground, native and finite. Same W. Awaiting full health and final validation.",
-    "next": "Verify all required exact jobs, signed W, live main and preflight before expected-head registry merge and G1 handoff."
+    "evidence": "Registry #1935 2cf84fa3. Live after monitor reconnect. Same PR, 5 successes, ongoing full health run 52661019799.",
+    "next": "Wait for remaining checks, verify signed merge and current ownership before preflight and handoff."
   },
   "branch": "work/pco-native-wet-post-registry-g1-20261230",
   "note": "#1934 registry-only exceptional bootstrap at 26bc3d8c. Temporary fail-closed dispatch acknowledged.",
