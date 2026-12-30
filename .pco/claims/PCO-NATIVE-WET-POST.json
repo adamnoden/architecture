@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T02:10:03.605Z",
-  "heartbeatAt": "2026-12-30T02:13:48.000Z",
-  "expiresAt": "2026-12-30T06:13:48.000Z",
+  "heartbeatAt": "2026-12-30T02:28:04.000Z",
+  "expiresAt": "2026-12-30T06:28:04.000Z",
   "checkpoint": {
-    "evidence": "Registry #1935 2cf84fa3. Four files independently verified. Local 190 tests, deterministic projections, validator and typecheck passed.",
+    "evidence": "Registry #1935 2cf84fa3. Read-only 11 case verification and parent check succeeded. Source preflight and publication green on attempt 1. Waiting for ordinary native, ground, finite and health.",
     "next": "Verify all required exact jobs, signed W, live main and preflight before expected-head registry merge and G1 handoff."
   },
   "branch": "work/pco-native-wet-post-registry-g1-20261230",
