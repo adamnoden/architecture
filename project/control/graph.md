@@ -22,7 +22,6 @@ flowchart LR
     n_PCO_CI_FLOOR_SECTION["PCO-CI-FLOOR-SECTION<br/>Qualify bounded child scheduling inside the floor-section proof test<br/><b>READY</b>"]
     n_PCO_NATIVE_OUTWARD_ARCHES["PCO-NATIVE-OUTWARD-ARCHES<br/>Qualify opt-in two-worker outward arch cases against serial receipts<br/><b>READY</b>"]
     n_PCO_NATIVE_FLOOR_MANIFEST_PAIR["PCO-NATIVE-FLOOR-MANIFEST-PAIR<br/>Qualify independent floor model and corner manifest execution for ordinary saved edits<br/><b>READY</b>"]
-    n_PCO_NATIVE_INLET_STORE_DRAIN["PCO-NATIVE-INLET-STORE-DRAIN<br/>Qualify exact scalar moving-segment evaluation for inlet store-drain removal<br/><b>READY</b>"]
     n_HAD_INLET_RESOLUTION["HAD-INLET-RESOLUTION<br/>Resolve the selected incoming-water route and isolation station<br/><b>READY</b>"]
     n_IAS_ROOM_LIGHTING["IAS-ROOM-LIGHTING<br/>Adaptable room lighting and services<br/><b>READY</b>"]
     n_TRIAD_GATE["TRIAD-GATE<br/>Shared selected-house integration gate<br/><b>BLOCKED</b>"]
@@ -222,7 +221,6 @@ flowchart LR
   class n_PCO_CI_FLOOR_SECTION ready;
   class n_PCO_NATIVE_OUTWARD_ARCHES ready;
   class n_PCO_NATIVE_FLOOR_MANIFEST_PAIR ready;
-  class n_PCO_NATIVE_INLET_STORE_DRAIN ready;
   class n_HAD_INLET_RESOLUTION ready;
   class n_IAS_ROOM_LIGHTING ready;
   class n_HAD_OWNER_DESIGN_REVIEW blocked;
@@ -311,7 +309,7 @@ flowchart LR
     n_PCO_NATIVE_FLOOR_MANIFEST_PAIR["PCO-NATIVE-FLOOR-MANIFEST-PAIR<br/>Qualify independent floor model and corner manifest execution for ordinary saved edits<br/><b>READY</b>"]
     n_PCO_NATIVE_FLOOR_SCHEDULER["PCO-NATIVE-FLOOR-SCHEDULER<br/>Integrate the measured opt-in native floor scheduler with current source-bound proofs<br/><b>DONE</b>"]
     n_PCO_NATIVE_LIGHTING_GEOMETRY["PCO-NATIVE-LIGHTING-GEOMETRY<br/>Qualify source-preserving reuse of exact cable-path broad-phase geometry<br/><b>DONE</b>"]
-    n_PCO_NATIVE_INLET_STORE_DRAIN["PCO-NATIVE-INLET-STORE-DRAIN<br/>Qualify exact scalar moving-segment evaluation for inlet store-drain removal<br/><b>READY</b>"]
+    n_PCO_NATIVE_INLET_STORE_DRAIN["PCO-NATIVE-INLET-STORE-DRAIN<br/>Qualify exact scalar moving-segment evaluation for inlet store-drain removal<br/><b>DONE</b>"]
     n_HAD_STAIR_ROUTE["HAD-STAIR-ROUTE<br/>Compare and compile a source-bound stair and landing route<br/><b>DONE</b>"]
     n_TRIAD_IFACE_FREEZE["TRIAD-IFACE-FREEZE<br/>Shared IAS/OAS/HAD interface freeze<br/><b>DONE</b>"]
     n_IAS_OAS_JUNCTION["IAS-OAS-JUNCTION<br/>Interior-system to opening-assembly junction reconciliation<br/><b>DONE</b>"]
@@ -1129,7 +1127,7 @@ flowchart LR
   class n_PCO_NATIVE_FLOOR_MANIFEST_PAIR ready;
   class n_PCO_NATIVE_FLOOR_SCHEDULER done;
   class n_PCO_NATIVE_LIGHTING_GEOMETRY done;
-  class n_PCO_NATIVE_INLET_STORE_DRAIN ready;
+  class n_PCO_NATIVE_INLET_STORE_DRAIN done;
   class n_PCO_RELEASE_SURFACES done;
   class n_PCO_PRINCIPAL_FOUL_HOST done;
   class n_PCO_STAIR_ROUTE done;
