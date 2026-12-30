@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T02:10:03.605Z",
-  "heartbeatAt": "2026-12-30T02:10:03.605Z",
-  "expiresAt": "2026-12-30T06:10:03.605Z",
+  "heartbeatAt": "2026-12-30T02:13:48.000Z",
+  "expiresAt": "2026-12-30T06:13:48.000Z",
   "checkpoint": {
-    "evidence": "Decision #1934 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
-    "next": "Register planned node only, validate and hand off."
+    "evidence": "Registry #1935 2cf84fa3. Four files independently verified. Local 190 tests, deterministic projections, validator and typecheck passed.",
+    "next": "Verify all required exact jobs, signed W, live main and preflight before expected-head registry merge and G1 handoff."
   },
   "branch": "work/pco-native-wet-post-registry-g1-20261230",
-  "note": "#1934 registry-only exceptional bootstrap at 26bc3d8c. Temporary fail-closed dispatch acknowledged."
+  "note": "#1934 registry-only exceptional bootstrap at 26bc3d8c. Temporary fail-closed dispatch acknowledged.",
+  "pr": 1935
 }
