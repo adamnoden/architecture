@@ -4,6 +4,7 @@ Explicit geometry and actual frozen simultaneous actions are inputs. This is
 not a selected cage, an anchorage/local-bearing proof or a current-house source.
 """
 import argparse
+from functools import cached_property
 import hashlib
 import json
 import math
@@ -267,13 +268,41 @@ def _projected_box_distance(p,q,r,t,drop,tol):
     return min(_segment_distance([*a,0],[*b,0],[*v,0],[*w,0]) for v,w in zip(polygon,polygon[1:]+polygon[:1]))
 
 
+class _Prepared:
+    """Read-only geometry for one report. Evaluate lazily in original pair order."""
+
+    def __init__(self,path):
+        self.path=path
+
+    @cached_property
+    def segments(self):
+        return tuple(_segments(self.path))
+
+    @cached_property
+    def error(self):
+        return max(p['errorMm'] for p in self.path['parts'])
+
+    @cached_property
+    def bounds(self):
+        return tuple(_bounds([p for s in self.segments for p in s[:2]]))
+
+    @cached_property
+    def boxes(self):
+        return tuple(tuple(_bounds([p,q])) for p,q,_ in self.segments)
+
+
 def pair_clearance(a,b,position_tolerance):
-    sa,sb=_segments(a),_segments(b);radius=(a['diameterMm']+b['diameterMm'])/2
-    ea=max(p['errorMm'] for p in a['parts']);eb=max(p['errorMm'] for p in b['parts'])
-    ba=_bounds([p for s in sa for p in s[:2]]);bb=_bounds([p for s in sb for p in s[:2]])
+    return _ordered(_Prepared(a),_Prepared(b),position_tolerance)
+
+
+def _ordered(left,right,position_tolerance):
+    sa,sb=left.segments,right.segments
+    radius=(left.path['diameterMm']+right.path['diameterMm'])/2
+    ea,eb=left.error,right.error
+    ba,bb=left.bounds,right.bounds
     bound=_box_tolerance_distance(ba,bb,position_tolerance)-radius-ea-eb
     if bound>=22:return {'clearanceLowerMm':bound,'method':'whole-path-box-certificate'}
-    best=math.inf;bounds_a=[_bounds([p,q]) for p,q,_ in sa];bounds_b=[_bounds([p,q]) for p,q,_ in sb]
+    best=math.inf;bounds_a=left.boxes;bounds_b=right.boxes
     for i,(p,q,e) in enumerate(sa):
         for j,(r,t,f) in enumerate(sb):
             lower=_box_tolerance_distance(bounds_a[i],bounds_b[j],position_tolerance)-e-f
@@ -287,21 +316,23 @@ def pair_clearance(a,b,position_tolerance):
 
 
 def collision_report(main,links,s):
+    main=[_Prepared(path) for path in main]
+    links=[_Prepared(path) for path in links]
     rows=[]
     for i,a in enumerate(main):
         for b in main[i+1:]:
-            result=pair_clearance(a,b,2*s['mainRelativePositionToleranceMm'])
-            rows.append({'a':a['id'],'b':b['id'],'requiredClearMm':s['minimumIndependentMainClearMm'],**result})
+            result=_ordered(a,b,2*s['mainRelativePositionToleranceMm'])
+            rows.append({'a':a.path['id'],'b':b.path['id'],'requiredClearMm':s['minimumIndependentMainClearMm'],**result})
     for a in main:
         for b in links:
-            result=pair_clearance(a,b,s['mainRelativePositionToleranceMm']+s['linkFabricationToleranceMm'])
-            rows.append({'a':a['id'],'b':b['id'],'requiredClearMm':0.,**result})
+            result=_ordered(a,b,s['mainRelativePositionToleranceMm']+s['linkFabricationToleranceMm'])
+            rows.append({'a':a.path['id'],'b':b.path['id'],'requiredClearMm':0.,**result})
     for i,a in enumerate(links):
         for b in links[i+1:]:
             # Different groups are separated by their actual axial planes;
             # the same conservative box certificate covers the vast majority.
-            result=pair_clearance(a,b,2*s['linkFabricationToleranceMm'])
-            rows.append({'a':a['id'],'b':b['id'],'requiredClearMm':0.,**result})
+            result=_ordered(a,b,2*s['linkFabricationToleranceMm'])
+            rows.append({'a':a.path['id'],'b':b.path['id'],'requiredClearMm':0.,**result})
     failures=[r for r in rows if r['clearanceLowerMm']<r['requiredClearMm']]
     return {'checkedIndependentPathPairs':len(rows),'failedPairCount':len(failures),'failures':failures,
         'governing':sorted(rows,key=lambda r:r['clearanceLowerMm']-r['requiredClearMm'])[:12],

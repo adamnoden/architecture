@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "7564a68366db06f8846099633d2f99d1587e09467528a939ecdca5bf68dd1822",
+    "existing.document.json": "e1baaa0443f19e7d585d58d8432cd8b9d1de661a3f6a6cb98509dd182318e07d",
     "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
     "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
-    "failing.document.json": "16a1aabc2be85c330e74012b768c59b9811e4500d843ded62bdccac735b4bd6e",
+    "failing.document.json": "1cb51d7ddef73d48097ccbff6e4a91380163354cc2b630bd67f190ac2fcbaef8",
     "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
     "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
-    "wider.document.json": "c8dec4a95317725415a19a3acdd6e795ad9024455facab2da9f5e13cace85641",
+    "wider.document.json": "0cf229cc19ad60b1092b5d0e22cb70c74aafe7859d9afe14ec2a41b1b3e8f1d6",
     "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
     "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
   },
@@ -1034,6 +1034,141 @@
           "reproducedAt": "2026-12-29T16:26:04.850133Z",
           "bundleSha256": "0bda8f2d8528367b1080bcb866a854b5ac6f64bbd4a38630ac45d8bf53ce827a",
           "documentSha256": "c8dec4a95317725415a19a3acdd6e795ad9024455facab2da9f5e13cace85641"
+        }
+      }
+    ]
+  },
+  "wetPostPathBindingReplay": {
+    "recordedAt": "2026-12-30T04:50:26.688Z",
+    "baselineHead": "32e70cf9c67fb68b0bd53b0ec391ecfbbcabb9be",
+    "baselineManifestSha256": "305511348cccfd341f2d59e201dcd9186c192fb1985b7bcb5460e8f120436949",
+    "baselineCurrentFiles": {
+      "existing.document.json": "7564a68366db06f8846099633d2f99d1587e09467528a939ecdca5bf68dd1822",
+      "existing.review.json": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+      "existing.svg": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+      "failing.document.json": "16a1aabc2be85c330e74012b768c59b9811e4500d843ded62bdccac735b4bd6e",
+      "failing.review.json": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+      "failing.svg": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+      "wider.document.json": "c8dec4a95317725415a19a3acdd6e795ad9024455facab2da9f5e13cace85641",
+      "wider.review.json": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+      "wider.svg": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef"
+    },
+    "replayHead": "9d872542b32a310562c0f5e87958e082396f98a3",
+    "replayTree": "5e41d458cdc66a8492de6443ebb15445ce3ea083",
+    "sourceAccountSha256": "250bfcaf3656c6991bc8f40cbe409f37257f713b8a910bbe62590967cee2fb9b",
+    "reviewedImplementationBindingUpdates": {},
+    "reviewedDisciplineBindingUpdates": {
+      "str-masonry-frame-comparison": {
+        "before": "3499463c520eb7fc0081cc749a5e4004e43e4221826cb437bad1132c185d07a7",
+        "after": "8acdf92941f26b3dd4bf892382b560bb2760780eee5777655b8a9b8cbb585f6e"
+      }
+    },
+    "ordinaryCliReplays": 3,
+    "byteIdenticalReviewAndSvgOutputs": 6,
+    "physicalOperationDemonstrated": false,
+    "loadCapacityQualified": false,
+    "installedAcceptance": false,
+    "cases": [
+      {
+        "name": "existing",
+        "oldDocumentSha256": "7564a68366db06f8846099633d2f99d1587e09467528a939ecdca5bf68dd1822",
+        "currentDocumentSha256": "e1baaa0443f19e7d585d58d8432cd8b9d1de661a3f6a6cb98509dd182318e07d",
+        "reviewSha256": "3ca08236840f426e14953ef17649f7da0429039d5ac023a0a3d44df69aae8090",
+        "svgSha256": "1706679e54e738852d2c8418143e05053de820d280dcfde4222eeb6ce48d595d",
+        "sourceDigest": "114766f04c763510e4e630dd3f5f1bc3a5d4326826e8524fccf878866c404de7",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1165,
+          1205
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/existing.document.json"
+          ],
+          "executionStartedAt": "2026-12-30T04:24:33.457371Z",
+          "elapsedSeconds": 38.47424284098088,
+          "returncode": 0,
+          "maxRssKiB": 520232,
+          "reproducedAt": "2026-12-30T04:25:11.931679Z",
+          "bundleSha256": "a3c53645d8ad1aafc21dc8558e7d0af90673f248345253a07ddb5ced7338a91d",
+          "documentSha256": "e1baaa0443f19e7d585d58d8432cd8b9d1de661a3f6a6cb98509dd182318e07d"
+        }
+      },
+      {
+        "name": "failing",
+        "oldDocumentSha256": "16a1aabc2be85c330e74012b768c59b9811e4500d843ded62bdccac735b4bd6e",
+        "currentDocumentSha256": "1cb51d7ddef73d48097ccbff6e4a91380163354cc2b630bd67f190ac2fcbaef8",
+        "reviewSha256": "ae2760c83788093a3ea51144650268b80a24a2c5728e1e74325ceb598f1a2d2b",
+        "svgSha256": "d173b88db1620f2da751af6aa7200722ee5b411b5e7d9497dc233abbf1aaef3f",
+        "sourceDigest": "ece7cdebd5147b01db97ed68f4b0132654fa23b35cca78d499c037eba6412e83",
+        "geometryState": [
+          "REJECT",
+          "REJECT"
+        ],
+        "eastAfterSettingMm": [
+          -435,
+          -395
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/failing.document.json"
+          ],
+          "executionStartedAt": "2026-12-30T04:25:11.939811Z",
+          "elapsedSeconds": 39.57028313499177,
+          "returncode": 0,
+          "maxRssKiB": 525920,
+          "reproducedAt": "2026-12-30T04:25:51.510150Z",
+          "bundleSha256": "09b9896e3b919d0ecacfed37f6836b60989518b1cd2aee916a74c6da6f3fa6e1",
+          "documentSha256": "1cb51d7ddef73d48097ccbff6e4a91380163354cc2b630bd67f190ac2fcbaef8"
+        }
+      },
+      {
+        "name": "wider",
+        "oldDocumentSha256": "c8dec4a95317725415a19a3acdd6e795ad9024455facab2da9f5e13cace85641",
+        "currentDocumentSha256": "0cf229cc19ad60b1092b5d0e22cb70c74aafe7859d9afe14ec2a41b1b3e8f1d6",
+        "reviewSha256": "af76901c39a9771d0ba5c1ad8f631bfcb83d70e400ed746b74351c555242e52f",
+        "svgSha256": "f5ac9a73b83a16ce1f5a3295d39aed8e53e5e9ac2147c354b10696d882f8c5ef",
+        "sourceDigest": "74909aed7aabdb351da8fc2ac3f082f7d7f84f7dc41fd9b0548ab5930b08afad",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1365,
+          1405
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/wider.document.json"
+          ],
+          "executionStartedAt": "2026-12-30T04:25:51.513488Z",
+          "elapsedSeconds": 43.56490212600329,
+          "returncode": 0,
+          "maxRssKiB": 544680,
+          "reproducedAt": "2026-12-30T04:26:35.078562Z",
+          "bundleSha256": "5a5f086dabd1b9196e0b27a4a94601b40d7d77c137e8aefe5338a202cb96dd7d",
+          "documentSha256": "0cf229cc19ad60b1092b5d0e22cb70c74aafe7859d9afe14ec2a41b1b3e8f1d6"
         }
       }
     ]

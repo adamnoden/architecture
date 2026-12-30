@@ -66,6 +66,34 @@ class WetSupportCageComparisonTest(unittest.TestCase):
         cap_only=[r for r in solids if r['id']!='GRID/wet']
         self.assertTrue(cage.cover_report(north,cap_only,self.s)['failedPaths'])
 
+    def test_path_preparation_is_lazy_ordered_and_local_to_one_report(self):
+        def path(name):
+            return {'id':name,'diameterMm':10.,'parts':[
+                {'points':[[0.,0.,0.],[100.,0.,0.]],'errorMm':0.}]}
+
+        # Equal geometry and duplicate labels must not collapse path occurrences.
+        a,b,c=path('a'),path('b'),path('a')
+        original=copy.deepcopy([a,b,c])
+        with patch.object(cage,'_segments',wraps=cage._segments) as segments:
+            first=cage.collision_report([a,b,c],[],self.s)
+            self.assertEqual(segments.call_count,3)
+            self.assertEqual([a,b,c],original)
+            self.assertEqual([(r['a'],r['b']) for r in first['failures']],
+                             [('a','b'),('a','a'),('b','a')])
+            self.assertEqual(first['governing'],first['failures'])
+            for point in c['parts'][0]['points']:
+                point[1]=500.
+            second=cage.collision_report([a,b,c],[],self.s)
+            self.assertEqual(segments.call_count,6)
+            self.assertEqual(second['failures'],first['failures'][:1])
+            self.assertFalse(second['physicalCageAccepted'])
+
+        # Do not evaluate unused paths or mask an earlier failure with a later one.
+        self.assertEqual(cage.collision_report([{}],[],self.s)['checkedIndependentPathPairs'],0)
+        del a['diameterMm']
+        with self.assertRaisesRegex(KeyError,'diameterMm'):
+            cage.collision_report([a,b],[{}],self.s)
+
     def test_independent_paths_include_hooks_and_diagonal_returns(self):
         report=cage.collision_report(self.main,self.links,self.s)
         self.assertEqual(report['failedPairCount'],0)

@@ -62,7 +62,7 @@
   },
   "processingSourceSHA256": {
     "project/str/studies/wet_support_cage_comparison_proof.py": "61a0683cd5e9f3f9cd66c124f6bc938e9f88258ab2f7db97dbc55660aaa7a132",
-    "project/str/studies/wet_support_cage_comparison.py": "6638d031196a7b329b8d543969d964929e660553a13e102b8631ff8cd0a307a1",
+    "project/str/studies/wet_support_cage_comparison.py": "175f8be65a7dd3cb627aaaa20552b7f023a88bdcc0bdb2d5caba893d092222d7",
     "project/str/studies/wet_post_head_duties.py": "cc46128890cf6c970c274fcdfda69341cf9cc23f7e8bf0d26d2ab168f539b10a",
     "project/str/studies/wet-support-cage-comparison-settings.json": "d5c5ca39227e4219032b51954e8ca974251fb6e5754afd0101c0b67440bc7d84",
     "project/str/studies/floor_section_proof.py": "2ad5273957ea953d06d69e3108cffb38f03652cd194d9323121d5383a79cf905"
