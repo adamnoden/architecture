@@ -2,20 +2,22 @@
   "schemaVersion": 1,
   "node": "PCO-CI-FLOOR-SECTION",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "7595377b-a2f8-4b0e-9562-43973e4bb470",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-29T23:41:30.145Z",
-  "heartbeatAt": "2026-12-30T00:55:44.000Z",
-  "expiresAt": "2026-12-30T04:55:44.000Z",
+  "heartbeatAt": "2026-12-30T01:08:00.000Z",
+  "expiresAt": "2026-12-30T01:08:00.000Z",
   "checkpoint": {
     "evidence": "Registry #1933 fa38dd5c8. 00:55 UTC unchanged first attempt repository health 68m48 elapsed. Await original required success, no reruns.",
     "next": "Check protected validation, exact signed W and live preflight before expected-head registry merge and handoff."
   },
   "branch": "work/pco-ci-floor-section-g1-20261229",
   "note": "#1932 registry-only exceptional bootstrap on f2c467c1. Temporary fail-closed dispatch acknowledged.",
-  "pr": 1933
+  "pr": 1933,
+  "releasedAt": "2026-12-30T01:08:00.000Z",
+  "releaseReason": "handoff"
 }
