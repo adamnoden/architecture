@@ -1,22 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-FLOOR-MANIFEST-PAIR",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "a141368a-7960-4430-baf2-31b1fcb66871",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-30T09:52:54.268Z",
-  "heartbeatAt": "2026-12-30T11:44:13.000Z",
-  "expiresAt": "2026-12-30T11:44:13.000Z",
-  "checkpoint": {
-    "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
-    "next": "Register planned node only, validate and hand off."
+  "claimedAt": "2026-12-30T11:48:24.000Z",
+  "heartbeatAt": "2026-12-30T11:48:24.000Z",
+  "expiresAt": "2026-12-30T15:48:24.000Z",
+  "branch": "work/pco-manifest-pair-g2-20261230",
+  "note": "Dry absent-finite pair qualification only per #1937, serial default and preserved failures.",
+  "predecessor": {
+    "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
+    "generation": 1,
+    "branch": "work/pco-floor-manifest-registry-g1-20261230",
+    "checkpoint": {
+      "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
+      "next": "Register planned node only, validate and hand off."
+    }
   },
-  "branch": "work/pco-floor-manifest-registry-g1-20261230",
-  "note": "#1937 registry-only exceptional bootstrap at 0daf1834. Temporary fail-closed dispatch acknowledged.",
-  "releasedAt": "2026-12-30T11:44:13.000Z",
-  "releaseReason": "handoff"
+  "recoverySource": {
+    "leaseId": "8c94fc42-242e-44f0-a68f-663980d492a0",
+    "generation": 1,
+    "branch": "work/pco-floor-manifest-registry-g1-20261230",
+    "checkpoint": {
+      "evidence": "Decision #1937 recorded before CAS. Prerequisites complete, dispatcher safe, no target history.",
+      "next": "Register planned node only, validate and hand off."
+    }
+  }
 }
