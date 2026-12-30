@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T04:00:18.000Z",
-  "heartbeatAt": "2026-12-30T04:24:58.000Z",
-  "expiresAt": "2026-12-30T08:24:58.000Z",
+  "heartbeatAt": "2026-12-30T04:39:53.000Z",
+  "expiresAt": "2026-12-30T08:39:53.000Z",
   "checkpoint": {
-    "evidence": "Replay stage 9d872542. Six direct replays, 20 family audit, 803 JSON and eight admissions, seven STR replays, 38 B5 pages and 13 plates verified.",
+    "evidence": "Stage 9d872542. IAS producers checked and six water cases plus Study compiled, working-house running. Current contact witness regenerated unchanged.",
     "next": "Verify migrated proofs and source identity before one protected PR and fresh canonical preflight."
   },
   "branch": "work/pco-native-wet-post-g2-20261230",
