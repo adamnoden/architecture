@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "PCO-CI-LOCAL-DEV-FEEDBACK",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "bb711914-ca26-4228-9b6c-a39b37ed6020",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-30T22:35:03.113Z",
-  "heartbeatAt": "2026-12-30T22:35:03.113Z",
-  "expiresAt": "2026-12-31T02:35:03.113Z",
+  "heartbeatAt": "2026-12-30T23:53:46.000Z",
+  "expiresAt": "2026-12-30T23:53:46.000Z",
   "checkpoint": {
     "evidence": "Decision #1944 recorded before CAS. Prerequisites complete, dispatcher safe and no target history.",
     "next": "Register one planned manual node, validate and release handoff."
   },
   "branch": "work/pco-local-dev-feedback-g1",
-  "note": "#1944 registry-only bootstrap at cf22e5c3, temporary fail-closed dispatch acknowledged."
+  "note": "#1944 registry-only bootstrap at cf22e5c3, temporary fail-closed dispatch acknowledged.",
+  "releasedAt": "2026-12-30T23:53:46.000Z",
+  "releaseReason": "handoff"
 }
