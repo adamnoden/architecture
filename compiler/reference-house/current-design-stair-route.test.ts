@@ -366,6 +366,11 @@ test('persisted numeric stair requires a reviewed wrapper refresh and retains it
   assert.equal(rebound.bindings.disciplines[fixedInlet], 'f7911015752505ed2b12f58420999b05a926e2cd07552af65fef19cc1bdf6885')
   rebound.bindings.implementations[drainMethod] = 'd5c70caf3e84923a2df7358cb0332b7e41362984'
   rebound.bindings.disciplines[fixedInlet] = '70de98d1f898aa7de6a36183d1e31e3fc65c51cf5c09befd5310647a0e8b3019'
+  // Only the independently replayed front-search link screen changes this family.
+  const water = 'had-selected-water'
+  assert.equal(rebound.bindings.disciplines[water], '3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576')
+  assert.equal(document.bindings.disciplines[water], 'eeff51ad8739cd310409f0322fdb901dc53cc5aee85dfcfb25f86911b9d861f6')
+  rebound.bindings.disciplines[water] = document.bindings.disciplines[water]
   assert.deepEqual(rebound.bindings, document.bindings)
   assert.deepEqual(rebound.design, document.design)
   assert.equal(sha(JSON.stringify(rebound.stages.stairRoute)), '6f8c343b04584cc89e8baad8d719eee94dc50a423b53c69adf616f37ef945b42')
