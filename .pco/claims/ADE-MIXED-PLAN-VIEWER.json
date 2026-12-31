@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "ADE-MIXED-PLAN-VIEWER",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "03331eb7-ac92-4598-9513-160241b924f1",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-31T05:01:14.992Z",
+  "heartbeatAt": "2026-12-31T05:01:14.992Z",
+  "expiresAt": "2026-12-31T09:01:14.992Z",
+  "checkpoint": {
+    "evidence": "Decision #1948 recorded before CAS. Prerequisite complete, no history or occupancy.",
+    "next": "Register one planned manual node and release handoff after normal validation."
+  },
+  "branch": "work/ade-mixed-plan-viewer-g1",
+  "note": "#1948 registry only at fe1594d1. Temporary fail-closed dispatch acknowledged."
+}
