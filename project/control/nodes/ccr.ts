@@ -37,7 +37,7 @@ export const ccrNodes = defineNodes([
     id: 'ADE-MIXED-PLAN-VIEWER', owners: ['ADE', 'CCR'],
     title: 'Keep stationary geometry aligned in the private mixed draft plan comparison',
     dependencies: ['ADE-MIXED-NOMINAL-DRAFT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed private viewer correction (#1948) after registration and a fresh normal lease. Limit changes to the mixed editor, paired viewport styles, sizing and lifecycle controls. Verify both edit orders, history, source pins and raw SVG identity. Preserve checkpoint semantics, all technical holds and public routes.' },
     closeoutEvidence: ['project/ade/private-mixed-plan-viewer-result.md']
   },
