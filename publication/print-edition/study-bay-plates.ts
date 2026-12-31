@@ -6,7 +6,7 @@ const hash = (s: string | Buffer) => createHash('sha256').update(s).digest('hex'
 const pins = {
   'project/ias/studies/crafted-study-eye-level-day.svg': '7cbfb161cb5c6d006d2d339de26eaebf52bf9c1671f02f51402922146c3a7ec9',
   'project/ias/studies/removable-study-bay/results.json': 'df0d9ed5524fd051ecc1761ed8cb8a3e9780ace39b236ac95bc6206128e085e3',
-  'project/ias/studies/removable-study-bay/request.json': 'b473995b79ce42489fba130bb158a6d3967f1967b3f1675cc4846e8785161cb6',
+  'project/ias/studies/removable-study-bay/request.json': '05b216d72cd914df7edf15c80684687f20b765e24e0d8e81f32aeafc53ae9d17',
   'compiler/reference-house/current-design/assemblies/study-bay-trial.ts': '31964d5549e84de04eca44b44d04127001bff0117d39125714868403def8bcdb',
 } as const
 export const studyBaySourcePaths = Object.freeze(Object.keys(pins))
