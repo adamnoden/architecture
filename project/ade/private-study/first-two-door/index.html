@@ -1,0 +1,346 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ovid’s House · Two doors</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#22352e;font:15px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:24px}header,.bar,.title,.row,.result,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:14px;border-bottom:1px solid #bdc6bd}header b{font:24px Georgia}small,.tag{font:600 11px/1.45 system-ui;text-transform:uppercase;letter-spacing:1.45px}
+h1{font:normal 38px/1.1 Georgia;margin:22px 0 6px;letter-spacing:-1px}p{margin:5px 0 14px;color:#52645d}
+.bar{justify-content:flex-start;flex-wrap:wrap;background:#213e35;color:white;padding:15px 18px;border-radius:6px}
+label{font-size:13px;flex:0 1 150px}input,button{font:inherit;font-variant-numeric:tabular-nums;border:1px solid #acc2b9;border-radius:4px;padding:8px 10px;min-height:40px}
+input{display:block;width:100%;margin-top:5px;font-size:17px;background:#fff;color:#192e28}button{background:transparent;color:inherit;cursor:pointer}button:hover{background:#476057}button:disabled{opacity:.48;cursor:default}button:focus-visible,input:focus-visible{outline:3px solid #eba864}
+#presets{display:flex;gap:5px;flex-wrap:wrap}#presets button{padding:6px 11px}button[aria-pressed=true]{background:#f4d294;color:#273e32;border-color:#f4d294}
+.actions{margin-left:auto;display:flex;gap:6px;align-self:end}.cases{align-self:end}.cases div{margin-top:5px}
+.result{padding:17px 0;flex-wrap:wrap}.result strong{font:normal 30px Georgia}.result span{color:#4e6059;font-size:14px}
+[data-kind=Overlap] strong{color:#a43118}[data-kind=Contact] strong{color:#85500c}
+.grid{display:grid;grid-template-columns:1.13fr 1fr;gap:16px}
+article{background:#fff;border:1px solid #d2d7cd;border-radius:5px;padding:16px;min-width:0}
+.title{margin-bottom:8px;font-size:14px}.title small{color:#5b6c62}.row{margin:8px 0;font-size:14px}.row b{font-weight:600}
+.plot{width:100%;position:relative;isolation:isolate}.full{aspect-ratio:1}.detail{aspect-ratio:2.75;background:#f6f6f2;overflow:hidden}
+.plot svg{width:100%;height:100%;display:block}.detail svg{background:#f6f6f2}.note{font-size:13px;color:#55675c;line-height:1.45;margin:9px 0 0}
+#gap{font-weight:650}.pair{display:flex;flex-direction:column;justify-content:center}.pair hr{width:100%;border:none;border-top:1px solid #d7dbd3;margin:13px 0 2px}
+footer{align-items:flex-start;font-size:13px;color:#475951;margin-top:16px}.legend{display:inline-block;width:11px;height:11px;border:2px solid #ad5327;margin-right:6px}
+#timing{white-space:nowrap}.unavailable .grid{display:none}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.pair{grid-row:1}main{padding:14px}.actions{margin:0}.bar{padding:13px}.result{gap:4px}.result span{width:100%}footer{display:block}#timing{display:block;margin-top:8px}}
+@media(max-width:580px){header b{font-size:19px}h1{font-size:30px;margin:16px 0 6px}label{flex:1 1 42%}.cases{width:100%}#presets button{padding:5px;flex:auto;font-size:13px}.actions{width:100%}.actions button{flex:1}article{padding:12px}.title,.row,.result span{font-size:13px}.result strong{font-size:26px}.bar{gap:9px}.tag,small{font-size:10px;letter-spacing:1px}.detail{aspect-ratio:2.75}}
+#warnings section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;margin:10px 0 18px}section b{text-transform:capitalize;font:22px Georgia}section img{margin:9px 0}section div{font-weight:600;font-size:14px}#holds{overflow-wrap:anywhere}.unavailable .findings{display:none}.key{color:#163d74}
+.unavailable .study{display:none}
+.study{display:grid;gap:14px;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
+#warnings,#warnings section{display:contents}
+.pair{grid-column:1/4;grid-row:1}
+section article:first-child{grid-column:4/7;grid-row:1}
+.overview{grid-column:1/3;grid-row:3}
+section article:nth-child(2){grid-column:3/5;grid-row:3}
+section article:nth-child(3){grid-column:5/7;grid-row:3}
+.key,.limits{grid-column:1/-1}
+.key{grid-row:2;display:flex;gap:14px;color:#264548;flex-wrap:wrap;font-size:13px}
+.key span:before{content:'';display:inline-block;width:16px;height:11px;margin-right:6px;background:#d3e4fd;border:1px solid #175695;vertical-align:middle}
+.key span:first-child:before{height:3px;background:#133971}
+.key span:nth-child(3):before{background:#ffd3c4;border-color:#ce4928}
+.key span:last-child:before{background:#ffe6ba;border-color:#d18a07}
+.result{display:block;padding:16px 0}
+.result strong{font-size:28px;color:#333a38}#bed{font-size:18px;color:#a13216;font-weight:650;margin:4px 0}
+.result span{font-size:14px}
+.locations{font:600 14px system-ui;text-align:center}.overview>b,section b,.title b{font:normal 22px Georgia;text-transform:none}
+section img{max-height:414px}section div{margin-top:4px}
+.limits{font-size:14px;border-top:1px solid #b7c4bc;padding:12px 0 0}
+.limits summary{color:#873514;font-weight:650;cursor:pointer;margin-top:6px}
+details:not([open]) #holds{display:none}#holds{overflow-wrap:anywhere;margin:8px 0}
+footer{margin-top:0}
+#mode{color:#785122}
+@media(max-width:850px){
+.study{grid-template-columns:1fr;gap:12px}
+.study article,.study .key,.study .limits{grid-column:1!important;grid-row:auto!important}
+.pair{order:0}.key{order:1}section article:first-child{order:2}.overview{order:3}section article{order:4}.limits{order:5}
+.result strong{font-size:clamp(19px,5.8vw,26px);letter-spacing:-.35px}
+#bed{font-size:clamp(15px,4.4vw,18px)}
+.result span{font-size:12px}
+.key{font-size:12px;gap:6px 14px;display:grid;grid-template-columns:1fr 1fr}
+.title{margin-bottom:0}.title b,section b,.overview>b{font-size:19px}
+.note{font-size:12px}.bar{padding:10px}
+header{padding-bottom:8px}h1{font-size:27px;margin:10px 0 3px}
+header b{font-size:18px}small{font-size:10px;letter-spacing:1px}
+h1+p{font-size:13px;margin-bottom:10px}.result{padding:12px 0}
+.locations{font-size:13px}main{padding:10px}
+}
+i.num,.locations i{background:#203e37;color:white;display:inline-block;width:20px;text-align:center;border-radius:50%;font:600 13px/20px system-ui;vertical-align:middle}
+.locations i{width:17px;font-size:12px;line-height:17px}
+#presets button:hover{background:#476057;color:white}
+#joint{margin-top:12px;display:grid;grid-template-columns:1.14fr 1fr;gap:14px}
+#joint h2{font:normal 24px Georgia;margin:0 0 6px}
+#joint p{font:14px/1.42 system-ui;margin:6px 0;color:#33483e}
+#joint .alert{color:#9d321c;font-weight:650}
+#joint svg{display:block;width:100%;margin:10px auto 0;max-width:510px}
+#joint .line{border-top:1px solid #ddd;padding:5px 0;display:flex;justify-content:space-between;font-size:14px}
+.width{font-size:13px}#presets{margin-top:5px}#presets button{font-size:15px}
+@media(max-width:850px){#joint{grid-template-columns:1fr;gap:9px}#joint h2{font-size:20px}.bar label{min-width:0;flex:1}.width{flex-basis:100%;display:flex;align-items:center;gap:12px}#presets{margin:0;flex:1}.actions{flex-basis:100%}}
+#joint .symbols{display:flex;gap:18px;margin:8px 0 12px;justify-content:center;font-size:14px;font-weight:600}
+.symbols span{display:flex;align-items:center;gap:7px}
+.symbols span:before{content:"";width:15px;height:15px;border:2px solid #1863a2;background:#bbdfff;box-sizing:border-box}
+.symbols span+span:before{width:5px;height:18px;background:#193b60;border:0}
+@media(min-width:851px){.bar label{flex-basis:162px}}
+@media(max-width:580px){.bar label{font-size:12px}.width{font-size:12px}}
+</style>
+<main class="unavailable">
+<header><b>Ovid’s House</b><small id="mode">Live · Private trial</small></header>
+<h1>Two doors, one corridor</h1><p>First floor · North corridor · Local check only</p>
+<div class="bar">
+<div class="width">Principal width (mm)<div id="presets"></div></div>
+<label>Principal centre (mm)<input id="c" type="text" inputmode="numeric" autocomplete="off" value="8610"></label>
+<label>Bed 4 centre (mm)<input id="b" type="text" inputmode="numeric" autocomplete="off" value="3750"></label>
+<div class="actions"><button id="undo">Undo</button><button id="redo">Redo</button><button id="reset">Original</button></div>
+</div>
+<div id="joint"></div><div class="result" role="status"><strong id="result">Drawing withheld · updating…</strong><div id="bed"></div><span id="calc"></span></div>
+<div class="study">
+<article class="pair">
+<div class="title"><b>East return</b><small>Matched scale</small></div>
+<div class="row"><span id="edited"></span><b id="gap"></b></div><div class="plot detail" id="now"></div>
+<div class="row"><span>Original · 975 mm</span><b>+25.5 mm</b></div><div class="plot detail" id="ref"></div>
+<div class="note">Use the signed gap for differences under one pixel.</div></article>
+<article class="overview"><b id="planTitle"></b><div id="plan" class="plot full"></div><div class="locations"><i>1</i> Principal &nbsp; <i>2</i> Bed 4 &nbsp; <i>3</i> Ensuite 3</div></article>
+<div id="warnings"></div>
+<div class="key"><span>Open leaf</span><span>Swing</span><span>Leaf hit</span><span>Sweep only</span></div>
+<div class="limits"><b id="count"></b><details><summary id="holdcount"></summary><div id="holds"></div></details>
+<p>Local check only. Room assignments and fitted clearances remain unverified. No layout, structural, fire or physical approval.</p></div>
+</div>
+<footer><div>FIRST · +3675 &nbsp; / &nbsp; Nominal plan at 1:50</div><span id="timing"></span></footer>
+</main>
+<script type="module">
+const $=id=>document.getElementById(id),main=document.querySelector('main'),NS='http://www.w3.org/2000/svg'
+let epoch=0,base,history=[],i=-1,dirty=false,delay
+const format=n=>(n>0?'+':n<0?'−':'')+Math.abs(n)+' mm'
+const centre=id=>{const s=$(id).value;return s.length===4&&/^[1-9][0-9]{3}$/.test(s)?Number(s):NaN}
+let width=975;const inputs=()=>[width,centre('c'),centre('b')]
+function controls(){
+ $('undo').disabled=i<0||(!dirty&&!i);$('redo').disabled=dirty||i===history.length-1
+ for(const b of $('presets').children)b.setAttribute('aria-pressed',String(+b.textContent===inputs()[0]))
+}
+const order=['FIRST/principal-door','FIRST/bed4-door','FIRST/ensuite3-door']
+const keys=['principal','bed4','rear-shower1000','rear-WC','rear-basin','bed4-head','bed4-N']
+const bodyKey=id=>{if(!keys.includes(id))throw Error();return 'ABCDEFG'[keys.indexOf(id)]}
+const hit=q=>q.open!=='DISJOINT'||q.sweep!=='DISJOINT'
+function picture(t,full,span){
+ const m=t.meta,x=v=>m.origin[0]+v/50,y=v=>m.origin[1]-v/50
+ const boundary=t.svg.indexOf('>')+1
+ if(!t.svg.startsWith('<svg ')||!t.svg.endsWith('</svg>\n')||boundary<=1)throw Error()
+ const inner=t.svg.slice(boundary,-7)
+ const doc=new DOMParser().parseFromString(t.svg.slice(0,boundary)+'</svg>','image/svg+xml'),s=doc.documentElement
+ if(s.localName!=='svg')throw Error()
+ s.removeAttribute('width');s.removeAttribute('height')
+ const add=(tag,props)=>{const a=doc.createElementNS(NS,tag);for(const k of Object.keys(props))a.setAttribute(k,props[k]);s.append(a)}
+ if(full){
+ const doors=full===true?t.report.checks:[full]
+ if(full!==true){
+ const points=[full.hinge,full.closedTip,full.openTip],mid=i=>(Math.min(...points.map(p=>p[i]))+Math.max(...points.map(p=>p[i])))/2
+ const radius=Math.hypot(full.hinge[0]-full.openTip[0],full.hinge[1]-full.openTip[1])
+ const k=Math.max(1,(radius+240)/1400)
+ s.setAttribute('viewBox',[x(mid(0))-17*k,y(mid(1))-14*k,34*k,28*k].join(' '))
+ }
+ for(const o of t.occupancy.filter(o=>o.plan)){
+ const [a,b,w,h]=o.plan,qs=doors.map(d=>d.comparisons.find(q=>q.id===o.id))
+ const col=qs.some(q=>q.open!=='DISJOINT')?'#ce4928':qs.some(q=>q.sweep!=='DISJOINT')?'#d18a07':'#407463'
+ add('rect',{x:x(a),y:y(b+h),width:w/50,height:h/50,stroke:col,'stroke-width':.26,fill:col,'fill-opacity':.24})
+ }
+ for(const d of doors){
+ const [[a,b],[c,e],[f,g]]=[d.hinge,d.closedTip,d.openTip].map(([u,v])=>[x(u),y(v)])
+ const r=Math.hypot(c-a,e-b),flag=Number((c-a)*(g-b)>(e-b)*(f-a))
+ add('path',{d:'M '+a+' '+b+' L '+c+' '+e+' A '+r+' '+r+' 0 0 '+flag+' '+f+' '+g+' Z',fill:'#2867ba','fill-opacity':.19,stroke:'#175695','stroke-width':.19})
+ add('line',{x1:a,y1:b,x2:f,y2:g,stroke:'#133971','stroke-width':.55})
+ add('circle',{cx:a,cy:b,r:.56,fill:'#133971'})
+ }
+ const mark=(cx,cy,code,r,fill)=>{
+ if(!Number.isFinite(cx+cy+r)||r<=0)throw Error()
+ add('circle',{cx,cy,r,fill,stroke:'white','stroke-width':r*.14})
+ const text=doc.createElementNS(NS,'text')
+ for(const [k,v] of Object.entries({x:cx,y:cy+r*.39,'text-anchor':'middle','font-size':r*1.14,'font-weight':700,'font-family':'sans-serif',fill:'white'}))text.setAttribute(k,v)
+ text.textContent=code;s.append(text)
+ }
+ if(full===true){
+ const pins=[]
+ for(const [index,id] of order.entries()){
+ const door=doors.find(d=>d.door===id)
+ const a=x(door.hinge[0]),b=y(door.hinge[1])
+ const cy=pins.some(([u,v])=>Math.hypot(a-u,b-v)<25)?b+28:b
+ if(cy!==b)add('line',{x1:a,y1:b,x2:a,y2:cy,stroke:'#203e37','stroke-width':1.6})
+ pins.push([a,cy]);mark(a,cy,String(index+1),11,'#203e37')
+ }
+ }else{
+ const [left,top,size,height]=s.getAttribute('viewBox').split(' ').map(Number)
+ const hits=full.comparisons.filter(hit)
+ const points=[]
+ for(const q of hits){
+ const [a,b,w,h]=t.occupancy.find(o=>o.id===q.id).plan
+ const L=Math.max(left,x(a)),R=Math.min(left+size,x(a+w)),T=Math.max(top,y(b+h)),B=Math.min(top+height,y(b))
+ if(R<=L||B<=T)throw Error()
+ const r=size*.042,clamp=(v,min,max)=>Math.max(min,Math.min(max,v))
+ const cx=clamp(L+(R-L)*(q.id==="principal"?.30:.5),left+r*1.2,left+size-r*1.2),cy=clamp((T+B)/2,top+r*1.2,top+height-r*1.2)
+ if(points.some(([u,v])=>Math.hypot(cx-u,cy-v)<2*r))throw Error()
+ points.push([cx,cy])
+ if(cx<L||cx>R||cy<T||cy>B)add('line',{x1:cx,y1:cy,x2:(L+R)/2,y2:(T+B)/2,stroke:'#432611','stroke-width':r*.2})
+ mark(cx,cy,bodyKey(q.id),r,q.open==='DISJOINT'?'#875000':'#a53212')
+ }
+ }
+ }else{
+ const l=x(m.west)-span*.55,r=y(m.y)-span/5.5
+ s.setAttribute('viewBox',[l,r,span,span/2.75].join(' '))
+ for(const [value,col] of [[m.west,'#126284'],[m.hi,'#bd4712']]){
+ const at=x(value)
+ add('line',{x1:at,x2:at,y1:col==='#126284'?y(m.y):r,y2:col==='#126284'?r+span:y(m.y),stroke:col,'stroke-width':span*.0055})
+ const tag=doc.createElementNS(NS,'text')
+ // At contact the two guides coincide. Draw each from its own side.
+ const upper=col==='#bd4712',sy=r+(upper?.060:.296)*span
+ const tx=l+.025*span
+ add('rect',{x:tx-span*.015,y:sy-span*.034,width:span*.355,height:span*.066,fill:'#fffef8','fill-opacity':.97})
+ add('line',{x1:tx+span*.345,x2:at,y1:sy,y2:sy,stroke:col,'stroke-width':span*.0025})
+ for(const [k,v] of Object.entries({x:tx,y:sy+span*.013,'font-size':span*.04,'font-family':'sans-serif',fill:col,'font-weight':600}))tag.setAttribute(k,v)
+ tag.textContent=(upper?'Edge  ':'Return  ')+value
+ s.append(tag)
+ }
+ }
+ const img=new Image();img.alt=full?'FIRST plan, principal door marked':'Opening edge '+m.hi+' mm, cap face '+m.west+' mm';img.style.cssText='display:block;width:100%;height:100%'
+ img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(s).replace('>',()=> '>'+inner))
+ return img
+}
+function cards(t){
+ const group=document.createElement('section'),names={'principal':'Principal bed','bed4':'Bed 4','rear-shower1000':'Shower','rear-WC':'WC','rear-basin':'Basin','bed4-head':'Bed 4 headboard','bed4-N':'North emitter'}
+ const label=(el,tag,text)=>{const node=document.createElement(tag);node.textContent=text;el.append(node)}
+ if(t.report.checks.some(d=>d.comparisons.some(hit)&&!order.includes(d.door)))throw Error()
+ for(const [index,id] of order.entries()){
+ const d=t.report.checks.find(a=>a.door===id)
+ const hits=d.comparisons.filter(q=>q.open!=='DISJOINT'||q.sweep!=='DISJOINT')
+
+ const a=document.createElement('article')
+ label(a,'b',[' Principal door',' Bed 4 door',' Ensuite 3 door'][index])
+ const num=document.createElement('i');num.textContent=index+1;num.className='num';a.firstChild.prepend(num)
+ if(!hits.length)label(a,'div','No intersection with located rectangles')
+ const im=picture(t,d);im.alt=d.door+' swing and archived footprints';im.style.height='auto';a.append(im)
+ for(const q of hits){
+ const type=q.open==='INTERIOR_OVERLAP'?'Open leaf · '+Number(q.openInteriorMM.toFixed(3))+' mm':q.open!=='DISJOINT'?'Leaf contact / tolerance':q.sweep==='INTERIOR_OVERLAP'?'Sweep only':'Sweep contact / tolerance'
+ label(a,'div',bodyKey(q.id)+' · '+names[q.id]+' — '+type)
+ a.lastChild.style.color=q.open!=='DISJOINT'?'#a93316':'#885000'
+ }
+ group.append(a)
+ }
+ return group
+}
+function joint(r){
+ const a=r.barrier,g=a.geometry,[L,U]=g.rough,[h,y]=g.hinge,cut=a.proof==='STATIONARY_NOMINAL_BARRIER'
+ const [ax,ay]=g.frozen,half=g.radius,side=2*half
+ if(!Number.isFinite(half)||half!==325)throw Error()
+ const root=document.createElement('div'),X=x=>(x-2050)/10,Y=y=>(12100-y)/10
+ const box=([x,y,w,d],fill)=>'<rect x="'+X(x)+'" y="'+Y(y+d)+'" width="'+w/10+'" height="'+d/10+'" fill="'+fill+'"/>'
+ const rows=r.arrivals.map(o=>'<div class="line"><span>'+({'bed4-N':'Bed 4 · north','rear-W':'Rear · west','principal-N':'Principal · north'}[o.id])+'</span><b class="'+(o.gap<0?'alert':'')+'">'+format(o.gap)+'</b></div>').join('')
+ const hits=r.mat.mat.fullDutyBoundaries.slice(0,4).filter(c=>c.solid).length
+ const delta=r.supportProjection.map(q=>q.overlapDeltaMM2)
+ root.innerHTML=`<article><p id="quick" style="border-bottom:1px solid #ccc;padding-bottom:9px;margin:0 0 10px"></p><h2>Bed 4 · reaching the heater</h2>
+ <p class="alert">${cut?'The open door and bed block the route.':'No definite barrier found. Access remains on hold.'}</p>
+ <svg viewBox="0 0 410 301" role="img" aria-label="Bed 4. Blue ${side} × ${side} mm arrival square. ${cut?'The bed and fully open navy door stop its centre crossing the red dashed line to reach the heater.':'Access remains unverified.'}">
+ <rect x="0" y="10" width="${(g.main[0]+g.main[2]-2050)/10}" height="${g.main[3]/10}" fill="#f6f5ed" stroke="#aaa"/>
+ ${box(g.bed,'#efd4b9')}${box(g.targets[0].rect,'#285c4d')}
+ <path d="M0 ${Y(y)}H${X(L)} M${X(U)} ${Y(y)}H395" stroke="#354439" stroke-width="12"/>
+ <path d="M${X(L)} ${Y(y)} A${(U-L)/10} ${(U-L)/10} 0 0 1 ${X(h)} ${Y(g.open[1])} L${X(h)} ${Y(y)} Z" fill="#abc8df" fill-opacity=".6"/>
+ <rect id="arrival-square" x="${X(ax-half)}" y="${Y(ay+half)}" width="${side/10}" height="${side/10}" fill="#bbdfff" fill-opacity=".86"/>
+ <rect x="${X(ax-half)+1.5}" y="${Y(ay+half)+1.5}" width="${side/10-3}" height="${side/10-3}" stroke="#1863a2" stroke-width="3" fill="none"/>
+ <circle cx="${X(ax)}" cy="${Y(ay)}" r="3.5" fill="#1863a2"/>
+ <path id="leaf" d="M${X(h)} ${Y(y)}V${Y(g.open[1])}" stroke="#193b60" stroke-width="7"/>
+ ${cut?`<path d="M${X(a.cutX)} ${Y(a.rawY[0])}V${Y(a.rawY[1])}" stroke="#b23016" stroke-width="3.5" stroke-dasharray="8 4"/>`:''}
+ <g font-family="system-ui" font-size="18" font-weight="600" fill="#263c34">
+ <text x="90" y="128">Bed</text><text x="300" y="101">Heater</text>
+ </g></svg>
+ <div class="symbols"><span>Arrival</span><span>Open door</span></div>
+ <p>The blue square needs ${side} mm of clear space each way. ${cut?'Its centre can’t cross the dashed line with the door fully open.':'Access remains on hold.'}</p></article>
+ <article><h2>Do the openings line up?</h2><p>A negative margin means the arrival square extends past the opening. Bed 4 and Rear share the same doorway.</p>${rows}
+ <p class="alert">${r.arrivals.filter(d=>d.gap<0).length} of 3 arrivals out of line</p>
+ <p><b>Delivery route</b> · ${hits} of 4 crossings hit solid wall. Bed 4 margin ${format(r.bed4.crossing.gap)}, Principal ${format(r.principal.crossing.gap)}. The separate ensuite check remains blocked.</p>
+ <p><b>Support review on hold</b> · Projected area change at the west and east supports, ${delta.join(' and ')} mm². They sit below the floor. This does not establish a physical clash or safe bearing.</p>
+ <p>Fixed furniture and fully open doors only. No fitted access or route approval.</p></article>`
+ return [...root.children]
+}
+function withdraw(msg){
+ window.sample=null;window.visibleProof=null
+ main.className='unavailable';for(const id of ['joint','bed','count','holdcount','planTitle','warnings','holds','plan','ref','now','edited','gap','calc','timing'])$(id).replaceChildren()
+ $('result').textContent=msg;delete $('result').parentNode.dataset.kind
+}
+async function get([w,c,b],n){
+ const ticket=crypto.randomUUID().replaceAll('-','')
+ const res=await fetch('/plan?w='+w+'&c='+c+'&b='+b+'&v='+n+'&t='+ticket,{cache:'no-store'})
+ if(!res.ok)throw Error()
+ const {body,digest}=await res.json()
+ const hex=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(body))),b=>b.toString(16).padStart(2,'0')).join('')
+ if(hex!==digest)throw Error()
+ const data=JSON.parse(body),r=data.report
+ if(r.ticket!==ticket||r.version!==n||r.status!=='HOLD'||r.sceneDigest!==data.meta.scene||r.snapshotDigest!==data.meta.snapshot||r.unlocated.length!==5||r.checks.length!==7||r.checks.some(d=>d.comparisons.length!==28))throw Error()
+ if(data.meta.bedX!==b||r.barrier.status!=='HOLD'||['rawDigest','snapshotDigest','matDigest','sceneDigest','sourceReceiptSHA','wallsDigest','occupancyDigest'].some(k=>r[k]!==r.barrier[k]))throw Error()
+ if(data.meta.widthMm!==w||data.meta.centreMm!==c||data.meta.gap!==data.meta.west-data.meta.hi)throw Error()
+ return data
+}
+let stream,invalid=false
+function watch(){
+ stream=new EventSource('/watch')
+ const active=stream
+ const fail=()=>{if(stream!==active)return;invalid=true;active.close();++epoch;clearTimeout(delay);withdraw('Drawing withheld · source unavailable. Reload after verification.')}
+ stream.onerror=fail
+ stream.onmessage=e=>{if(e.data!=='pinned')fail()}
+}
+watch()
+function schedule(target=null){
+ if(invalid)return
+ const start=performance.now(),n=++epoch,values=inputs();clearTimeout(delay);dirty=true;withdraw('Drawing withheld · updating…');controls()
+ // Retain only the three numeric controls on this session history entry.
+ // No response, evidence, markup or undo stack survives a document replacement.
+ try{window.history.replaceState({joint:values},'')}catch{withdraw('Drawing withheld · history unavailable.');return}
+ if(![975,1050].includes(values[0])||values.some(x=>!Number.isSafeInteger(x)||x<=0)||values[1]<8537||values[1]>8636||values[2]<3350||values[2]>4150){withdraw('Opening centres in mm · Principal 8537–8636 · Bed 4 3350–4150.');return}
+ delay=setTimeout(async()=>{
+ try{
+ const sent=performance.now(),initial=base||await get([975,8610,3750],n)
+ if(n!==epoch)return
+ if(String(inputs())!==String(values))return schedule()
+ const t=values[0]===975&&values[1]===8610&&values[2]===3750&&!base?initial:await get(values,n)
+ if(n!==epoch)return
+ if(String(inputs())!==String(values))return schedule()
+ const received=performance.now(),m=t.meta,span=Math.max(14,Math.abs(m.gap)/7)
+ const images=[picture(t,true),picture(initial,false,span),picture(t,false,span)]
+ const group=cards(t),panels=joint(t.report)
+ const principal=t.report.checks.find(d=>d.door===order[0]).comparisons.find(q=>q.id==='principal')
+ if(!principal||t.report.unlocated.length!==5||t.report.checks.length!==7||t.report.checks.some(d=>d.comparisons.length!==28)||!Number.isFinite(principal.openInteriorMM))throw Error()
+ const staged=performance.now();await Promise.all([...images,...group.querySelectorAll("img")].map(im=>im.decode()))
+ if(n!==epoch)return
+ if(String(inputs())!==String(values))return schedule()
+ $('joint').replaceChildren(...panels);$('warnings').replaceChildren(group)
+ $('count').textContent='7 doors × 28 archived rectangles · 196 checks'
+ $('holdcount').textContent=t.report.unlocated.length+' unlocated items on hold'
+ $('holds').textContent=t.report.unlocated.join(' · ')
+ $('planTitle').textContent=(m.widthMm===975&&m.centreMm===8610&&m.bedX===3750?'Original':'Edited')+' plan · archived furniture'
+ const decoded=performance.now();base=initial
+ if(target!==null)i=target
+ else if(String(values)!==String(history[i])){history.splice(i+1);history.push(values);i++}
+ dirty=false
+ ;['plan','ref','now'].forEach((k,j)=>$(k).replaceChildren(images[j]))
+ $('edited').textContent='Current · '+m.widthMm+' mm';$('gap').textContent=format(m.gap)
+ $('result').parentNode.dataset.kind=m.state;$('result').textContent='East return · '+(m.gap===0?'Contact (0 mm)':Math.abs(m.gap)+' mm '+(m.gap>0?'gap':'overlap'))
+ const q=principal
+ $('bed').textContent=q.open==='INTERIOR_OVERLAP'?'Open door overlaps bed by '+Number(q.openInteriorMM.toFixed(3))+' mm':q.open!=='DISJOINT'?'Open door at bed contact tolerance':q.sweep==='INTERIOR_OVERLAP'?'Door sweep overlaps bed':q.sweep!=='DISJOINT'?'Sweep at bed contact tolerance':'No bed intersection in this local check'
+ $('quick').textContent='Principal · '+$('result').textContent.split(' · ')[1]+' at east return. '+$('bed').textContent+'.';$('calc').textContent='Return '+m.west+' − edge '+m.hi+' = '+format(m.gap)
+ $('timing').textContent='Compiler '+t.compileMs.toFixed(1)+' ms'
+ window.visibleProof={ticket:t.report.ticket,n,w:m.widthMm,c:m.centreMm,b:m.bedX,raw:t.report.rawDigest,scene:m.scene,first:m.first,mat:t.report.matDigest,ground:m.ground}
+ main.className='';controls()
+ const commit=performance.now()
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+ if(epoch===n)window.sample={ticket:t.report.ticket,b:m.bedX,scene:m.scene,raw:t.report.rawDigest,mat:t.report.matDigest,start,n,w:m.widthMm,c:m.centreMm,debounce:sent-start,fetch:received-sent,...t.stages,compiler:t.compileMs,dom:staged-received,decode:decoded-staged,commit:commit-decoded,frames:performance.now()-commit,total:performance.now()-start,first:m.first,ground:m.ground}
+ }))
+ }catch{if(n===epoch)withdraw('Drawing withheld · check dimensions or connection.')}
+ },target===null?20:0)
+}
+function set([w,c,b],target){width=w;$('b').value=b;$('c').value=c;schedule(target)}
+for(const w of [975,1050]){const b=document.createElement('button');b.textContent=w;b.onclick=()=>{width=w;schedule()};$('presets').append(b)}
+$('undo').onclick=()=>{const j=dirty?i:i-1;if(j>=0)set(history[j],j)}
+$('redo').onclick=()=>{if(!dirty&&history[i+1])set(history[i+1],i+1)}
+$('reset').onclick=()=>set([975,8610,3750])
+for(const k of ['b','c'])$(k).oninput=()=>schedule()
+addEventListener('pagehide',()=>{stream?.close();stream=null;epoch++;clearTimeout(delay);withdraw('Drawing withheld')})
+addEventListener('pageshow',e=>{if(e.persisted&&!invalid){watch();schedule()}})
+const back=performance.getEntriesByType('navigation')[0]?.type==='back_forward'
+const resumed=back?window.history.state?.joint:null
+if(back&&(!Array.isArray(resumed)||resumed.length!==3||!resumed.every(Number.isSafeInteger))){
+ invalid=true;withdraw('Draft unavailable · reload to start from the original.')
+}else set(resumed??[975,8610,3750])
+</script></html>

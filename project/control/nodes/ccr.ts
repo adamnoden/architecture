@@ -45,7 +45,7 @@ export const ccrNodes = defineNodes([
     id: 'ADE-FIRST-TWO-DOOR-DIAGNOSTIC', owners: ['ADE', 'CCR'],
     title: 'Review reversible Principal and Bed 4 door edits in a private FIRST plan',
     dependencies: ['ADE-MIXED-PLAN-VIEWER', 'CCR-EDIT-CONTRACT'],
-    lifecycle: 'planned',
+    lifecycle: 'complete',
     agentDispatch: { mode: 'manual', reason: 'Owner-directed private loopback diagnostic after registration and a fresh normal lease. Use pinned archived +3675 sources and read-only inputs. Limit the in-memory draft to Principal width and centre and Bed 4 centre. Test exact bounds, missing or stale inputs, same-draft geometry, undo and browser lifecycle. Preserve GROUND, shared compiler and schema, all holds and checks. No publication, deployment or physical admission.' },
     closeoutEvidence: ['project/ade/private-first-two-door-diagnostic-result.md']
   },
