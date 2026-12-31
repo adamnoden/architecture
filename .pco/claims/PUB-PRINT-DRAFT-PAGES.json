@@ -1,43 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "PUB-PRINT-DRAFT-PAGES",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "51befa1f-74c4-4dde-bbfd-b1ae6f9cf242",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "2b52bb3f-137f-4d87-a5a3-b6a6c5c6ffa6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-26T18:02:17.000Z",
-  "heartbeatAt": "2026-12-26T21:28:44.000Z",
-  "expiresAt": "2026-12-26T21:28:44.000Z",
-  "branch": "work/pub-print-draft-pages-g3-20261226",
-  "note": "Directed revision of verified Print draft only from a5e4d52b. No press or physical admission.",
+  "claimedAt": "2026-12-31T01:27:49.000Z",
+  "heartbeatAt": "2026-12-31T01:27:49.000Z",
+  "expiresAt": "2026-12-31T05:27:49.000Z",
+  "checkpoint": {
+    "evidence": "G3 released, main 52a2ffc9, SAFE no owner. Exact Study annotation transfer 4700db84 verified, two file patch applies.",
+    "next": "Render fresh B5 study spread, independent page review, ordinary checks and live draft verification."
+  },
+  "branch": "work/pub-print-study-callout-g4",
   "predecessor": {
-    "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
-    "generation": 2,
-    "branch": "work/pub-print-draft-pages-g2-20261226",
-    "pr": 1892,
+    "leaseId": "51befa1f-74c4-4dde-bbfd-b1ae6f9cf242",
+    "generation": 3,
+    "branch": "work/pub-print-draft-pages-g3-20261226",
+    "pr": 1894,
     "checkpoint": {
-      "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
-      "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
+      "evidence": "PR #1894 at 938a21fb8. 38 B5 pages, 13 plates, complete dry assembly and 19 focused, 48 adapter and 2 corridor controls passed.",
+      "next": "Review and ten exact checks passed. Run fresh canonical preflight and expected-head merge, verify actual deployment, then release."
     }
   },
   "recoverySource": {
-    "leaseId": "0aab801d-c007-4d18-8c76-269bd12902a3",
-    "generation": 2,
-    "branch": "work/pub-print-draft-pages-g2-20261226",
-    "pr": 1892,
+    "leaseId": "51befa1f-74c4-4dde-bbfd-b1ae6f9cf242",
+    "generation": 3,
+    "branch": "work/pub-print-draft-pages-g3-20261226",
+    "pr": 1894,
     "checkpoint": {
-      "evidence": "PR #1892 at 23e56d267. 37 B5 pages, 13 plates, complete dry assembly and 17 controls passed.",
-      "next": "Verify independent review and protected checks, fresh canonical preflight and expected-head merge, verify actual deployment."
+      "evidence": "PR #1894 at 938a21fb8. 38 B5 pages, 13 plates, complete dry assembly and 19 focused, 48 adapter and 2 corridor controls passed.",
+      "next": "Review and ten exact checks passed. Run fresh canonical preflight and expected-head merge, verify actual deployment, then release."
     }
-  },
-  "pr": 1894,
-  "checkpoint": {
-    "evidence": "PR #1894 at 938a21fb8. 38 B5 pages, 13 plates, complete dry assembly and 19 focused, 48 adapter and 2 corridor controls passed.",
-    "next": "Review and ten exact checks passed. Run fresh canonical preflight and expected-head merge, verify actual deployment, then release."
-  },
-  "releasedAt": "2026-12-26T21:28:44.000Z",
-  "releaseReason": "handoff"
+  }
 }
