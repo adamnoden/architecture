@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-HAD-FRONT-SEARCH",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "53d405f3-f1c6-4ab4-93d3-1d29df290d18",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T19:19:54.000Z",
-  "heartbeatAt": "2026-12-31T20:17:10.000Z",
-  "expiresAt": "2026-12-31T21:02:10.000Z",
+  "heartbeatAt": "2026-12-31T20:37:01.000Z",
+  "expiresAt": "2026-12-31T20:37:01.000Z",
   "branch": "work/pco-native-had-front-search-g3",
   "note": "Owner-directed G3 #1955. Integrate independently reviewed bd27a2b9 subject to closeout review, protected validation and final preflight.",
   "predecessor": {
@@ -35,5 +35,7 @@
   "checkpoint": {
     "evidence": "PR #1957, cf7e212f8222d83ec730f06bd235bda807582dab, tree 27b5976362391bcf34ff546084832f8040b945c8. Validate 53024811991 attempt 1. All four companion workflows green on attempt 1, 28 successful checks. Health 164186873038 remains in progress.",
     "next": "Check all exact outcomes and review, then immediate canonical preflight and expected head merge if eligible."
-  }
+  },
+  "releasedAt": "2026-12-31T20:37:01.000Z",
+  "releaseReason": "completed"
 }
