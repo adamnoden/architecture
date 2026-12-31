@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T17:53:39.000Z",
-  "heartbeatAt": "2026-12-31T18:02:50.000Z",
-  "expiresAt": "2026-12-31T22:02:50.000Z",
+  "heartbeatAt": "2026-12-31T18:09:58.000Z",
+  "expiresAt": "2026-12-31T22:09:58.000Z",
   "checkpoint": {
-    "evidence": "Private local 400109a3 source and 2eeb91df authored cases. Actual 29-input audit, eight live proposals, 805 JSON preflight, 20 routes, seven files, local service test 110.950 to 24.816 seconds. No hosted claim.",
-    "next": "Check Study and dependent replays within capacity. External review of exact private handoff before any submission."
+    "evidence": "Private 2f996735 both IAS producers rechecked, six fresh serial CLI roles exit 0. Nine RWT and six HAD outputs byte-exact, actual support transfer held. Capacity checked for next serial input.",
+    "next": "Run isolated pinned Study and working-house finite comparisons sequentially. No mirror, print or submission here. Retain exact local input until handoff."
   },
   "branch": "work/pco-native-had-front-search-g2",
   "note": "Owner-directed ordinary G2 #1955. Bounded local qualification with private split verification handoff, no publication.",
