@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T11:51:08.021Z",
-  "heartbeatAt": "2026-12-31T11:51:08.021Z",
-  "expiresAt": "2026-12-31T15:51:08.021Z",
+  "heartbeatAt": "2026-12-31T11:55:31.000Z",
+  "expiresAt": "2026-12-31T15:55:31.000Z",
   "checkpoint": {
-    "evidence": "Decision #1952, reviewed tree 99c3b550, both dependencies complete, absent path and history.",
-    "next": "Register the one planned manual diagnostic, validate, merge only on exact preflight and release handoff."
+    "evidence": "Issue #1952, PR #1953 reviewed registry tree 99c3b5502efc18ddb0112d2d9cb415a9df55a4f2, all 201 project-control tests passed. First run 52960005015.",
+    "next": "Require all eight exact-head successes and immediate canonical preflight. On merge verify main and release as handoff. No implementation."
   },
   "branch": "work/ade-first-two-door-diagnostic-g1",
-  "note": "#1952 registry only on eb57de04. Temporary fail-closed dispatch acknowledged."
+  "note": "#1952 registry only on eb57de04. Temporary fail-closed dispatch acknowledged.",
+  "pr": 1953
 }
