@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T17:53:39.000Z",
-  "heartbeatAt": "2026-12-31T17:53:39.000Z",
-  "expiresAt": "2026-12-31T21:53:39.000Z",
+  "heartbeatAt": "2026-12-31T18:02:50.000Z",
+  "expiresAt": "2026-12-31T22:02:50.000Z",
   "checkpoint": {
-    "evidence": "Verified #1956 dd777ee8, SAFE, clean 5564 tracked blobs and pinned loader, independently reviewed adapter 4e8c32ea.",
-    "next": "Measure actual entry point, audit intermediate source and eight proposals before any wrapper writes."
+    "evidence": "Private local 400109a3 source and 2eeb91df authored cases. Actual 29-input audit, eight live proposals, 805 JSON preflight, 20 routes, seven files, local service test 110.950 to 24.816 seconds. No hosted claim.",
+    "next": "Check Study and dependent replays within capacity. External review of exact private handoff before any submission."
   },
   "branch": "work/pco-native-had-front-search-g2",
   "note": "Owner-directed ordinary G2 #1955. Bounded local qualification with private split verification handoff, no publication.",
