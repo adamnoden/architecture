@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "ADE-FIRST-TWO-DOOR-DIAGNOSTIC",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "bf89f36b-d2d5-4697-8457-59a119678f20",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-31T11:51:08.021Z",
+  "heartbeatAt": "2026-12-31T11:51:08.021Z",
+  "expiresAt": "2026-12-31T15:51:08.021Z",
+  "checkpoint": {
+    "evidence": "Decision #1952, reviewed tree 99c3b550, both dependencies complete, absent path and history.",
+    "next": "Register the one planned manual diagnostic, validate, merge only on exact preflight and release handoff."
+  },
+  "branch": "work/ade-first-two-door-diagnostic-g1",
+  "note": "#1952 registry only on eb57de04. Temporary fail-closed dispatch acknowledged."
+}
