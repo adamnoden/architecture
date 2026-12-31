@@ -1,23 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-HAD-FRONT-SEARCH",
-  "generation": 1,
-  "state": "released",
-  "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
+  "generation": 2,
+  "state": "claimed",
+  "leaseId": "9b5e2c8b-d2d2-4563-bff3-e91ee136beec",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-31T16:16:26.562Z",
-  "heartbeatAt": "2026-12-31T17:37:30.000Z",
-  "expiresAt": "2026-12-31T17:37:30.000Z",
+  "claimedAt": "2026-12-31T17:53:39.000Z",
+  "heartbeatAt": "2026-12-31T17:53:39.000Z",
+  "expiresAt": "2026-12-31T21:53:39.000Z",
   "checkpoint": {
-    "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
-    "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
+    "evidence": "Verified #1956 dd777ee8, SAFE, clean 5564 tracked blobs and pinned loader, independently reviewed adapter 4e8c32ea.",
+    "next": "Measure actual entry point, audit intermediate source and eight proposals before any wrapper writes."
   },
-  "branch": "work/pco-native-had-front-search-g1",
-  "note": "#1955 registration only on 69c11997. Temporary fail-closed dispatch acknowledged.",
-  "pr": 1956,
-  "releasedAt": "2026-12-31T17:37:30.000Z",
-  "releaseReason": "handoff"
+  "branch": "work/pco-native-had-front-search-g2",
+  "note": "Owner-directed ordinary G2 #1955. Bounded local qualification with private split verification handoff, no publication.",
+  "predecessor": {
+    "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
+    "generation": 1,
+    "branch": "work/pco-native-had-front-search-g1",
+    "pr": 1956,
+    "checkpoint": {
+      "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
+      "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
+    }
+  },
+  "recoverySource": {
+    "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
+    "generation": 1,
+    "branch": "work/pco-native-had-front-search-g1",
+    "pr": 1956,
+    "checkpoint": {
+      "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
+      "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
+    }
+  }
 }
