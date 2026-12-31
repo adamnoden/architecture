@@ -1,42 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "PCO-NATIVE-HAD-FRONT-SEARCH",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "9b5e2c8b-d2d2-4563-bff3-e91ee136beec",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "53d405f3-f1c6-4ab4-93d3-1d29df290d18",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-31T17:53:39.000Z",
-  "heartbeatAt": "2026-12-31T19:00:11.000Z",
-  "expiresAt": "2026-12-31T19:00:11.000Z",
-  "checkpoint": {
-    "evidence": "Private exact candidate bd27a2b97f9298ce31e7a6ea9530fdc56aaea1dc tree 06db5417. Source audit clean, all 805 JSON scanned, 8 saved documents admitted by source guard, 69 focused tests plus historical stair passed. Verified Git bundle and reconstructed patch.",
-    "next": "Finish serial targeted files and transfer the exact private bundle for separate testing. Mirror and Print require the larger executor. No PR or CI."
-  },
-  "branch": "work/pco-native-had-front-search-g2",
-  "note": "Owner-directed ordinary G2 #1955. Bounded local qualification with private split verification handoff, no publication.",
+  "claimedAt": "2026-12-31T19:19:54.000Z",
+  "heartbeatAt": "2026-12-31T19:19:54.000Z",
+  "expiresAt": "2026-12-31T20:04:54.000Z",
+  "branch": "work/pco-native-had-front-search-g3",
+  "note": "Owner-directed G3 #1955. Integrate independently reviewed bd27a2b9 subject to closeout review, protected validation and final preflight.",
   "predecessor": {
-    "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
-    "generation": 1,
-    "branch": "work/pco-native-had-front-search-g1",
-    "pr": 1956,
+    "leaseId": "9b5e2c8b-d2d2-4563-bff3-e91ee136beec",
+    "generation": 2,
+    "branch": "work/pco-native-had-front-search-g2",
     "checkpoint": {
-      "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
-      "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
+      "evidence": "Private exact candidate bd27a2b97f9298ce31e7a6ea9530fdc56aaea1dc tree 06db5417. Source audit clean, all 805 JSON scanned, 8 saved documents admitted by source guard, 69 focused tests plus historical stair passed. Verified Git bundle and reconstructed patch.",
+      "next": "Finish serial targeted files and transfer the exact private bundle for separate testing. Mirror and Print require the larger executor. No PR or CI."
     }
   },
   "recoverySource": {
-    "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
-    "generation": 1,
-    "branch": "work/pco-native-had-front-search-g1",
-    "pr": 1956,
+    "leaseId": "9b5e2c8b-d2d2-4563-bff3-e91ee136beec",
+    "generation": 2,
+    "branch": "work/pco-native-had-front-search-g2",
     "checkpoint": {
-      "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
-      "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
+      "evidence": "Private exact candidate bd27a2b97f9298ce31e7a6ea9530fdc56aaea1dc tree 06db5417. Source audit clean, all 805 JSON scanned, 8 saved documents admitted by source guard, 69 focused tests plus historical stair passed. Verified Git bundle and reconstructed patch.",
+      "next": "Finish serial targeted files and transfer the exact private bundle for separate testing. Mirror and Print require the larger executor. No PR or CI."
     }
-  },
-  "releasedAt": "2026-12-31T19:00:11.000Z",
-  "releaseReason": "handoff"
+  }
 }
