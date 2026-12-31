@@ -61,7 +61,8 @@ export function composeStudyBayPlates(repo:string, read:(path:string)=>Buffer = 
     return tag.replace(/fill="[^"]*"/,`fill="${fill}"`).replace(/stroke="(?!none)[^"]*"/,'stroke="#49483f"').replace(/stroke-width="0\.(35|4|5|55|6|65)"/,'stroke-width="1"')
   })
   const provenance={parents:pins,trialDigest:trial.source.digest,camera,trialFaceXZMm:trial.selected.trialFaceXZMm,claims:{installed:false,handling:false,appearanceSelected:false},scope:'Trial location projected into fixed occupied room; not an adopted finish or carrying route'}
-  const context=frame('One lower bay in the occupied Study',`${defs}<g transform="scale(.138)">${content}<polygon points="${outline.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#7f3e26" stroke-width="5"/><path d="M${outline[0]![0]},${outline[0]![1]} L${outline[0]![0]+110},${outline[0]![1]+40}" fill="none" stroke="#7f3e26" stroke-width="2"/></g><text x="${r((outline[0]![0]+115)*.138)}" y="${r((outline[0]![1]+47)*.138)}">Trial location</text>`,provenance)
+  const ax=r((outline[2]![0]+outline[3]![0])*.069), ay=r((outline[2]![1]+outline[3]![1])*.069)
+  const context=frame('One lower bay in the occupied Study',`${defs}<g transform="scale(.138)">${content}<polygon points="${outline.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#7f3e26" stroke-width="5"/></g><path d="M${ax},${ay} L22.5,81.5" fill="none" stroke="#7f3e26" stroke-width=".276"/><text x="22.5" y="78" text-anchor="middle">Trial location</text>`,provenance)
   const scale=.12,left=16,top=17,w=trial.selected.sizeMm[0]! * scale,h=trial.selected.sizeMm[1]! * scale
   const point=(a:number[])=>[left+(a[0]!-x0)*scale,top+(z1-a[1]!)*scale]
   let elevation=`<text x="16" y="8">Proposed lower face</text><rect x="${left}" y="${top}" width="${r(w)}" height="${r(h)}" class="oak"/>`
