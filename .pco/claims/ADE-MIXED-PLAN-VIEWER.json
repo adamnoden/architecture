@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-MIXED-PLAN-VIEWER",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "fb3eda90-121e-4791-887c-108616fd57d6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T06:11:50.000Z",
-  "heartbeatAt": "2026-12-31T06:11:50.000Z",
-  "expiresAt": "2026-12-31T10:11:50.000Z",
+  "heartbeatAt": "2026-12-31T07:12:48.000Z",
+  "expiresAt": "2026-12-31T07:12:48.000Z",
   "checkpoint": {
     "evidence": "#1948 registration merged and released, reviewed archive 0ebfb023 at fe1594d1, only projections and registry changed.",
     "next": "Integrate only private mixed plan V3, verify exact outputs and submit for ordinary review."
@@ -33,5 +33,7 @@
       "evidence": "Decision #1948 recorded before CAS. Prerequisite complete, no history or occupancy.",
       "next": "Register one planned manual node and release handoff after normal validation."
     }
-  }
+  },
+  "releasedAt": "2026-12-31T07:12:48.000Z",
+  "releaseReason": "completed"
 }
