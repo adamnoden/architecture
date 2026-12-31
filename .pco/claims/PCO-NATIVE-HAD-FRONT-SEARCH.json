@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PCO-NATIVE-HAD-FRONT-SEARCH",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9b5e2c8b-d2d2-4563-bff3-e91ee136beec",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T17:53:39.000Z",
-  "heartbeatAt": "2026-12-31T18:51:06.000Z",
-  "expiresAt": "2026-12-31T22:51:06.000Z",
+  "heartbeatAt": "2026-12-31T19:00:11.000Z",
+  "expiresAt": "2026-12-31T19:00:11.000Z",
   "checkpoint": {
     "evidence": "Private exact candidate bd27a2b97f9298ce31e7a6ea9530fdc56aaea1dc tree 06db5417. Source audit clean, all 805 JSON scanned, 8 saved documents admitted by source guard, 69 focused tests plus historical stair passed. Verified Git bundle and reconstructed patch.",
     "next": "Finish serial targeted files and transfer the exact private bundle for separate testing. Mirror and Print require the larger executor. No PR or CI."
@@ -36,5 +36,7 @@
       "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. All eight exact checks succeeded first attempt including publication preflight 164135798113. Exact four-file review and signed merge preview confirmed.",
       "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
     }
-  }
+  },
+  "releasedAt": "2026-12-31T19:00:11.000Z",
+  "releaseReason": "handoff"
 }
