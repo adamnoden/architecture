@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T14:01:34.000Z",
-  "heartbeatAt": "2026-12-31T14:16:26.000Z",
-  "expiresAt": "2026-12-31T18:16:26.000Z",
+  "heartbeatAt": "2026-12-31T14:27:58.000Z",
+  "expiresAt": "2026-12-31T18:27:58.000Z",
   "checkpoint": {
-    "evidence": "PR #1954 exact 53816bfa1105128e022936e2c94aca1d8824344c, signed preview dabdf6efb66f45e6013bbb5bb866287ec5a24d5d, independent review tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1, constrained local 201/201. Run 52978520202 attempt 1. Source preflight and publication passed; health, native, ground and finite active.",
+    "evidence": "PR #1954 exact 53816bfa1105128e022936e2c94aca1d8824344c, signed preview dabdf6efb66f45e6013bbb5bb866287ec5a24d5d, independent review tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1, constrained local 201/201. Run 52978520202 attempt 1. Five passed including native, ground and finite. Full health active.",
     "next": "Require eight successes, unchanged main, review and immediate exact-head canonical preflight before merge. No rerun or deployment."
   },
   "branch": "work/ade-first-two-door-diagnostic-g4",
