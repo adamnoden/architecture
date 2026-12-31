@@ -9,12 +9,13 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T16:16:26.562Z",
-  "heartbeatAt": "2026-12-31T16:16:26.562Z",
-  "expiresAt": "2026-12-31T20:16:26.562Z",
+  "heartbeatAt": "2026-12-31T16:21:53.000Z",
+  "expiresAt": "2026-12-31T20:21:53.000Z",
   "checkpoint": {
-    "evidence": "Decision #1955, reviewed tree e6378015, three dependencies complete, absent path and history.",
-    "next": "Register one planned manual qualification, validate, merge only on exact preflight and release handoff."
+    "evidence": "Issue #1955, PR #1956, exact f358f188 tree e6378015, 201/201 local. Ordinary run 52998609402 attempt 1.",
+    "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
   },
   "branch": "work/pco-native-had-front-search-g1",
-  "note": "#1955 registration only on 69c11997. Temporary fail-closed dispatch acknowledged."
+  "note": "#1955 registration only on 69c11997. Temporary fail-closed dispatch acknowledged.",
+  "pr": 1956
 }
