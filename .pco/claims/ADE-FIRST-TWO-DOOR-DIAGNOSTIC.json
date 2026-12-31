@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T14:01:34.000Z",
-  "heartbeatAt": "2026-12-31T14:01:34.000Z",
-  "expiresAt": "2026-12-31T18:01:34.000Z",
+  "heartbeatAt": "2026-12-31T14:06:42.000Z",
+  "expiresAt": "2026-12-31T18:06:42.000Z",
   "checkpoint": {
-    "evidence": "Issue #1952, #1953 registered. G3 released. Independent review accepted exact 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1 for ordinary validation. Private review bfba0edb, separate scheduling diagnostic 389cd1f3.",
-    "next": "One unchanged project-control suite supervised on CPUs 2 and 3. Require 201/201 before PR and all protected checks plus immediate canonical preflight before merge."
+    "evidence": "PR #1954 exact 53816bfa1105128e022936e2c94aca1d8824344c, signed preview dabdf6efb66f45e6013bbb5bb866287ec5a24d5d, independent review tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1, constrained local 201/201. Run 52978520202 attempt 1. Submitted once after matching signed merge tree and ordered parents.",
+    "next": "Require eight successes, unchanged main, review and immediate exact-head canonical preflight before merge. No rerun or deployment."
   },
   "branch": "work/ade-first-two-door-diagnostic-g4",
   "predecessor": {
@@ -33,5 +33,6 @@
       "evidence": "Issue #1952. Private reviewed commit 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1. Isolated npm run test:project-control 200/201, exit 1, 158.708s. HAD passed. dev-feedback.test.ts:112 missing timeout.json before cleanup assertions. Log SHA256 263857dfe7b9cf408f1cf86b2a9e27cc8988b93cab3d5b135b594684def8582d. No PR.",
       "next": "Hold. Independently diagnose fixture child startup vs deadline and reaping before fresh authority. No repeat, no changed source or protected run."
     }
-  }
+  },
+  "pr": 1954
 }
