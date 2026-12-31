@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-FIRST-TWO-DOOR-DIAGNOSTIC",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "a4aac050-46b0-4d4b-a0af-d3da568bb86c",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T13:27:35.000Z",
-  "heartbeatAt": "2026-12-31T13:27:35.000Z",
-  "expiresAt": "2026-12-31T17:27:35.000Z",
+  "heartbeatAt": "2026-12-31T13:47:22.000Z",
+  "expiresAt": "2026-12-31T13:47:22.000Z",
   "checkpoint": {
     "evidence": "Explicit FIRST diagnostic direction on #1952 after registry-only #1953 and G1 release. Verified prototype f670b46d and pinned eb57de04.",
     "next": "Implement private loopback service only, validate strict source, lifecycle, output and assembly boundaries, submit exact candidate for independent review before any PR."
@@ -35,5 +35,7 @@
       "evidence": "Issue #1952, PR #1953 reviewed registry tree 99c3b5502efc18ddb0112d2d9cb415a9df55a4f2, all 201 project-control tests passed. First run 52960005015.",
       "next": "Require all eight exact-head successes and immediate canonical preflight. On merge verify main and release as handoff. No implementation."
     }
-  }
+  },
+  "releasedAt": "2026-12-31T13:47:22.000Z",
+  "releaseReason": "handoff"
 }
