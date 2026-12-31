@@ -12,7 +12,7 @@ const pins = {
   'current-house-joined-foundation.json': '1b21b4215bc1d5b164f7d50c705617a2014d91e6fe00e0cc4f6b58a37586a648',
   'court-east-collector-loaded-replay.json': 'fdba11dd638765e51afc3f76afd75cfb9d10027977ff8ca1dc7263d36a25a542',
   '../../had/studies/open-north-loggia.json': '542781c6bb1d277b20492e8433cea498e98eaea5db2e737a5ec7e9655f9d18fd',
-  'court-east-loaded-interface-replay.json': '73af21fb35fa2ad823a947835e0f4f1e451a4531b5a3383457c9701fefc36dc3'
+  'court-east-loaded-interface-replay.json': '834f57940755b3d2c47086c1ce6e6821c87c919acb0c32138a4ebd6ea7b66bf3'
 }
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
 const read = path => readFileSync(new URL(path, import.meta.url))
