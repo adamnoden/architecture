@@ -8,7 +8,7 @@ import {join} from 'node:path'
 import {tmpdir} from 'node:os'
 import {createHash} from 'node:crypto'
 // @ts-expect-error standalone JavaScript module is intentionally not part of TS emit
-import {observeGitIdentity,sameObservation,compareObservation,plan,explicitTest,parseTap,nulRecords,executeFeedback,childRun} from '../../scripts/dev-feedback.mjs'
+import {observeGitIdentity,sameObservation,compareObservation,plan,explicitTest,parseTap,parseStrictFlatTap,nulRecords,executeFeedback,childRun} from '../../scripts/dev-feedback.mjs'
 const healthy={changes:[],errs:[],filesHashed:287}
 function fixture(t: TestContext){
  const root=mkdtempSync(join(tmpdir(),'ovid-dev-feedback-test-'))
@@ -123,4 +123,38 @@ test('TAP impossible and unsafe count summaries remain nonpositive',()=>{
  assert.equal(parseTap(sample('99','0'),1,'fixture.test.ts',['required leaf']),false)
  assert.equal(parseTap(sample('1','9'),1,'fixture.test.ts',['required leaf']),false)
  assert.equal(parseTap(sample('9007199254740992','9007199254740991'),1,'fixture.test.ts',['required leaf']),false)
+})
+
+test('mixed viewer roles require explicit selection and exact flat leaves, even with no changed paths',t=>{
+ const root=mkdtempSync(join(tmpdir(),'ovid-viewer-tap-'))
+ t.after(()=>rmSync(root,{recursive:true,force:true}))
+ const file=join(root,'fixture.test.mjs')
+ const env={...process.env}
+ delete env.NODE_TEST_CONTEXT
+ for(const [suffix,count] of [['plan-viewport',9],['contract',5]] as const){
+  const path='project/ade/private-study/mixed-draft-'+suffix+'.test.ts'
+  const auto=plan([path],healthy)
+  assert.deepEqual(auto.unknown,[path])
+  assert.deepEqual(auto.selected,[])
+  const p=plan([],healthy,'quick',[explicitTest(path,{})])
+  assert.equal(p.blocked,true)
+  assert.equal(p.pendingFreshProofs.always.length,8)
+  assert.equal(p.knownUncovered[0].reason,'ADVISORY_ONLY__REAL_BROWSER_AND_FULL_PROOF_PENDING')
+  const [role]=p.selected
+  assert.ok(role.run&&role.explicit&&role.strictFlat)
+  const names:string[]=role.expectedNames
+  assert.equal(names.length,count)
+  // Real Node framing for parser controls only. The two project files run separately.
+  const accepts=(titles:string[],body='()=>{}')=>{
+   writeFileSync(file,"import test from 'node:test'\n"+titles.map(n=>'test('+JSON.stringify(n)+','+body+')').join('\n'))
+   const tap=execFileSync(process.execPath,['--test','--test-reporter=tap',file],{env,encoding:'utf8'})
+   return parseStrictFlatTap(tap,names)
+  }
+  assert.ok(accepts(names))
+  assert.equal(accepts(names.slice(1)),false)
+  assert.equal(accepts([...names,'extra']),false)
+  assert.equal(accepts(['changed',...names.slice(1)]),false)
+  assert.equal(accepts(names,"async t=>{await t.test('child',()=>{})}"),false)
+  assert.equal(accepts(names,'t=>t.skip()'),false)
+ }
 })
