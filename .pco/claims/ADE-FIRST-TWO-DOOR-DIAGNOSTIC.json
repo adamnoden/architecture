@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T13:51:17.000Z",
-  "heartbeatAt": "2026-12-31T13:51:17.000Z",
-  "expiresAt": "2026-12-31T17:51:17.000Z",
+  "heartbeatAt": "2026-12-31T13:54:36.000Z",
+  "expiresAt": "2026-12-31T14:39:36.000Z",
   "checkpoint": {
-    "evidence": "Issue #1952, #1953 registered. G2 released. Independent review accepted exact 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1 for ordinary validation only. Private review SHA256 bfba0edb4aa0464499a05de1cbf1a6fa94d889e132fcf6d016eda69732163275.",
-    "next": "One isolated 201-test control suite before any PR. Require all protected checks and immediate canonical preflight before integration."
+    "evidence": "Issue #1952. Private reviewed commit 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1. Isolated npm run test:project-control 200/201, exit 1, 158.708s. HAD passed. dev-feedback.test.ts:112 missing timeout.json before cleanup assertions. Log SHA256 263857dfe7b9cf408f1cf86b2a9e27cc8988b93cab3d5b135b594684def8582d. No PR.",
+    "next": "Hold. Independently diagnose fixture child startup vs deadline and reaping before fresh authority. No repeat, no changed source or protected run."
   },
   "branch": "work/ade-first-two-door-diagnostic-g3",
   "predecessor": {
