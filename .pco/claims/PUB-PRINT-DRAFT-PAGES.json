@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "PUB-PRINT-DRAFT-PAGES",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "2b52bb3f-137f-4d87-a5a3-b6a6c5c6ffa6",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T01:27:49.000Z",
-  "heartbeatAt": "2026-12-31T03:03:41.000Z",
-  "expiresAt": "2026-12-31T07:03:41.000Z",
+  "heartbeatAt": "2026-12-31T04:49:45.000Z",
+  "expiresAt": "2026-12-31T04:49:45.000Z",
   "checkpoint": {
     "evidence": "PR #1947 exact 3c6a98e0. Independent B5 visual and raw parity, 11/11 Print, 48/48 adapters, proof and isolated release passed. First attempt 52879444146 in progress, 52879444122 green.",
     "next": "Await all required checks then exact preflight, merge and verify actual live Pages bytes and menu before handoff."
@@ -36,5 +36,7 @@
       "next": "Review and ten exact checks passed. Run fresh canonical preflight and expected-head merge, verify actual deployment, then release."
     }
   },
-  "pr": 1947
+  "pr": 1947,
+  "releasedAt": "2026-12-31T04:49:45.000Z",
+  "releaseReason": "handoff"
 }
