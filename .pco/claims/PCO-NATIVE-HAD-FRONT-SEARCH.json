@@ -9,8 +9,8 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T19:19:54.000Z",
-  "heartbeatAt": "2026-12-31T19:24:26.000Z",
-  "expiresAt": "2026-12-31T20:09:26.000Z",
+  "heartbeatAt": "2026-12-31T19:47:46.000Z",
+  "expiresAt": "2026-12-31T20:32:46.000Z",
   "branch": "work/pco-native-had-front-search-g3",
   "note": "Owner-directed G3 #1955. Integrate independently reviewed bd27a2b9 subject to closeout review, protected validation and final preflight.",
   "predecessor": {
@@ -33,7 +33,7 @@
   },
   "pr": 1957,
   "checkpoint": {
-    "evidence": "PR #1957, exact cf7e212f8222d83ec730f06bd235bda807582dab, signed merge tree 27b5976362391bcf34ff546084832f8040b945c8. Local 201/201 and 9 focused, 805 JSON clean. Validate pull request 53024811991 plus four ordinary companion workflows attempt 1.",
-    "next": "Inspect all exact jobs and final diff review, then fresh canonical preflight only if all succeed."
+    "evidence": "PR #1957, cf7e212f8222d83ec730f06bd235bda807582dab, tree 27b5976362391bcf34ff546084832f8040b945c8. Validate 53024811991 attempt 1. Source and publication green. 23 exact-head checks succeeded so far, ordinary checks ongoing.",
+    "next": "Check all exact outcomes and review, then immediate canonical preflight and expected head merge if eligible."
   }
 }
