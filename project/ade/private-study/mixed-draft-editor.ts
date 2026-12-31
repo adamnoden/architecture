@@ -12,7 +12,9 @@ import {
   MIXED_STORAGE_KEY, persistLockedMixedDraft, readMixedCheckpoint,
   replayMixedDraft, restoreMixedDraft, serializeMixedDraft, type MixedDraft, type MixedDraftResult,
 } from './mixed-draft-contract.js'
+import { displayAlignedPlanPair } from './mixed-draft-plan-viewport.js'
 import './persistent-joined-wall.css'
+import './mixed-draft-plan-viewport.css'
 
 const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
 const button = (id: string) => el<HTMLButtonElement>(id)
@@ -26,6 +28,10 @@ discard.id = 'discard-unreadable'
 discard.textContent = 'Discard unreadable draft and save current candidate'
 discard.hidden = true
 checkpointStatus.before(discard)
+const previewStatus = document.createElement('div')
+previewStatus.id = 'plan-preview-status'
+previewStatus.setAttribute('role', 'status')
+el('analysis-status').before(previewStatus)
 const basis = createMixedBasis(source.design, source.sourceRevision)
 let draft = createMixedDraft(basis)
 type Applied = Extract<MixedDraftResult, { status: 'applied' }>
@@ -34,6 +40,7 @@ type Change = Effect['input']
 let effects: readonly Effect[] = [], changes: readonly Change[] = []
 let active: AnalysisTicket | null = null, abort: AbortController | undefined
 let reviewedDraft: MixedDraft | undefined
+let disconnectPlanViewport: (()=>void)|undefined
 // Edits, import/restore and checkpoint conflicts invalidate pending Save/import.
 // Analysis is separately bound to the actual immutable document revision.
 let actionEpoch = 0, saving = false
@@ -154,7 +161,14 @@ function renderHistory() {
   el('native-document').textContent = saveDesignDraft(editor)
 }
 
+function disposePlanViewport() {
+  disconnectPlanViewport?.()
+  disconnectPlanViewport = undefined
+  previewStatus.textContent = ''
+}
+
 function clearAnalysis() {
+  disposePlanViewport()
   abort?.abort()
   active = null
   reviewedDraft = undefined
@@ -175,7 +189,7 @@ async function planSide(design: DesignSnapshot, signal: AbortSignal) {
   const [groundHash, firstHash, groundSvgHash, firstSvgHash] = await Promise.all([jsonHash(ground), jsonHash(first), hash(groundSvg), hash(firstSvg)])
   signal.throwIfAborted()
   return {
-    groundSvg, firstSvg,
+    groundSvg, firstSvg, groundPaper: { widthMm: ground.widthMm, heightMm: ground.heightMm },
     receipt: { groundHash, firstHash, groundSvgHash, firstSvgHash, rooms: rooms(design), opening: opening(design), plantOpening: plantOpening(design) },
   }
 }
@@ -209,8 +223,12 @@ async function calculate(current: MixedDraft, design: DesignSnapshot, signal: Ab
 function renderAnalysis(current: MixedDraft, output: Awaited<ReturnType<typeof calculate>>, reviewedChanges: readonly Change[], reviewedEffects: readonly Effect[]) {
   const before = output.before.receipt, after = output.after.receipt
   // Only trusted SVG bytes from the current, guarded shared compiler reach DOM.
-  el('before-plan').innerHTML = output.before.groundSvg
-  el('current-plan').innerHTML = output.after.groundSvg
+  disposePlanViewport()
+  disconnectPlanViewport = displayAlignedPlanPair(
+    {container:el('before-plan'),svg:output.before.groundSvg,paper:output.before.groundPaper},
+    {container:el('current-plan'),svg:output.after.groundSvg,paper:output.after.groundPaper},
+    () => { previewStatus.textContent = 'Aligned plan preview unavailable. The nominal compiler receipt is separate.' },
+  )
   const dimensionRows = before.rooms.map((room, i) => tableRow(room.id, [reservationText(room), reservationText(after.rooms[i])]))
   dimensionRows.push(
     tableRow('GROUND/cloak-east host', [`${before.opening.host.from.join(', ')} → ${before.opening.host.to.join(', ')} mm`, `${after.opening.host.from.join(', ')} → ${after.opening.host.to.join(', ')} mm`]),
@@ -468,7 +486,7 @@ window.addEventListener('storage', event => {
     renderControls()
   }
 })
-window.addEventListener('pagehide', () => { actionEpoch += 1; abort?.abort(); active = null })
+window.addEventListener('pagehide', () => { actionEpoch += 1; abort?.abort(); active = null; disposePlanViewport() })
 window.addEventListener('pageshow', event => {
   if (!event.persisted) return
   try {
