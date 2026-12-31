@@ -6,13 +6,13 @@
     "node --import tsx scripts/compile-current-design.ts --bundle PATH.document.json"
   ],
   "files": {
-    "existing.document.json": "b2a902a3fe591161a69f2a5e611d326616f7dc0e4b74ae1f20603fb561ec2167",
+    "existing.document.json": "ef80f29239ff407318ff07d8a39206914169b76d94a2f28cd2dcddc107855a7d",
     "existing.review.json": "f13f40d634ce8ae2c786c007a8e391a2e0fcfe7ee63d28bdc1bd86d26fd65afc",
     "existing.svg": "6cee1f516c24f61ef77b1e309cc5b55abd00924d112be90a1b59207f72f9044b",
-    "failing.document.json": "eff3d52f1f4575c4ad938967c2057819dd158786c4ab20c3c29ec26e28272ac1",
+    "failing.document.json": "948d6ce372e0f999030b27e0fddd37581c1b5983dea6df9e007bdc5a9c1a831c",
     "failing.review.json": "6cf0065686033f546391aa04141de203a948baa8e832be0ffe2296f9c926ac7d",
     "failing.svg": "f5e64895502e266c85692a265b20cc9dc34f353af62d2afebdb407a7bcdb19ed",
-    "wider.document.json": "537c286a1e203d6d830325dbde38c17dc852d40908788434a7c03c3ee9bdbcfb",
+    "wider.document.json": "9a7c2f15c0ad0679a702272b375e7196f5028171e2436818be2d5db4c29b31c6",
     "wider.review.json": "f136338f41d5d88a19204b1891eca33c12bc8ae3002140afa490936517253ddc",
     "wider.svg": "b0b0de93fc8fd29d43191b09bcb6e2bfcc7c195a463bb1858cddbdbbf4dbfd32"
   },
@@ -1317,5 +1317,161 @@
         }
       }
     ]
+  },
+  "hadFrontSearchBindingReplay": {
+    "scope": "Three ordinary plant replays. The compiled inlet branch and installed geometry retain their identities. All six review and SVG files, including visible footers, reproduced byte for byte. Geometry and all holds remain unchanged.",
+    "baselineHead": "dd777ee817c293751b7824a210aebef72529d326",
+    "baselineManifestSha256": "d13ad13602895841406d8cdff3a47b4b762065107ae14f43f169c3a310aea26c",
+    "baselineCurrentFiles": {
+      "existing.document.json": "b2a902a3fe591161a69f2a5e611d326616f7dc0e4b74ae1f20603fb561ec2167",
+      "existing.review.json": "f13f40d634ce8ae2c786c007a8e391a2e0fcfe7ee63d28bdc1bd86d26fd65afc",
+      "existing.svg": "6cee1f516c24f61ef77b1e309cc5b55abd00924d112be90a1b59207f72f9044b",
+      "failing.document.json": "eff3d52f1f4575c4ad938967c2057819dd158786c4ab20c3c29ec26e28272ac1",
+      "failing.review.json": "6cf0065686033f546391aa04141de203a948baa8e832be0ffe2296f9c926ac7d",
+      "failing.svg": "f5e64895502e266c85692a265b20cc9dc34f353af62d2afebdb407a7bcdb19ed",
+      "wider.document.json": "537c286a1e203d6d830325dbde38c17dc852d40908788434a7c03c3ee9bdbcfb",
+      "wider.review.json": "f136338f41d5d88a19204b1891eca33c12bc8ae3002140afa490936517253ddc",
+      "wider.svg": "b0b0de93fc8fd29d43191b09bcb6e2bfcc7c195a463bb1858cddbdbbf4dbfd32"
+    },
+    "replayHead": "2f996735128b9b71791ffb39fa5147f4d4434afc",
+    "replayTree": "0510a6c93f48925390f24b1fe55bb0e6e9f23788",
+    "recordedAt": "2026-12-31T18:31:54.791Z",
+    "sourceAccountSha256": "56ef55b0d5648c2c6a72361aa16b43461ca060812a7b1a39148a1f55425363a1",
+    "reviewedImplementationBindingUpdates": {},
+    "reviewedDisciplineBindingUpdates": {
+      "had-selected-water": {
+        "before": "3c8bac4e6cdbae0d451901a086250233e07a1f1138a80b1cd0824d22e92f4576",
+        "after": "eeff51ad8739cd310409f0322fdb901dc53cc5aee85dfcfb25f86911b9d861f6"
+      }
+    },
+    "ordinaryCliReplays": 3,
+    "byteIdenticalReviewAndSvgOutputs": 6,
+    "sourceDigestOnlyChanges": 0,
+    "installedAcceptance": false,
+    "loadCapacityQualified": false,
+    "physicalOperationDemonstrated": false,
+    "cases": [
+      {
+        "name": "existing",
+        "oldDocumentSha256": "b2a902a3fe591161a69f2a5e611d326616f7dc0e4b74ae1f20603fb561ec2167",
+        "currentDocumentSha256": "ef80f29239ff407318ff07d8a39206914169b76d94a2f28cd2dcddc107855a7d",
+        "reviewSha256": "f13f40d634ce8ae2c786c007a8e391a2e0fcfe7ee63d28bdc1bd86d26fd65afc",
+        "svgSha256": "6cee1f516c24f61ef77b1e309cc5b55abd00924d112be90a1b59207f72f9044b",
+        "oldSourceDigest": "d1b9b8af3e749af7e1aa2430a3c3a544d667d9d6ae04364d71d08fe835e7e01f",
+        "sourceDigest": "d1b9b8af3e749af7e1aa2430a3c3a544d667d9d6ae04364d71d08fe835e7e01f",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1165,
+          1205
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "head": "2f996735128b9b71791ffb39fa5147f4d4434afc",
+          "tree": "0510a6c93f48925390f24b1fe55bb0e6e9f23788",
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/existing.document.json"
+          ],
+          "executionStartedAt": "2026-12-31T18:07:38.595213+00:00",
+          "documentSha256": "ef80f29239ff407318ff07d8a39206914169b76d94a2f28cd2dcddc107855a7d",
+          "elapsedSeconds": 40.36352719098795,
+          "reproducedAt": "2026-12-31T18:08:18.963805+00:00",
+          "status": 0,
+          "maxRssKiB": 548268,
+          "user": 40.183135,
+          "system": 5.742195,
+          "bundleSha256": "9517fe998c674033e2fedbbe34369ed252ce8122f566f5b9dcb3dfe4404ffa90",
+          "stderrBytes": 0
+        }
+      },
+      {
+        "name": "failing",
+        "oldDocumentSha256": "eff3d52f1f4575c4ad938967c2057819dd158786c4ab20c3c29ec26e28272ac1",
+        "currentDocumentSha256": "948d6ce372e0f999030b27e0fddd37581c1b5983dea6df9e007bdc5a9c1a831c",
+        "reviewSha256": "6cf0065686033f546391aa04141de203a948baa8e832be0ffe2296f9c926ac7d",
+        "svgSha256": "f5e64895502e266c85692a265b20cc9dc34f353af62d2afebdb407a7bcdb19ed",
+        "oldSourceDigest": "743b27a8480614081e2c82b13ea61d323daf2790f6f03d8102d5b0eb699e026f",
+        "sourceDigest": "743b27a8480614081e2c82b13ea61d323daf2790f6f03d8102d5b0eb699e026f",
+        "geometryState": [
+          "REJECT",
+          "REJECT"
+        ],
+        "eastAfterSettingMm": [
+          -435,
+          -395
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "head": "2f996735128b9b71791ffb39fa5147f4d4434afc",
+          "tree": "0510a6c93f48925390f24b1fe55bb0e6e9f23788",
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/failing.document.json"
+          ],
+          "executionStartedAt": "2026-12-31T18:08:19.233512+00:00",
+          "documentSha256": "948d6ce372e0f999030b27e0fddd37581c1b5983dea6df9e007bdc5a9c1a831c",
+          "elapsedSeconds": 37.88316818000749,
+          "reproducedAt": "2026-12-31T18:08:57.117909+00:00",
+          "status": 0,
+          "maxRssKiB": 560104,
+          "user": 37.838277,
+          "system": 4.14749,
+          "bundleSha256": "28b00c634fa79c62048bc5b524f874e785d2097cf8754bd0b28ea7b4d68026ac",
+          "stderrBytes": 0
+        }
+      },
+      {
+        "name": "wider",
+        "oldDocumentSha256": "537c286a1e203d6d830325dbde38c17dc852d40908788434a7c03c3ee9bdbcfb",
+        "currentDocumentSha256": "9a7c2f15c0ad0679a702272b375e7196f5028171e2436818be2d5db4c29b31c6",
+        "reviewSha256": "f136338f41d5d88a19204b1891eca33c12bc8ae3002140afa490936517253ddc",
+        "svgSha256": "b0b0de93fc8fd29d43191b09bcb6e2bfcc7c195a463bb1858cddbdbbf4dbfd32",
+        "oldSourceDigest": "0633ca2d065d23705386a17861ce6e9f7da04b72782e93b637e589d1c3123fa3",
+        "sourceDigest": "0633ca2d065d23705386a17861ce6e9f7da04b72782e93b637e589d1c3123fa3",
+        "geometryState": [
+          "NECESSARY_SCREENS_ONLY",
+          "NECESSARY_SCREENS_ONLY"
+        ],
+        "eastAfterSettingMm": [
+          1365,
+          1405
+        ],
+        "overallVerdict": "HOLD_ON_NAMED_EVIDENCE",
+        "timing": {
+          "head": "2f996735128b9b71791ffb39fa5147f4d4434afc",
+          "tree": "0510a6c93f48925390f24b1fe55bb0e6e9f23788",
+          "command": [
+            "node",
+            "--import",
+            "tsx",
+            "scripts/compile-current-design.ts",
+            "--bundle",
+            "project/had/studies/plant-exchange-operation/wider.document.json"
+          ],
+          "executionStartedAt": "2026-12-31T18:08:57.285979+00:00",
+          "documentSha256": "9a7c2f15c0ad0679a702272b375e7196f5028171e2436818be2d5db4c29b31c6",
+          "elapsedSeconds": 36.60264534194721,
+          "reproducedAt": "2026-12-31T18:09:33.889515+00:00",
+          "status": 0,
+          "maxRssKiB": 554716,
+          "user": 37.159271,
+          "system": 4.626075,
+          "bundleSha256": "d9a9d2b3704fa6df6e9cfdda89ff63408580e8a940268977aa0a973fd77f198c",
+          "stderrBytes": 0
+        }
+      }
+    ],
+    "supervision": "Serial local processes under Tini -s and taskset -c 2,3. Elapsed time includes supervision. Peak RSS is the child usage maximum."
   }
 }
