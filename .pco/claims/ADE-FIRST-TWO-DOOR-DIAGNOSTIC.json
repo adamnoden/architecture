@@ -1,39 +1,37 @@
 {
   "schemaVersion": 1,
   "node": "ADE-FIRST-TWO-DOOR-DIAGNOSTIC",
-  "generation": 3,
-  "state": "released",
-  "leaseId": "d1c33955-9a8c-42e3-b63f-69b28359bcd1",
+  "generation": 4,
+  "state": "claimed",
+  "leaseId": "2d94dcf9-6508-44c5-89b4-0674fce7f028",
   "holder": {
     "kind": "chatgpt",
     "label": "work-pilot-20261220-single"
   },
-  "claimedAt": "2026-12-31T13:51:17.000Z",
-  "heartbeatAt": "2026-12-31T13:54:44.000Z",
-  "expiresAt": "2026-12-31T13:54:44.000Z",
+  "claimedAt": "2026-12-31T14:01:34.000Z",
+  "heartbeatAt": "2026-12-31T14:01:34.000Z",
+  "expiresAt": "2026-12-31T18:01:34.000Z",
   "checkpoint": {
-    "evidence": "Issue #1952. Private reviewed commit 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1. Isolated npm run test:project-control 200/201, exit 1, 158.708s. HAD passed. dev-feedback.test.ts:112 missing timeout.json before cleanup assertions. Log SHA256 263857dfe7b9cf408f1cf86b2a9e27cc8988b93cab3d5b135b594684def8582d. No PR.",
-    "next": "Hold. Independently diagnose fixture child startup vs deadline and reaping before fresh authority. No repeat, no changed source or protected run."
+    "evidence": "Issue #1952, #1953 registered. G3 released. Independent review accepted exact 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1 for ordinary validation. Private review bfba0edb, separate scheduling diagnostic 389cd1f3.",
+    "next": "One unchanged project-control suite supervised on CPUs 2 and 3. Require 201/201 before PR and all protected checks plus immediate canonical preflight before merge."
   },
-  "branch": "work/ade-first-two-door-diagnostic-g3",
+  "branch": "work/ade-first-two-door-diagnostic-g4",
   "predecessor": {
-    "leaseId": "a4aac050-46b0-4d4b-a0af-d3da568bb86c",
-    "generation": 2,
-    "branch": "work/ade-first-two-door-diagnostic-g2",
+    "leaseId": "d1c33955-9a8c-42e3-b63f-69b28359bcd1",
+    "generation": 3,
+    "branch": "work/ade-first-two-door-diagnostic-g3",
     "checkpoint": {
-      "evidence": "Explicit FIRST diagnostic direction on #1952 after registry-only #1953 and G1 release. Verified prototype f670b46d and pinned eb57de04.",
-      "next": "Implement private loopback service only, validate strict source, lifecycle, output and assembly boundaries, submit exact candidate for independent review before any PR."
+      "evidence": "Issue #1952. Private reviewed commit 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1. Isolated npm run test:project-control 200/201, exit 1, 158.708s. HAD passed. dev-feedback.test.ts:112 missing timeout.json before cleanup assertions. Log SHA256 263857dfe7b9cf408f1cf86b2a9e27cc8988b93cab3d5b135b594684def8582d. No PR.",
+      "next": "Hold. Independently diagnose fixture child startup vs deadline and reaping before fresh authority. No repeat, no changed source or protected run."
     }
   },
   "recoverySource": {
-    "leaseId": "a4aac050-46b0-4d4b-a0af-d3da568bb86c",
-    "generation": 2,
-    "branch": "work/ade-first-two-door-diagnostic-g2",
+    "leaseId": "d1c33955-9a8c-42e3-b63f-69b28359bcd1",
+    "generation": 3,
+    "branch": "work/ade-first-two-door-diagnostic-g3",
     "checkpoint": {
-      "evidence": "Explicit FIRST diagnostic direction on #1952 after registry-only #1953 and G1 release. Verified prototype f670b46d and pinned eb57de04.",
-      "next": "Implement private loopback service only, validate strict source, lifecycle, output and assembly boundaries, submit exact candidate for independent review before any PR."
+      "evidence": "Issue #1952. Private reviewed commit 53816bfa1105128e022936e2c94aca1d8824344c tree 0c8eb7f892d1af43293b26e75cd93291d9345cf1. Isolated npm run test:project-control 200/201, exit 1, 158.708s. HAD passed. dev-feedback.test.ts:112 missing timeout.json before cleanup assertions. Log SHA256 263857dfe7b9cf408f1cf86b2a9e27cc8988b93cab3d5b135b594684def8582d. No PR.",
+      "next": "Hold. Independently diagnose fixture child startup vs deadline and reaping before fresh authority. No repeat, no changed source or protected run."
     }
-  },
-  "releasedAt": "2026-12-31T13:54:44.000Z",
-  "releaseReason": "handoff"
+  }
 }
