@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T01:27:49.000Z",
-  "heartbeatAt": "2026-12-31T01:27:49.000Z",
-  "expiresAt": "2026-12-31T05:27:49.000Z",
+  "heartbeatAt": "2026-12-31T03:03:41.000Z",
+  "expiresAt": "2026-12-31T07:03:41.000Z",
   "checkpoint": {
-    "evidence": "G3 released, main 52a2ffc9, SAFE no owner. Exact Study annotation transfer 4700db84 verified, two file patch applies.",
-    "next": "Render fresh B5 study spread, independent page review, ordinary checks and live draft verification."
+    "evidence": "PR #1947 exact 3c6a98e0. Independent B5 visual and raw parity, 11/11 Print, 48/48 adapters, proof and isolated release passed. First attempt 52879444146 in progress, 52879444122 green.",
+    "next": "Await all required checks then exact preflight, merge and verify actual live Pages bytes and menu before handoff."
   },
   "branch": "work/pub-print-study-callout-g4",
   "predecessor": {
@@ -35,5 +35,6 @@
       "evidence": "PR #1894 at 938a21fb8. 38 B5 pages, 13 plates, complete dry assembly and 19 focused, 48 adapter and 2 corridor controls passed.",
       "next": "Review and ten exact checks passed. Run fresh canonical preflight and expected-head merge, verify actual deployment, then release."
     }
-  }
+  },
+  "pr": 1947
 }
