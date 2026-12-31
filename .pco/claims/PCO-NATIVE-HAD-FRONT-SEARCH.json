@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "node": "PCO-NATIVE-HAD-FRONT-SEARCH",
+  "generation": 1,
+  "state": "claimed",
+  "leaseId": "19c83767-e700-478b-b638-deef8a5cefe5",
+  "holder": {
+    "kind": "chatgpt",
+    "label": "work-pilot-20261220-single"
+  },
+  "claimedAt": "2026-12-31T16:16:26.562Z",
+  "heartbeatAt": "2026-12-31T16:16:26.562Z",
+  "expiresAt": "2026-12-31T20:16:26.562Z",
+  "checkpoint": {
+    "evidence": "Decision #1955, reviewed tree e6378015, three dependencies complete, absent path and history.",
+    "next": "Register one planned manual qualification, validate, merge only on exact preflight and release handoff."
+  },
+  "branch": "work/pco-native-had-front-search-g1",
+  "note": "#1955 registration only on 69c11997. Temporary fail-closed dispatch acknowledged."
+}
