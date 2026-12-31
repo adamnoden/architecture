@@ -9,11 +9,11 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T17:53:39.000Z",
-  "heartbeatAt": "2026-12-31T18:20:47.000Z",
-  "expiresAt": "2026-12-31T22:20:47.000Z",
+  "heartbeatAt": "2026-12-31T18:31:51.000Z",
+  "expiresAt": "2026-12-31T22:31:51.000Z",
   "checkpoint": {
-    "evidence": "Clean 2f996735. Study CLI observed entering the pinned finite solver and progressing to Study structural renewal. No outcome credited before complete bundle. Six smaller cases verified including visible footers and support-transfer hold.",
-    "next": "Validate both complete finite statuses, then renew only proven consumers with capacity monitoring. No CI or deployment."
+    "evidence": "All eight ordinary saved bundles passed serially at 2f996735. Both finite statuses computed-unselected-comparison. Study 641.640s, house 631.621s. No geometry drift in prior full role comparisons.",
+    "next": "Record verified local dependent receipts and prepare immutable bundle for split tests. Current free workspace 173 MB excludes mirror and publication."
   },
   "branch": "work/pco-native-had-front-search-g2",
   "note": "Owner-directed ordinary G2 #1955. Bounded local qualification with private split verification handoff, no publication.",
