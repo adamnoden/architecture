@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T16:16:26.562Z",
-  "heartbeatAt": "2026-12-31T16:52:43.000Z",
-  "expiresAt": "2026-12-31T20:52:43.000Z",
+  "heartbeatAt": "2026-12-31T17:06:23.000Z",
+  "expiresAt": "2026-12-31T21:06:23.000Z",
   "checkpoint": {
-    "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. 5 successful jobs confirmed on provider and check suite including finite 164099340381 and ground 164099340500. Full health 164099340367 running.",
+    "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. Verified all four PR file blob IDs against the reviewed tree and unchanged signed W c46f4a19. Health job 164099340367 at step 15 after five successes.",
     "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
   },
   "branch": "work/pco-native-had-front-search-g1",
