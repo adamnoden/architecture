@@ -72,7 +72,10 @@ const DEFAULTS=[
 ]
 const JOBS=['source-preflight','health','native','ground','finite','validate','publication','publication-preflight']
 const TS=['--import','tsx','--test']
+const VIEWER_OBSERVED=["project/ade/private-study/mixed-draft-editor.ts","project/ade/private-study/mixed-draft-plan-viewport.ts","project/ade/private-study/mixed-draft-plan-viewport.css","project/ade/private-study/mixed-draft-plan-viewport.test.ts","project/ade/private-study/mixed-draft-contract.ts","project/ade/private-study/mixed-draft-contract.test.ts","project/ade/private-study/mixed-draft-source.ts","project/ade/private-study/persistent-joined-wall-contract.ts","project/ccr/studies/plant-pavilion-v1.json"]
 const TESTS=[
+ {id:'ade-viewport-explicit',paths:[],args:[...TS,'project/ade/private-study/mixed-draft-plan-viewport.test.ts'],tier:'quick',minPass:9,strictFlat:true},
+ {id:'ade-mixed-explicit',paths:[],args:[...TS,'project/ade/private-study/mixed-draft-contract.test.ts'],tier:'quick',minPass:5,strictFlat:true},
  {id:'identity', paths:['compiler/core/identity.ts','compiler/core/identity.test.ts'], args:[...TS,'compiler/core/identity.test.ts'], tier:'quick',minPass:4},
  {id:'ade-lock',paths:['project/ade/browser-editor/room-use-draft-lock.ts','project/ade/browser-editor/room-use-draft.ts','compiler/reference-house/room-use/intent.ts','project/ade/room-use-draft-lock.test.ts'],args:[...TS,'project/ade/room-use-draft-lock.test.ts'],tier:'quick',minPass:6},
  {id:'binding-control',paths:['scripts/current-engineering-bindings-preflight.mjs','scripts/current-engineering-bindings-preflight.test.mjs'],args:['--test','scripts/current-engineering-bindings-preflight.test.mjs'],tier:'quick',minPass:6},
@@ -80,6 +83,8 @@ const TESTS=[
  {id:'floor-section',paths:['compiler/reference-house/current-design/structural-floor-section.ts','compiler/reference-house/current-design-floor-section.test.ts','project/str/studies/masonry-frame-a-proof.json'],args:[...TS,'--test-name-pattern=^floor section rejects stale source','compiler/reference-house/current-design-floor-section.test.ts'],tier:'native-focus',minPass:1},
 ]
 const EXPECTED_NAMES={
+ 'ade-viewport-explicit':["common frame aligns ground model at 320px/600px without altering raw scale or origin","undo returns equal display width and larger alternative grows both frames together","display writes original unmodified SVG bytes and parent-only display styles","unequal panel widths and hidden panels use one common measured pixel scale","pair tracks unequal widths; disposal clears both; stale callbacks cannot revive","detachment, reparent and transient removal withhold both without waiting for resize","invalid padding or measurement at initialization or later withholds both","unsupported/failed observer construction or observe never leaves one drawing visible","invalid initial lifecycle refuses both; pagehide disposal and replacement cannot revive old drawing"],
+ 'ade-mixed-explicit':["one mixed editor matches direct compiler in both orders, all cursors and redo suffix","malformed, stale, other-session, unsupported IDs and adverse topology leave current mixed bytes unchanged","portable source-bound journal refuses forged document, unsupported/invalid redo suffix, duplicate fields","locked save preserves valid live base and refuses forged history before requesting lock or writing","same session and revision cannot relabel a different authored document for edit or history"],
  identity:[
   'canonical keys use code units, preserve Unicode spelling and obey JSON index-key order',
   'finite plain data retains canonical bytes, omitted optional fields and authored array order',
@@ -152,6 +157,7 @@ export function plan(paths,binding,mode='quick',explicit=[]){
  })
  for(const e of explicit)if(!TESTS.some(t=>t.args.at(-1)===e.args.at(-1)))selected.push({...e,explicit:true,expectedNames:[],run:true})
  const knownUncovered=[]
+ for(const t of selected.filter(t=>t.id==='ade-viewport-explicit'||t.id==='ade-mixed-explicit'))knownUncovered.push({path:t.args.at(-1),role:t.id,reason:'ADVISORY_ONLY__REAL_BROWSER_AND_FULL_PROOF_PENDING'})
  const obligations=paths.filter(p=>recognized.has(p)).map(path=>{
   if(DOCS.includes(path)){knownUncovered.push({path,reason:'RAW_BINDINGS_ONLY__SEMANTIC_DOCUMENT_ADMISSION_PENDING'});return{path,roles:[],disposition:'CANONICAL_DOCUMENT_PENDING'}}
   if(path==='scripts/dev-feedback.mjs'||path==='project/control/dev-feedback.test.ts'){knownUncovered.push({path,reason:'TOOL_CHANGE__SEPARATE_SELFTEST_AND_SOURCE_TEST_REQUIRED'});return{path,roles:[],disposition:'TOOL_TEST_PENDING'}}
@@ -208,6 +214,31 @@ export function parseTap(stdout,minPass,file='fixture.test.ts',expectedNames=[])
  if(!positive.length||new Set(expectedNames).size!==expectedNames.length)return false
  return counts.tests===counts.pass+counts.skipped&&counts.pass>=minPass&&counts.fail===0&&counts.cancelled===0&&counts.todo===0
   &&expectedNames.every(name=>positive.filter(x=>x===name).length===1)
+}
+// Only the two curated ADE explicit roles opt into the Node 24 flat TAP shape.
+ // Exact record framing refuses suite/parent rows, ambiguous, extra or skipped
+ // leaves, and bootstrap wrappers. This is observation, not test provenance.
+export function parseStrictFlatTap(stdout,expectedNames){
+ if(typeof stdout!=='string'||!expectedNames.length||new Set(expectedNames).size!==expectedNames.length)return false
+ const lines=stdout.split('\n'),n=expectedNames.length
+ let i=0
+ const take=expected=>lines[i++]===expected
+ const duration=/^  duration_ms: \d+(?:\.\d+)?(?:e[+-]?\d+)?$/
+ const summaryDuration=/^# duration_ms \d+(?:\.\d+)?(?:e[+-]?\d+)?$/
+ if(!take('TAP version 13'))return false
+ // Node's declaration order determines the top-level ordinal. The required
+ // name set may be emitted in any order, but every name must appear once.
+ const remaining=new Set(expectedNames)
+ for(let ordinal=1;ordinal<=n;ordinal++){
+  const prefix='# Subtest: ',line=lines[i++]
+  if(typeof line!=='string'||!line.startsWith(prefix))return false
+  const name=line.slice(prefix.length)
+  if(!remaining.delete(name)||!take('ok '+ordinal+' - '+name)||!take('  ---')||
+    !duration.test(lines[i++]??'')||!take("  type: 'test'")||!take('  ...'))return false
+ }
+ return remaining.size===0&&take('1..'+n)&&take('# tests '+n)&&take('# suites 0')&&
+  take('# pass '+n)&&take('# fail 0')&&take('# cancelled 0')&&take('# skipped 0')&&take('# todo 0')&&
+  summaryDuration.test(lines[i++]??'')&&take('')&&i===lines.length
 }
 const digest=b=>createHash('sha256').update(b).digest('hex')
 const overrides=['NODE_OPTIONS','NODE_PATH','GIT_INDEX_FILE','GIT_DIR','GIT_WORK_TREE','GIT_COMMON_DIR','GIT_OBJECT_DIRECTORY','GIT_ALTERNATE_OBJECT_DIRECTORIES','GIT_NAMESPACE','GIT_CONFIG','GIT_CONFIG_COUNT','GIT_CONFIG_PARAMETERS','GIT_PREFIX']
@@ -311,7 +342,7 @@ export function readWorkingTree({cwd=process.cwd(),baseArg='origin/main',request
  const inventory=sorted(ROOTS.flatMap(walk)),docs=new Map()
  for(const p of DOCS){const b=regular(p);if(b!==null){const text=strictUtf8(b.bytes),d=JSON.parse(text);if(text!==JSON.stringify(d,null,2)+'\n')throw Error('Noncanonical saved bytes '+p);docs.set(p,d)}}
  const binding=readBindings(docs,hash,inventory,true)
- const fingerprint=Object.fromEntries(sorted([...memo.keys(),...paths,...DOCS,'package.json','package-lock.json','.nvmrc','tsconfig.json',...TESTS.flatMap(t=>t.paths),...requestedTests]).map(p=>[p,inspect(p)]))
+ const fingerprint=Object.fromEntries(sorted([...memo.keys(),...paths,...DOCS,'package.json','package-lock.json','.nvmrc','tsconfig.json',...TESTS.flatMap(t=>t.paths),...VIEWER_OBSERVED,...requestedTests]).map(p=>[p,inspect(p)]))
  const runtime=runtimeObservation(root,fingerprint,env,mode)
  return {...observed,binding,fingerprint,runtime,packageScripts:JSON.parse(strictUtf8(regular('package.json').bytes)).scripts}
 }
@@ -393,7 +424,7 @@ export async function executeFeedback({initial,p,dry=false,observe,run,onPending
    if(ms<=0){rows[i].evidence='PENDING_LOCAL_BUDGET_EXHAUSTED';break}
    const args=[...t.args.slice(0,-1),'--test-reporter=tap',t.args.at(-1)],s=now()
    let r;try{r=await run(args,{cwd:initial.root,budgetMs:ms})}catch(e){r={status:null,signal:null,error:String(e),stdout:'',stderr:''}}
-   const passed=!r.error&&r.status===0&&parseTap(r.stdout??'',t.minPass,t.args.at(-1),t.expectedNames)
+   const passed=!r.error&&r.status===0&&(t.strictFlat?parseStrictFlatTap(r.stdout??'',t.expectedNames):parseTap(r.stdout??'',t.minPass,t.args.at(-1),t.expectedNames))
    rows[i]={...rows[i],status:r.status,signal:r.signal??null,seconds:(now()-s)/1000,error:r.error??null,evidence:passed?'SUBPROCESS_PASSED_PENDING_OBSERVATION':'NONPOSITIVE'}
    failed ||= !passed
    onPending(rows[i],r)

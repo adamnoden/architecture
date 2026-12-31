@@ -27,6 +27,18 @@ Use the [MVB communication phrasebook](communications.md) for consequential assi
 
 This manual owns the integrated explanation and navigation. The [runbook](swarm-runbook.md) owns transport/mailbox procedures, session reporting and publication preflight. Typed schemas and implementation own executable behaviour. Founding programmes and dated result records preserve rationale and failures; their old examples do not override the current protocol. Keeping one entry point does not mean copying every contract into one competing specification.
 
+### Local mixed viewer feedback
+
+From the repository root with the pinned Node and locked dependencies, run both files explicitly. Use a Linux host that reaps orphaned children normally. In a container use an init process such as Tini. An unconfirmed process group fails the check.
+
+```sh
+node scripts/dev-feedback.mjs --base HEAD \
+  --test-file project/ade/private-study/mixed-draft-plan-viewport.test.ts \
+  --test-file project/ade/private-study/mixed-draft-contract.test.ts
+```
+
+Use HEAD for local edits or a freshly fetched origin/main for the branch comparison. Inspect both local results for 9 and 5 named passes. Even with all 14, exit 2 means coverage remains incomplete. Exit 1 indicates failure. Unknown paths stay unknown. Browser, registry, receipt and protected checks remain pending.
+
 ## Whole-system model
 
 The system answers five related questions:
