@@ -9,10 +9,10 @@
     "label": "work-pilot-20261220-single"
   },
   "claimedAt": "2026-12-31T16:16:26.562Z",
-  "heartbeatAt": "2026-12-31T16:39:23.000Z",
-  "expiresAt": "2026-12-31T20:39:23.000Z",
+  "heartbeatAt": "2026-12-31T16:52:43.000Z",
+  "expiresAt": "2026-12-31T20:52:43.000Z",
   "checkpoint": {
-    "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. Saved engineering preflight, publication and native evidence passed. Signed merge preview tree e6378015 and parents verified.",
+    "evidence": "Issue #1955, PR #1956, f358f188, run 52998609402 attempt 1. 5 successful jobs confirmed on provider and check suite including finite 164099340381 and ground 164099340500. Full health 164099340367 running.",
     "next": "Require all eight exact-head successes and immediate publication preflight. Verify main before handoff. No implementation."
   },
   "branch": "work/pco-native-had-front-search-g1",
