@@ -14,6 +14,7 @@ flowchart LR
   %% Generated from project/control. Do not hand-edit graph topology.
   subgraph g_SHARED["Shared integration gates"]
     direction TB
+    n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC["ADE-FIRST-TWO-DOOR-DIAGNOSTIC<br/>Review reversible Principal and Bed 4 door edits in a private FIRST plan<br/><b>READY</b>"]
     n_CCR_CURRENT_RELEASE["CCR-CURRENT-RELEASE<br/>Eliminate historical fallback and split current models from all active final outputs<br/><b>BLOCKED</b>"]
     n_PCO_CI_HEALTH_COLD_FANOUT["PCO-CI-HEALTH-COLD-FANOUT<br/>Qualify separate cold reference-house and remaining health jobs against full repository health<br/><b>READY</b>"]
     n_PCO_CI_AFFECTED_PROOF_SHADOW["PCO-CI-AFFECTED-PROOF-SHADOW<br/>Qualify authenticated affected-proof shadow reuse for exact independent input closures<br/><b>READY</b>"]
@@ -213,6 +214,7 @@ flowchart LR
   classDef claimGrace fill:#eee5d8,stroke:#957044,color:#634a2d,stroke-width:3px,stroke-dasharray:4 3;
   classDef activeUnclaimed fill:#dce9e8,stroke:#356966,color:#1f4542,stroke-width:3px,stroke-dasharray:4 3;
   classDef invalidClaim fill:#f1e0dc,stroke:#a45f54,color:#693d37,stroke-width:3px;
+  class n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC ready;
   class n_CCR_CURRENT_RELEASE blocked;
   class n_PCO_CI_SHADOW_V2 ready;
   class n_PCO_CI_HEALTH_COLD_FANOUT ready;
@@ -292,6 +294,7 @@ flowchart LR
     n_ADE_JOINED_WALL_DRAFT["ADE-JOINED-WALL-DRAFT<br/>Stage a private source-bound Study–Cloak joined-wall authored draft with persistent history and exact browser/native parity<br/><b>DONE</b>"]
     n_ADE_MIXED_NOMINAL_DRAFT["ADE-MIXED-NOMINAL-DRAFT<br/>Compose the registered joined-wall and Plant opening edits in one private nominal draft and persistent history<br/><b>DONE</b>"]
     n_ADE_MIXED_PLAN_VIEWER["ADE-MIXED-PLAN-VIEWER<br/>Keep stationary geometry aligned in the private mixed draft plan comparison<br/><b>DONE</b>"]
+    n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC["ADE-FIRST-TWO-DOOR-DIAGNOSTIC<br/>Review reversible Principal and Bed 4 door edits in a private FIRST plan<br/><b>READY</b>"]
     n_CCR_HAD_ADE_PLANT_PROJECTION["CCR-HAD-ADE-PLANT-PROJECTION<br/>Correlate a separately authored Plant-only native comparison with one private mixed nominal draft<br/><b>DONE</b>"]
     n_CCR_CURRENT_SOURCE["CCR-CURRENT-SOURCE<br/>Implement one versioned current-design snapshot and inventory active consumers<br/><b>DONE</b>"]
     n_CCR_STRUCTURE_INTEGRATION["CCR-STRUCTURE-INTEGRATION<br/>Integrate active structural computations through current-source parameters and methods<br/><b>DONE</b>"]
@@ -604,6 +607,8 @@ flowchart LR
   n_ADE_JOINED_WALL_DRAFT --> n_ADE_MIXED_NOMINAL_DRAFT
   n_CCR_PLANT_PAVILION_EDIT --> n_ADE_MIXED_NOMINAL_DRAFT
   n_ADE_MIXED_NOMINAL_DRAFT --> n_ADE_MIXED_PLAN_VIEWER
+  n_ADE_MIXED_PLAN_VIEWER --> n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC
+  n_CCR_EDIT_CONTRACT --> n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC
   n_ADE_MIXED_NOMINAL_DRAFT --> n_CCR_HAD_ADE_PLANT_PROJECTION
   n_CCR_PLANT_PAVILION_EDIT --> n_CCR_HAD_ADE_PLANT_PROJECTION
   n_CCR_PLAN --> n_CCR_IDENTITY
@@ -1102,6 +1107,7 @@ flowchart LR
   class n_ADE_JOINED_WALL_DRAFT done;
   class n_ADE_MIXED_NOMINAL_DRAFT done;
   class n_ADE_MIXED_PLAN_VIEWER done;
+  class n_ADE_FIRST_TWO_DOOR_DIAGNOSTIC ready;
   class n_CCR_HAD_ADE_PLANT_PROJECTION done;
   class n_CCR_PLAN done;
   class n_CCR_STAIR done;
