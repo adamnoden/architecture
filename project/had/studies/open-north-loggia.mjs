@@ -375,7 +375,22 @@ function frontSearch(start,target,obs,room){
  const step=10,radius=305,x0=room==='bed2'?756.5:7516.5,x1=room==='bed2'?4476.5:11246.5,y0=756.5,y1=3546.5,nx=Math.floor((x1-x0)/step)+1,ny=Math.floor((y1-y0)/step)+1;
  const point=(i)=>[x0+(i%nx)*step,y0+Math.floor(i/nx)*step],free=new Map(),edges=new Map();
  const good=i=>{if(!free.has(i))free.set(i,obs.every(([,r])=>pd(point(i),r)>=radius-1e-8));return free.get(i)};
- const link=(p,q)=>obs.every(([,r])=>sr(p,q,r)>=radius-1e-8);
+ // Only the Boolean grid-link screen can ignore a distant rectangle.
+ // With finite coordinates bounded to 1 km and axis-aligned edges, an
+ // axis gap over 306 mm leaves a full mm beyond the 305 mm threshold.
+ // Retain the exact distance for every final witness and controlling tie.
+ const bounded=v=>Number.isFinite(v)&&Math.abs(v)<=1e6;
+ const link=(p,q)=>{
+  const axis=(p[0]===q[0]||p[1]===q[1])&&bounded(p[0])&&bounded(p[1])&&bounded(q[0])&&bounded(q[1]);
+  return obs.every(([,r])=>{
+   if(axis&&r.length===4&&bounded(r[0])&&bounded(r[1])&&bounded(r[2])&&bounded(r[3])&&r[2]>0&&r[3]>0){
+    const [x,y,w,h]=r;
+    if(x-Math.max(p[0],q[0])>306||Math.min(p[0],q[0])-(x+w)>306||
+       y-Math.max(p[1],q[1])>306||Math.min(p[1],q[1])-(y+h)>306)return true;
+   }
+   return sr(p,q,r)>=radius-1e-8;
+  });
+ };
  function connectors(p){const c=Math.round((p[0]-x0)/step),r=Math.round((p[1]-y0)/step),out=[];for(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++){const cc=c+a,rr=r+b;if(cc<0||cc>=nx||rr<0||rr>=ny)continue;const i=rr*nx+cc;if(!good(i))continue;const q=point(i);for(const mid of [[p[0],q[1]],[q[0],p[1]]])if(link(p,mid)&&link(mid,q)){out.push({i,points:[p,mid,q],d:Math.hypot(q[0]-p[0],q[1]-p[1])});break}}return out.sort((a,b)=>a.d-b.d).slice(0,6)}
  const starts=connectors(start),ends=connectors(target);if(!starts.length||!ends.length)return{pass:false,reason:'No305radius endpoint connection',start,target};
  const endsById=new Map(ends.map(v=>[v.i,v])),prev=new Map(),orig=new Map(),queue=[];for(const v of starts){prev.set(v.i,-1);orig.set(v.i,v);queue.push(v.i)}let found;
