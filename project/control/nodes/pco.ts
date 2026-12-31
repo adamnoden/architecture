@@ -156,6 +156,14 @@ export const pcoNodes = defineNodes([
     closeoutEvidence: ['project/pco/native-inlet-store-drain-result.md']
   },
   {
+    id: 'PCO-NATIVE-HAD-FRONT-SEARCH', owners: ['PCO', 'HAD', 'CCR', 'STR', 'RWT', 'IAS', 'PUB'],
+    title: 'Qualify exact obstacle separation in the selected HAD service route search',
+    dependencies: ['PCO-CI-WAIT', 'CCR-MUTATION-AUDIT', 'HAD-SERVICES-ADOPTION'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Owner-directed qualification after registry admission and a fresh normal lease. Limit changes to a conservative axis separation screen for distant obstacles only in open-north-loggia frontSearch links. Preserve serial execution, route and tie order, exact controlling witnesses, failures, deadlines and flags. Require all 20 paths and seven outputs unchanged, adverse controls and measured service authentication. Recompute selected-water bindings, eight saved documents and affected HAD, RWT, STR, IAS and publication proofs. No design change, proof reuse, gate relaxation, physical admission or paid capacity.' },
+    closeoutEvidence: ['project/pco/native-had-front-search-result.md']
+  },
+  {
     id: 'PCO-RELEASE-SURFACES', owners: ['PCO'],
     title: 'Register the two bounded ordinary release-surface packets',
     dependencies: [], lifecycle: 'complete',
