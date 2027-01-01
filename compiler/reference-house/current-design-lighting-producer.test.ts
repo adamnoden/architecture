@@ -1,7 +1,8 @@
+import { copyTrackedFixture } from '../../scripts/copy-tracked-fixture.js'
 import assert from 'node:assert/strict';
-import { constants, cpSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, relative } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import test from 'node:test';
@@ -16,11 +17,7 @@ test('only owning regeneration repairs a stale lighting receipt; ordinary consum
   const originalReceipt = readFileSync(join(source, receipt));
   const originalAccount = readFileSync(join(source, accountPath));
   try {
-    // Actual current sources, never a historical house fixture. Reflink where
-    // available; a normal independent copy is safe on other filesystems.
-    cpSync(source, fixture, { recursive: true, mode: constants.COPYFILE_FICLONE,
-      filter: path => !['.git', 'node_modules'].some(excluded => relative(source, path) === excluded) });
-    symlinkSync(join(source, 'node_modules'), join(fixture, 'node_modules'), 'dir');
+    copyTrackedFixture(source, fixture, 'lighting');
     const run = (args: string[]) => spawnSync(process.execPath, ['--import', 'tsx', ...args], {
       cwd: fixture, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024,
     });
