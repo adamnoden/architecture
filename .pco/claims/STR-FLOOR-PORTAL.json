@@ -9,12 +9,12 @@
     "label": "str-r2-boundary-20270101"
   },
   "claimedAt": "2027-01-01T02:23:22.000Z",
-  "heartbeatAt": "2027-01-01T02:23:22.000Z",
-  "expiresAt": "2027-01-01T03:08:22.000Z",
+  "heartbeatAt": "2027-01-01T02:26:49.000Z",
+  "expiresAt": "2027-01-01T03:11:49.000Z",
   "checkpoint": {
-    "evidence": "G124 8579653091e120a3737bc02e7e1b37f483ee61cc #1103 comment 8093085067. Review HOLD: supplied P44 shaft 398 with self-declared parsed digest changes 25 to 26 mm.",
-    "next": "Require fresh seven-source equality, movement cardinality and honest zero-force caveat. Review exact private patch before any migration.",
-    "blocker": "Old source and witness pins unresolved. No physical admission, release, or integration."
+    "evidence": "G124 8579653091e120a3737bc02e7e1b37f483ee61cc preserved. Isolated eight-source correction SHA256 3311fd96ecfcf017a30769edce78cb8da738185cb5a305b85f6d5a28a44c6344. Original-input subset 5 R2 + 9 witness + 5 R2 detail passed. Direct helper one synthetic positive, 12 refusals. No full assembly or current-source migration.",
+    "next": "Independent review of owner-held source delta on exact G124, then separate current-source regeneration and proof before integration.",
+    "blocker": "Current main provenance mismatch. Physical lock retained, no release or coupled qualification."
   },
   "note": "Owner-directed bounded R2 source and movement guard correction for independent review only. G124 preserved. Lock engaged.",
   "predecessor": {
