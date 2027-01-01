@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 125,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3efbf224-61f2-4031-9274-255b861844f5",
   "holder": {
     "kind": "chatgpt",
     "label": "str-r2-boundary-20270101"
   },
   "claimedAt": "2027-01-01T02:23:22.000Z",
-  "heartbeatAt": "2027-01-01T02:27:55.000Z",
-  "expiresAt": "2027-01-01T03:12:55.000Z",
+  "heartbeatAt": "2027-01-01T02:28:01.000Z",
+  "expiresAt": "2027-01-01T02:28:01.000Z",
   "checkpoint": {
     "evidence": "Preserved 8579653091e120a3737bc02e7e1b37f483ee61cc. Bounded 8-path patch SHA256 3311fd96ecfcf017a30769edce78cb8da738185cb5a305b85f6d5a28a44c6344. Review ZIP SHA256 f4f8df3cf0aef16ea253ebc2ec1d2d937155eefe3b34fa33a5b08e724b779015. G124 isolated 19 tests and exported helper 1 synthetic positive 12 refusals. 398 shaft drawing refused.",
     "next": "Recover exact owner-held G125 private packet from originating Work. Verify independent exact assembly and native tests, then reconcile current upstream before any PR.",
@@ -36,5 +36,7 @@
       "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
       "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
     }
-  }
+  },
+  "releasedAt": "2027-01-01T02:28:01.000Z",
+  "releaseReason": "handoff"
 }
