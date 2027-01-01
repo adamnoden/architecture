@@ -1,45 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 124,
-  "state": "released",
-  "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
+  "generation": 125,
+  "state": "claimed",
+  "leaseId": "3efbf224-61f2-4031-9274-255b861844f5",
   "holder": {
     "kind": "chatgpt",
-    "label": "court-east-two-head-20261226"
+    "label": "str-r2-boundary-20270101"
   },
-  "claimedAt": "2026-12-26T10:29:08.485Z",
-  "heartbeatAt": "2026-12-26T12:35:26.222Z",
-  "expiresAt": "2026-12-26T12:35:26.222Z",
-  "branch": "work/str-court-east-two-head-renewal-20261226",
-  "note": "Owner-directed independent two-head receiving boundary. Automatic dispatch unsafe solely due to separate PCO-CI-SHADOW-V2 unregistered live claim; ordinary directed canonical STR acquisition only; no force or shared gate edits.",
+  "claimedAt": "2027-01-01T02:23:22.000Z",
+  "heartbeatAt": "2027-01-01T02:23:22.000Z",
+  "expiresAt": "2027-01-01T03:08:22.000Z",
+  "checkpoint": {
+    "evidence": "G124 8579653091e120a3737bc02e7e1b37f483ee61cc #1103 comment 8093085067. Review HOLD: supplied P44 shaft 398 with self-declared parsed digest changes 25 to 26 mm.",
+    "next": "Require fresh seven-source equality, movement cardinality and honest zero-force caveat. Review exact private patch before any migration.",
+    "blocker": "Old source and witness pins unresolved. No physical admission, release, or integration."
+  },
+  "note": "Owner-directed bounded R2 source and movement guard correction for independent review only. G124 preserved. Lock engaged.",
   "predecessor": {
-    "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
-    "generation": 123,
-    "branch": "work/str-floor-portal-g123-20261226",
-    "pr": 1886,
+    "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
+    "generation": 124,
+    "branch": "work/str-court-east-two-head-renewal-20261226",
     "checkpoint": {
-      "evidence": "PR #1886 b04025038d7c5f15cbbdcbe41f1fa74956084847 merged as 53d7ddd616b9fb73fd31a9ed544515621ff3ba19 at 08:51:06 UTC. Verified identical tree 594abcca7996d48c21003fee6b3cd000eef9b740. 29 green incl health 160506876973 244/244. Wick PASS 8087573103. See project/str/court-east-guide-receiver.md.",
-      "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
-      "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
+      "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8093085067 exact 8579653091e120a3737bc02e7e1b37f483ee61cc tree d5b95e4e954809b0569c3730c0fed1fcccccd8f0; predecessor 353/353 ordinary, final 62/62 focused + 7/7 native, 6 exact replay/drawing, typecheck/repo; no PR/CI/merge",
+      "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
+      "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
     }
   },
   "recoverySource": {
-    "leaseId": "b65394e8-23a9-4996-bfe9-9be9aabcb20f",
-    "generation": 123,
-    "branch": "work/str-floor-portal-g123-20261226",
-    "pr": 1886,
+    "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
+    "generation": 124,
+    "branch": "work/str-court-east-two-head-renewal-20261226",
     "checkpoint": {
-      "evidence": "PR #1886 b04025038d7c5f15cbbdcbe41f1fa74956084847 merged as 53d7ddd616b9fb73fd31a9ed544515621ff3ba19 at 08:51:06 UTC. Verified identical tree 594abcca7996d48c21003fee6b3cd000eef9b740. 29 green incl health 160506876973 244/244. Wick PASS 8087573103. See project/str/court-east-guide-receiver.md.",
-      "next": "Fresh owner to obtain real signed head and shaft resistance, rotation and stiffness, reinforcement, occupied wall slot and fitted reversible support. Prove loaded pin equilibrium and complete supported release before reconsideration.",
-      "blocker": "Trial needs P29 hold-down 9.931 kN or P28 7.787 kN in reversal. Adverse independent setting width deficit 36.5 mm. Physical and roof gates held."
+      "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8093085067 exact 8579653091e120a3737bc02e7e1b37f483ee61cc tree d5b95e4e954809b0569c3730c0fed1fcccccd8f0; predecessor 353/353 ordinary, final 62/62 focused + 7/7 native, 6 exact replay/drawing, typecheck/repo; no PR/CI/merge",
+      "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
+      "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
     }
-  },
-  "checkpoint": {
-    "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8093085067 exact 8579653091e120a3737bc02e7e1b37f483ee61cc tree d5b95e4e954809b0569c3730c0fed1fcccccd8f0; predecessor 353/353 ordinary, final 62/62 focused + 7/7 native, 6 exact replay/drawing, typecheck/repo; no PR/CI/merge",
-    "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
-    "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
-  },
-  "releasedAt": "2026-12-26T12:35:26.222Z",
-  "releaseReason": "handoff"
+  }
 }
