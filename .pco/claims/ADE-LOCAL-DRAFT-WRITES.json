@@ -1,40 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
-  "generation": 6,
-  "state": "released",
-  "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
+  "generation": 7,
+  "state": "claimed",
+  "leaseId": "849c3ed2-0483-43aa-9e45-5344ac17a49e",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
-  "claimedAt": "2027-01-02T17:42:06.530Z",
-  "heartbeatAt": "2027-01-02T17:53:01.411Z",
-  "expiresAt": "2027-01-02T17:53:01.411Z",
-  "branch": "work/ade-local-draft-writes-g6",
-  "note": "Assigned private engineering presentation and control regressions only. Preserve G5. No migration or publication.",
+  "claimedAt": "2027-01-02T17:57:37.132Z",
+  "heartbeatAt": "2027-01-02T17:57:37.132Z",
+  "expiresAt": "2027-01-02T18:57:37.132Z",
+  "branch": "work/ade-local-draft-writes-g7",
+  "note": "Manual private Plant companion and ridge presentation controls only. Preserve G6. No migration or publication.",
   "predecessor": {
-    "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
-    "generation": 5,
-    "branch": "work/ade-local-draft-writes-g5",
+    "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
+    "generation": 6,
+    "branch": "work/ade-local-draft-writes-g6",
     "checkpoint": {
-      "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
-      "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
+      "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
+      "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
     }
   },
   "recoverySource": {
-    "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
-    "generation": 5,
-    "branch": "work/ade-local-draft-writes-g5",
+    "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
+    "generation": 6,
+    "branch": "work/ade-local-draft-writes-g6",
     "checkpoint": {
-      "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
-      "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
+      "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
+      "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
     }
-  },
-  "checkpoint": {
-    "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
-    "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
-  },
-  "releasedAt": "2027-01-02T17:53:01.411Z",
-  "releaseReason": "handoff"
+  }
 }
