@@ -9,8 +9,8 @@
     "label": "ovid-ade-plan-writes"
   },
   "claimedAt": "2027-01-02T16:27:28.542Z",
-  "heartbeatAt": "2027-01-02T16:27:28.542Z",
-  "expiresAt": "2027-01-02T18:27:28.542Z",
+  "heartbeatAt": "2027-01-02T16:34:20.811Z",
+  "expiresAt": "2027-01-02T17:19:20.811Z",
   "branch": "work/ade-local-draft-writes-g2",
   "note": "Manual assignment after #1959, private generic editor only. Engineering and integration deferred.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "Decision #1958 reviewed tree 2ccbd71f, both prerequisites complete, absent claim and history.",
       "next": "Register only the manual ADE/CCR packet. Require exact validation and preflight before merge and handoff."
     }
+  },
+  "checkpoint": {
+    "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
+    "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
   }
 }
