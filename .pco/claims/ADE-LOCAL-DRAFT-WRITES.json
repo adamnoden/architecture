@@ -1,40 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
-  "generation": 2,
-  "state": "released",
-  "leaseId": "46ae8f55-297c-4843-b293-db7de891cd6e",
+  "generation": 3,
+  "state": "claimed",
+  "leaseId": "cac54d00-cbd8-4167-80a0-edcc39a77e08",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-ade-plan-writes"
+    "label": "ovid-ade-plan-history"
   },
-  "claimedAt": "2027-01-02T16:27:28.542Z",
-  "heartbeatAt": "2027-01-02T16:34:43.430Z",
-  "expiresAt": "2027-01-02T16:34:43.430Z",
-  "branch": "work/ade-local-draft-writes-g2",
-  "note": "Manual assignment after #1959, private generic editor only. Engineering and integration deferred.",
+  "claimedAt": "2027-01-02T16:42:55.128Z",
+  "heartbeatAt": "2027-01-02T16:42:55.128Z",
+  "expiresAt": "2027-01-02T18:12:55.128Z",
+  "branch": "work/ade-local-draft-writes-g3",
+  "note": "Explicit manual private generic history restoration and draft consistency only. No shared worker, engineering or integration.",
   "predecessor": {
-    "leaseId": "caf2ba9d-dcad-420d-ae22-45545ec5b53d",
-    "generation": 1,
-    "branch": "work/ade-local-draft-writes-g1",
+    "leaseId": "46ae8f55-297c-4843-b293-db7de891cd6e",
+    "generation": 2,
+    "branch": "work/ade-local-draft-writes-g2",
     "checkpoint": {
-      "evidence": "Decision #1958 reviewed tree 2ccbd71f, both prerequisites complete, absent claim and history.",
-      "next": "Register only the manual ADE/CCR packet. Require exact validation and preflight before merge and handoff."
+      "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
+      "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
     }
   },
   "recoverySource": {
-    "leaseId": "caf2ba9d-dcad-420d-ae22-45545ec5b53d",
-    "generation": 1,
-    "branch": "work/ade-local-draft-writes-g1",
+    "leaseId": "46ae8f55-297c-4843-b293-db7de891cd6e",
+    "generation": 2,
+    "branch": "work/ade-local-draft-writes-g2",
     "checkpoint": {
-      "evidence": "Decision #1958 reviewed tree 2ccbd71f, both prerequisites complete, absent claim and history.",
-      "next": "Register only the manual ADE/CCR packet. Require exact validation and preflight before merge and handoff."
+      "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
+      "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
     }
-  },
-  "checkpoint": {
-    "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
-    "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
-  },
-  "releasedAt": "2027-01-02T16:34:43.430Z",
-  "releaseReason": "handoff"
+  }
 }
