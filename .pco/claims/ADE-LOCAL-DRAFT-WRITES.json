@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 7,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "849c3ed2-0483-43aa-9e45-5344ac17a49e",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:57:37.132Z",
-  "heartbeatAt": "2027-01-02T18:01:00.838Z",
-  "expiresAt": "2027-01-02T19:01:00.838Z",
+  "heartbeatAt": "2027-01-02T18:04:50.035Z",
+  "expiresAt": "2027-01-02T18:04:50.035Z",
   "branch": "work/ade-local-draft-writes-g7",
   "note": "Manual private Plant companion and ridge presentation controls only. Preserve G6. No migration or publication.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
     "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
-  }
+  },
+  "releasedAt": "2027-01-02T18:04:50.035Z",
+  "releaseReason": "handoff"
 }
