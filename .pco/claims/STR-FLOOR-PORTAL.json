@@ -1,42 +1,36 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 129,
-  "state": "released",
-  "leaseId": "b5287738-e0bc-414b-83b8-9fd415b5d61b",
+  "generation": 130,
+  "state": "claimed",
+  "leaseId": "c07e4f56-2355-4dd8-bb0a-02ae2c079630",
   "holder": {
     "kind": "chatgpt",
-    "label": "str-witness-20270102"
+    "label": "str-section-parity-20270102"
   },
-  "claimedAt": "2027-01-02T10:53:45.582Z",
-  "heartbeatAt": "2027-01-02T11:02:38.201Z",
-  "expiresAt": "2027-01-02T11:02:38.201Z",
-  "branch": "work/str-witness-g129-20270102",
+  "claimedAt": "2027-01-02T11:24:22.227Z",
+  "heartbeatAt": "2027-01-02T11:24:22.227Z",
+  "expiresAt": "2027-01-02T12:09:22.227Z",
+  "branch": "work/str-section-parity-20270102",
+  "note": "Private main-only parity checks for existing positive, loaded and lower-grid STR sheets. No G129 inputs or release.",
   "predecessor": {
-    "leaseId": "3b98548a-0d34-48ca-8f8a-94bc9b55e42f",
-    "generation": 128,
-    "branch": "work/str-labels-g128-20270102",
+    "leaseId": "b5287738-e0bc-414b-83b8-9fd415b5d61b",
+    "generation": 129,
+    "branch": "work/str-witness-g129-20270102",
     "checkpoint": {
-      "evidence": "G128 private local drawing only 6854d73f39617c9d0706d2c5a06ab1cb29cda1a6 from G127 d9677a3b on e560e74c. Durable owner manifest 79ab202902d3493e04e7b67b9f7a7c449bca8778377c89a046c6d84adc0acf3f. 5623 files reproduced; 16 focused and four renderer checks; fresh blind visual QA.",
-      "next": "Independent owner review before further work. No integration. Preserve previous studies.",
-      "blocker": "Conditional only; actual fitted contact and signed whole-house support withheld. Carrier locked. No release."
+      "evidence": "G129 private comparison b650975b043c5051a4e1534524bbbc15afa5371b on G128 6854d73f and main e560e74c. Local owner manifest efc5cdc29eb1e57ea6228a8c56ad2d0639854f79483b071086c8d2012a22b652. Rebuilt all 5623. Witness 26, assembly 12 leaves, 6 source refusals, three CLI checks. Independent private review accepted bounded correction.",
+      "next": "Keep rejected comparison separate. Owner review and fresh authority required for any integration and full validation.",
+      "blocker": "Open lifecycle. Absent actual protected witness, fitted route and signed whole-house evidence. Carrier locked; no physical acceptance or release."
     }
   },
   "recoverySource": {
-    "leaseId": "3b98548a-0d34-48ca-8f8a-94bc9b55e42f",
-    "generation": 128,
-    "branch": "work/str-labels-g128-20270102",
+    "leaseId": "b5287738-e0bc-414b-83b8-9fd415b5d61b",
+    "generation": 129,
+    "branch": "work/str-witness-g129-20270102",
     "checkpoint": {
-      "evidence": "G128 private local drawing only 6854d73f39617c9d0706d2c5a06ab1cb29cda1a6 from G127 d9677a3b on e560e74c. Durable owner manifest 79ab202902d3493e04e7b67b9f7a7c449bca8778377c89a046c6d84adc0acf3f. 5623 files reproduced; 16 focused and four renderer checks; fresh blind visual QA.",
-      "next": "Independent owner review before further work. No integration. Preserve previous studies.",
-      "blocker": "Conditional only; actual fitted contact and signed whole-house support withheld. Carrier locked. No release."
+      "evidence": "G129 private comparison b650975b043c5051a4e1534524bbbc15afa5371b on G128 6854d73f and main e560e74c. Local owner manifest efc5cdc29eb1e57ea6228a8c56ad2d0639854f79483b071086c8d2012a22b652. Rebuilt all 5623. Witness 26, assembly 12 leaves, 6 source refusals, three CLI checks. Independent private review accepted bounded correction.",
+      "next": "Keep rejected comparison separate. Owner review and fresh authority required for any integration and full validation.",
+      "blocker": "Open lifecycle. Absent actual protected witness, fitted route and signed whole-house evidence. Carrier locked; no physical acceptance or release."
     }
-  },
-  "checkpoint": {
-    "evidence": "G129 private comparison b650975b043c5051a4e1534524bbbc15afa5371b on G128 6854d73f and main e560e74c. Local owner manifest efc5cdc29eb1e57ea6228a8c56ad2d0639854f79483b071086c8d2012a22b652. Rebuilt all 5623. Witness 26, assembly 12 leaves, 6 source refusals, three CLI checks. Independent private review accepted bounded correction.",
-    "next": "Keep rejected comparison separate. Owner review and fresh authority required for any integration and full validation.",
-    "blocker": "Open lifecycle. Absent actual protected witness, fitted route and signed whole-house evidence. Carrier locked; no physical acceptance or release."
-  },
-  "releasedAt": "2027-01-02T11:02:38.201Z",
-  "releaseReason": "handoff"
+  }
 }
