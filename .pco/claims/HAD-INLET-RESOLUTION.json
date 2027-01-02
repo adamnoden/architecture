@@ -9,12 +9,12 @@
     "label": "ovid-had-dry-approach"
   },
   "claimedAt": "2027-01-02T14:30:31.466Z",
-  "heartbeatAt": "2027-01-02T14:30:31.466Z",
-  "expiresAt": "2027-01-02T15:15:31.466Z",
+  "heartbeatAt": "2027-01-02T14:32:33.667Z",
+  "expiresAt": "2027-01-02T15:17:33.667Z",
   "checkpoint": {
-    "evidence": "Private additive HAD current-main diagnostic only, e560e74c. Preserve G116 22d5640f, prior rejection and owner gate.",
-    "next": "Measure folded approach and dry plan intersections on unchanged records, verify independent guard.",
-    "blocker": "No relocation, entry, grade qualification or owner decision."
+    "evidence": "Private HAD e560e74c single additional test only. Current held HAD and separate MAT comparisons: 1912800 and 1042800 square mm of walking plan, initial 3/3 controls.",
+    "next": "Verify full local focused roster and archive reconstruction.",
+    "blocker": "No actual dry Z, entry, support or grade. Owner decision and G116 rejection unchanged."
   },
   "branch": "work/had-dry-approach-e560e74c",
   "predecessor": {
