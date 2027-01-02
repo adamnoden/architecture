@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 130,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "c07e4f56-2355-4dd8-bb0a-02ae2c079630",
   "holder": {
     "kind": "chatgpt",
     "label": "str-section-parity-20270102"
   },
   "claimedAt": "2027-01-02T11:24:22.227Z",
-  "heartbeatAt": "2027-01-02T11:27:13.905Z",
-  "expiresAt": "2027-01-02T12:12:13.905Z",
+  "heartbeatAt": "2027-01-02T11:27:30.301Z",
+  "expiresAt": "2027-01-02T11:27:30.301Z",
   "branch": "work/str-section-parity-20270102",
   "note": "Private main-only parity checks for existing positive, loaded and lower-grid STR sheets. No G129 inputs or release.",
   "predecessor": {
@@ -37,5 +37,7 @@
     "evidence": "G130 private main-only parity test on e560e74c. Reconstructed tree c42fd350e71963911dd20d19d8feae2f3706a068. Owner-local manifest 268a746e9c1361470118a987cbefee70de1ca2ec5181fb87f2bc400c402cc387. Three independent stale-label refusals and three clean passes, focused review complete. No G129 inputs.",
     "next": "Separate owner decision, fresh ownership and ordinary full checks before any integration. Keep floor and portal resolution open.",
     "blocker": "Private only. No PR, structural acceptance or release."
-  }
+  },
+  "releasedAt": "2027-01-02T11:27:30.301Z",
+  "releaseReason": "handoff"
 }
