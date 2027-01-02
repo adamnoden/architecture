@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 126,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "706032cd-cc0d-4165-a49d-feed1b16ec77",
   "holder": {
     "kind": "chatgpt",
     "label": "str-current-verification-20270102"
   },
   "claimedAt": "2027-01-02T10:14:19.000Z",
-  "heartbeatAt": "2027-01-02T10:20:09.000Z",
-  "expiresAt": "2027-01-02T11:05:09.000Z",
+  "heartbeatAt": "2027-01-02T10:20:14.000Z",
+  "expiresAt": "2027-01-02T10:20:14.000Z",
   "branch": "work/str-floor-current-g126-20270102",
   "note": "Explicit private current-source requalification only. G124 and G125 preserved. No publication, integration or release authority.",
   "predecessor": {
@@ -36,5 +36,7 @@
     "evidence": "G126 private comparison e560e74c + original G124 57 + G125 3311fd96. Local only 8340b0af8c0f8163567f6e80961e2568469c8065 tree 15622f203f48423a0a4d2bce3d4c86a00574ce55. Owner result checksums c4a58a616449bf821e632d93df40d0d564f9d015cff6cd4677a33dbea22740a4. 92 upstream, 10 assembly, 6 native, 24 consumers all passed no skips. 6 raw mutations rejected. Floor and source current, carrier locked.",
     "next": "Independent review of private successor and fresh authorization before further work. No integration. Preserve G124 and G125.",
     "blocker": "Private local evidence only, no remote source. Actual fitted capture, signed coupled support and release withheld."
-  }
+  },
+  "releasedAt": "2027-01-02T10:20:14.000Z",
+  "releaseReason": "handoff"
 }
