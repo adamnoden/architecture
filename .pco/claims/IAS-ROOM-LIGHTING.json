@@ -1,42 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 46,
-  "state": "released",
-  "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
+  "generation": 47,
+  "state": "claimed",
+  "leaseId": "fb315358-fd92-4bd5-9a6b-9f68fbbfe608",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-private-ias-inventory"
+    "label": "ovid-ias-private-feeder"
   },
-  "claimedAt": "2027-01-02T13:59:24.731Z",
-  "heartbeatAt": "2027-01-02T14:04:28.794Z",
-  "expiresAt": "2027-01-02T14:04:28.794Z",
-  "branch": "work/ias-private-inventory-e560e74c",
+  "claimedAt": "2027-01-02T14:10:09.793Z",
+  "heartbeatAt": "2027-01-02T14:10:09.793Z",
+  "expiresAt": "2027-01-02T14:55:09.793Z",
+  "checkpoint": {
+    "evidence": "Private G46 tree 080a63c580bff32b428bb3cf16f95ac510a5087d and rejected historical G44 a74231d8. No PR or remote source.",
+    "next": "Recheck held feeder only against current occupied and fitted evidence.",
+    "blocker": "No design change, supply, shared integration or approval."
+  },
+  "branch": "work/ias-private-feeder-e560e74c",
   "predecessor": {
-    "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
-    "generation": 45,
-    "branch": "work/ias-local-requal-e560e74c",
+    "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
+    "generation": 46,
+    "branch": "work/ias-private-inventory-e560e74c",
     "checkpoint": {
-      "evidence": "Private local only, no remote branch or PR. G43 replay on e560e74c, tree 040edc67abfde913de9fa8ed03cb825e14158476, durable local checkpoint SHA256 bd604ed0a6fc3233ac28446047dabfdb331d2ec46b75173dd5f31673c8d17784. Current direct dce5249462, receipt b4898b78999a1144921f4d2f7c80caf9a6b21e154f7d07573987e194740036c8. Three predecessor checks, replay, drift refusal, 15/15 and typecheck pass. G43/G44 originals retained at e74d5127/a74231d8 on work/giga-ias-independent-feeder-20261226.",
-      "next": "Preserve conditional local +125 only and G44 rejection. Coordinate IAS/HAD/STR/CCR before design edits, shared inventory, adoption or protected run. No independent supply established.",
-      "blocker": "Private candidate has nine unclassified consumer entries. No fitted or physical acceptance. G44 feeder remains held, 17.5 escape reserve and 185 mm low route deficit unchanged."
+      "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
+      "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
+      "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
     }
   },
   "recoverySource": {
-    "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
-    "generation": 45,
-    "branch": "work/ias-local-requal-e560e74c",
+    "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
+    "generation": 46,
+    "branch": "work/ias-private-inventory-e560e74c",
     "checkpoint": {
-      "evidence": "Private local only, no remote branch or PR. G43 replay on e560e74c, tree 040edc67abfde913de9fa8ed03cb825e14158476, durable local checkpoint SHA256 bd604ed0a6fc3233ac28446047dabfdb331d2ec46b75173dd5f31673c8d17784. Current direct dce5249462, receipt b4898b78999a1144921f4d2f7c80caf9a6b21e154f7d07573987e194740036c8. Three predecessor checks, replay, drift refusal, 15/15 and typecheck pass. G43/G44 originals retained at e74d5127/a74231d8 on work/giga-ias-independent-feeder-20261226.",
-      "next": "Preserve conditional local +125 only and G44 rejection. Coordinate IAS/HAD/STR/CCR before design edits, shared inventory, adoption or protected run. No independent supply established.",
-      "blocker": "Private candidate has nine unclassified consumer entries. No fitted or physical acceptance. G44 feeder remains held, 17.5 escape reserve and 185 mm low route deficit unchanged."
+      "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
+      "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
+      "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
     }
-  },
-  "checkpoint": {
-    "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
-    "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
-    "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
-  },
-  "releasedAt": "2027-01-02T14:04:28.794Z",
-  "releaseReason": "handoff"
+  }
 }
