@@ -9,8 +9,8 @@
     "label": "str-witness-20270102"
   },
   "claimedAt": "2027-01-02T10:53:45.582Z",
-  "heartbeatAt": "2027-01-02T10:53:45.582Z",
-  "expiresAt": "2027-01-02T11:38:45.582Z",
+  "heartbeatAt": "2027-01-02T10:59:12.978Z",
+  "expiresAt": "2027-01-02T11:44:12.978Z",
   "branch": "work/str-witness-g129-20270102",
   "predecessor": {
     "leaseId": "3b98548a-0d34-48ca-8f8a-94bc9b55e42f",
@@ -31,5 +31,10 @@
       "next": "Independent owner review before further work. No integration. Preserve previous studies.",
       "blocker": "Conditional only; actual fitted contact and signed whole-house support withheld. Carrier locked. No release."
     }
+  },
+  "checkpoint": {
+    "evidence": "G129 local witness correction on G128 6854d73f and main e560e74c. Eight red controls, 24 initial passes. Wider bore and smaller pin withdraw. Six raw changes refused. Three CLI checks passed.",
+    "next": "Close independent review findings on changing wrapper and undersized bearing extent. Validate revised input gates and retain exact local reconstruction.",
+    "blocker": "Conditional comparison only, no physical release. No source push or integration."
   }
 }
