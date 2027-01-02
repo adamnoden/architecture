@@ -9,8 +9,8 @@
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:57:37.132Z",
-  "heartbeatAt": "2027-01-02T17:57:37.132Z",
-  "expiresAt": "2027-01-02T18:57:37.132Z",
+  "heartbeatAt": "2027-01-02T18:01:00.838Z",
+  "expiresAt": "2027-01-02T19:01:00.838Z",
   "branch": "work/ade-local-draft-writes-g7",
   "note": "Manual private Plant companion and ridge presentation controls only. Preserve G6. No migration or publication.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
       "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
     }
+  },
+  "checkpoint": {
+    "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
+    "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
   }
 }
