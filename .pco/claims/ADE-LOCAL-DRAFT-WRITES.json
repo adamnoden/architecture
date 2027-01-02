@@ -9,8 +9,8 @@
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:42:06.530Z",
-  "heartbeatAt": "2027-01-02T17:42:06.530Z",
-  "expiresAt": "2027-01-02T18:42:06.530Z",
+  "heartbeatAt": "2027-01-02T17:47:22.290Z",
+  "expiresAt": "2027-01-02T18:47:22.290Z",
   "branch": "work/ade-local-draft-writes-g6",
   "note": "Assigned private engineering presentation and control regressions only. Preserve G5. No migration or publication.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
       "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
     }
+  },
+  "checkpoint": {
+    "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
+    "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
   }
 }
