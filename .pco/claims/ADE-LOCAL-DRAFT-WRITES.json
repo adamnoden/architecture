@@ -1,40 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
-  "generation": 7,
-  "state": "released",
-  "leaseId": "849c3ed2-0483-43aa-9e45-5344ac17a49e",
+  "generation": 8,
+  "state": "claimed",
+  "leaseId": "628a4174-11f3-42d5-9685-0a9a5a94aa04",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
-  "claimedAt": "2027-01-02T17:57:37.132Z",
-  "heartbeatAt": "2027-01-02T18:04:50.035Z",
-  "expiresAt": "2027-01-02T18:04:50.035Z",
-  "branch": "work/ade-local-draft-writes-g7",
-  "note": "Manual private Plant companion and ridge presentation controls only. Preserve G6. No migration or publication.",
+  "claimedAt": "2027-01-02T18:06:30.680Z",
+  "heartbeatAt": "2027-01-02T18:06:30.680Z",
+  "expiresAt": "2027-01-02T19:06:30.680Z",
+  "branch": "work/ade-local-draft-writes-g8",
+  "note": "Manual private eight-document source binding and historical stair comparator transition only. No native output changes, adoption or publication.",
   "predecessor": {
-    "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
-    "generation": 6,
-    "branch": "work/ade-local-draft-writes-g6",
+    "leaseId": "849c3ed2-0483-43aa-9e45-5344ac17a49e",
+    "generation": 7,
+    "branch": "work/ade-local-draft-writes-g7",
     "checkpoint": {
-      "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
-      "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
+      "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
+      "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
     }
   },
   "recoverySource": {
-    "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
-    "generation": 6,
-    "branch": "work/ade-local-draft-writes-g6",
+    "leaseId": "849c3ed2-0483-43aa-9e45-5344ac17a49e",
+    "generation": 7,
+    "branch": "work/ade-local-draft-writes-g7",
     "checkpoint": {
-      "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
-      "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
+      "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
+      "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
     }
-  },
-  "checkpoint": {
-    "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
-    "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
-  },
-  "releasedAt": "2027-01-02T18:04:50.035Z",
-  "releaseReason": "handoff"
+  }
 }
