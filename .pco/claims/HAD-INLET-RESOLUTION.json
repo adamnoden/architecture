@@ -1,43 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
-  "generation": 116,
-  "state": "released",
-  "leaseId": "33c8712f-02a3-4030-be58-6fde68619c67",
+  "generation": 117,
+  "state": "claimed",
+  "leaseId": "186bd6bd-299b-4f09-8107-b7127a0ae081",
   "holder": {
-    "kind": "codex",
-    "label": "had-stepped-bay-20261227"
+    "kind": "chatgpt",
+    "label": "ovid-had-dry-approach"
   },
-  "claimedAt": "2026-12-27T12:49:40.253Z",
-  "heartbeatAt": "2026-12-27T13:02:55.274Z",
-  "expiresAt": "2026-12-27T13:02:55.274Z",
-  "branch": "work/had-stepped-bay-20261227",
-  "note": "Owner-directed G115 successor; connector-only CAS fallback after canonical CLI TLS failure; isolated comparison; no adoption or protected integration.",
+  "claimedAt": "2027-01-02T14:30:31.466Z",
+  "heartbeatAt": "2027-01-02T14:30:31.466Z",
+  "expiresAt": "2027-01-02T15:15:31.466Z",
+  "checkpoint": {
+    "evidence": "Private additive HAD current-main diagnostic only, e560e74c. Preserve G116 22d5640f, prior rejection and owner gate.",
+    "next": "Measure folded approach and dry plan intersections on unchanged records, verify independent guard.",
+    "blocker": "No relocation, entry, grade qualification or owner decision."
+  },
+  "branch": "work/had-dry-approach-e560e74c",
   "predecessor": {
-    "leaseId": "2a13ecf6-c637-44c0-9e17-1327d4465097",
-    "generation": 115,
-    "branch": "work/had-detached-maintenance-20261226",
+    "leaseId": "33c8712f-02a3-4030-be58-6fde68619c67",
+    "generation": 116,
+    "branch": "work/had-stepped-bay-20261227",
     "checkpoint": {
-      "evidence": "Exact remote 5e9fb37c5fe508794fadf6472920b240d8917d76 tree 46131525d3af1d3da751f77f5d22ec0635196150; 26 G115 +26 G114 +16 native, typecheck, replay, eight blind images; issue checkpoints 8104774647 and 8104775031",
-      "next": "Owner decision: separate wet receiving and working territory or relocate cell; preserve folded approach and relocate dry host or explicitly reauthor full approach; coordinate with Wick",
-      "blocker": "Both expanded territories rejected: wet separated depth short 1222mm, receiver overlap; dry folded approach overlap and adverse crossing head short 875mm; site, pressure, fittings and professional evidence held"
+      "evidence": "Exact remote 22d5640f49b7db2a2f207a5399de5bbf0e1d87e6 tree 2c4c2177b655439e8259717f5f0293db5862c4f3; 14 G116 +14 native, exact G115/JSON/SVG/7 PNG replay, blind review; issue comments 8120945707 and 8120946060",
+      "next": "Owner decision: reserve independent local reachable release and receiving service territories, retaining house/Study windows, cold and protected route; stop footprint displacement.",
+      "blocker": "No-lift final tail −52.026mm; compact indoor full pull r≤25.987 or face west≥182.026, reach/platform fails; dry escape beyond source728, Study south band−14.5; site/fittings/support held."
     }
   },
   "recoverySource": {
-    "leaseId": "2a13ecf6-c637-44c0-9e17-1327d4465097",
-    "generation": 115,
-    "branch": "work/had-detached-maintenance-20261226",
+    "leaseId": "33c8712f-02a3-4030-be58-6fde68619c67",
+    "generation": 116,
+    "branch": "work/had-stepped-bay-20261227",
     "checkpoint": {
-      "evidence": "Exact remote 5e9fb37c5fe508794fadf6472920b240d8917d76 tree 46131525d3af1d3da751f77f5d22ec0635196150; 26 G115 +26 G114 +16 native, typecheck, replay, eight blind images; issue checkpoints 8104774647 and 8104775031",
-      "next": "Owner decision: separate wet receiving and working territory or relocate cell; preserve folded approach and relocate dry host or explicitly reauthor full approach; coordinate with Wick",
-      "blocker": "Both expanded territories rejected: wet separated depth short 1222mm, receiver overlap; dry folded approach overlap and adverse crossing head short 875mm; site, pressure, fittings and professional evidence held"
+      "evidence": "Exact remote 22d5640f49b7db2a2f207a5399de5bbf0e1d87e6 tree 2c4c2177b655439e8259717f5f0293db5862c4f3; 14 G116 +14 native, exact G115/JSON/SVG/7 PNG replay, blind review; issue comments 8120945707 and 8120946060",
+      "next": "Owner decision: reserve independent local reachable release and receiving service territories, retaining house/Study windows, cold and protected route; stop footprint displacement.",
+      "blocker": "No-lift final tail −52.026mm; compact indoor full pull r≤25.987 or face west≥182.026, reach/platform fails; dry escape beyond source728, Study south band−14.5; site/fittings/support held."
     }
-  },
-  "checkpoint": {
-    "evidence": "Exact remote 22d5640f49b7db2a2f207a5399de5bbf0e1d87e6 tree 2c4c2177b655439e8259717f5f0293db5862c4f3; 14 G116 +14 native, exact G115/JSON/SVG/7 PNG replay, blind review; issue comments 8120945707 and 8120946060",
-    "next": "Owner decision: reserve independent local reachable release and receiving service territories, retaining house/Study windows, cold and protected route; stop footprint displacement.",
-    "blocker": "No-lift final tail −52.026mm; compact indoor full pull r≤25.987 or face west≥182.026, reach/platform fails; dry escape beyond source728, Study south band−14.5; site/fittings/support held."
-  },
-  "releasedAt": "2026-12-27T13:02:55.274Z",
-  "releaseReason": "handoff"
+  }
 }
