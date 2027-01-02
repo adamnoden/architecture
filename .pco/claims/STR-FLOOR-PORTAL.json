@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 128,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "3b98548a-0d34-48ca-8f8a-94bc9b55e42f",
   "holder": {
     "kind": "chatgpt",
     "label": "str-labels-20270102"
   },
   "claimedAt": "2027-01-02T10:41:10.121Z",
-  "heartbeatAt": "2027-01-02T10:47:26.774Z",
-  "expiresAt": "2027-01-02T11:32:26.774Z",
+  "heartbeatAt": "2027-01-02T10:47:46.162Z",
+  "expiresAt": "2027-01-02T10:47:46.162Z",
   "checkpoint": {
     "evidence": "G128 private local drawing only 6854d73f39617c9d0706d2c5a06ab1cb29cda1a6 from G127 d9677a3b on e560e74c. Durable owner manifest 79ab202902d3493e04e7b67b9f7a7c449bca8778377c89a046c6d84adc0acf3f. 5623 files reproduced; 16 focused and four renderer checks; fresh blind visual QA.",
     "next": "Independent owner review before further work. No integration. Preserve previous studies.",
@@ -36,5 +36,7 @@
       "next": "Independent drawing review before any further authorized work. Unmeasured trial only, carrier locked, no pin release.",
       "blocker": "No integration. Actual fitted support, physical resistance and release remain withheld."
     }
-  }
+  },
+  "releasedAt": "2027-01-02T10:47:46.162Z",
+  "releaseReason": "handoff"
 }
