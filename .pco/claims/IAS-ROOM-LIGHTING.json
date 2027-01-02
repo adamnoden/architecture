@@ -9,12 +9,12 @@
     "label": "ovid-ias-feeder-reuse"
   },
   "claimedAt": "2027-01-02T14:24:05.423Z",
-  "heartbeatAt": "2027-01-02T14:24:05.423Z",
-  "expiresAt": "2027-01-02T15:09:05.423Z",
+  "heartbeatAt": "2027-01-02T14:25:27.544Z",
+  "expiresAt": "2027-01-02T15:10:27.544Z",
   "checkpoint": {
-    "evidence": "Private G48 0afc0b95 retained. Isolated source consistency only.",
-    "next": "Protect historical roles and verify parent record on reuse, regress both failures.",
-    "blocker": "Held comparison only, no design change, shared integration or authority."
+    "evidence": "Private G49 on reconstructed 0afc0b95. Both failures reproduced on G48. Corrected parent omission and raw drift refusal and recovery, no leaked role reference, same-process challenge passed.",
+    "next": "Confirm production replay, exact identity-only outputs, tests and reconstruction.",
+    "blocker": "Held independent feeder only. No adoption or shared work."
   },
   "branch": "work/ias-feeder-reuse-e560e74c",
   "predecessor": {
