@@ -9,12 +9,12 @@
     "label": "ovid-ias-feeder-guard"
   },
   "claimedAt": "2027-01-02T14:16:29.984Z",
-  "heartbeatAt": "2027-01-02T14:16:29.984Z",
-  "expiresAt": "2027-01-02T15:01:29.984Z",
+  "heartbeatAt": "2027-01-02T14:18:43.344Z",
+  "expiresAt": "2027-01-02T15:03:43.344Z",
   "checkpoint": {
-    "evidence": "Private held G47 e05ee2b9 confirmed. Plan metadata and historical lineage guard only. No design or shared changes.",
-    "next": "Test overhead void classification and exact STR source roles in isolation.",
-    "blocker": "Rejected feeder, no structural authority, no adoption."
+    "evidence": "Private IAS guard only, G47 reproduced 6/6 after missing layout_family and false ground footprint under void. New exact seven-role check and plan-only label, 5/5 geometry controls.",
+    "next": "Verify negative controls, receipt and SVG, isolated reconstruction and handoff.",
+    "blocker": "Feeder remains rejected. No shared or design changes, structural qualification or physical approval."
   },
   "branch": "work/ias-feeder-guard-e560e74c",
   "predecessor": {
