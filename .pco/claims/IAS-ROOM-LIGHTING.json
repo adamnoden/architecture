@@ -9,12 +9,12 @@
     "label": "ovid-ias-feeder-guard"
   },
   "claimedAt": "2027-01-02T14:16:29.984Z",
-  "heartbeatAt": "2027-01-02T14:18:43.344Z",
-  "expiresAt": "2027-01-02T15:03:43.344Z",
+  "heartbeatAt": "2027-01-02T14:20:24.315Z",
+  "expiresAt": "2027-01-02T15:05:24.315Z",
   "checkpoint": {
-    "evidence": "Private IAS guard only, G47 reproduced 6/6 after missing layout_family and false ground footprint under void. New exact seven-role check and plan-only label, 5/5 geometry controls.",
-    "next": "Verify negative controls, receipt and SVG, isolated reconstruction and handoff.",
-    "blocker": "Feeder remains rejected. No shared or design changes, structural qualification or physical approval."
+    "evidence": "Private G48 only on e560e74c plus G47, 6 IAS paths. Verified 5593-file tree 0afc0b95fbcc7965ff2e3f935c8e69a284bfaf16. Durable local SHA256 bfe4e162fab12d7ef6f80bcf08be6e78fc749507f726b68c0098a25110bdcb1d. Receipt 23b466189db4869cca13a9440923f0ba4e9c2dfd2f715d9b5c17e3d79032db4d. 19/19 + inventory test, typecheck, integrity, omission and actual drift refusal. Seven planar labels only, SVG Result token only. No source push or PR.",
+    "next": "Preserve rejection and historical STR divergence. Coordinate IAS HAD STR CCR before design change, shared integration or protected execution.",
+    "blocker": "No actual independent supply, support, release or acceptance. Entrance and route holds remain."
   },
   "branch": "work/ias-feeder-guard-e560e74c",
   "predecessor": {
