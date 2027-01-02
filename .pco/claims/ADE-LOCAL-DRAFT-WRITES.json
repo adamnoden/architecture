@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 5,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:18:03.567Z",
-  "heartbeatAt": "2027-01-02T17:34:22.304Z",
-  "expiresAt": "2027-01-02T19:04:22.304Z",
+  "heartbeatAt": "2027-01-02T17:34:43.116Z",
+  "expiresAt": "2027-01-02T17:34:43.116Z",
   "branch": "work/ade-local-draft-writes-g5",
   "note": "Manual private engineering recovery guard correction only. Preserve G4. No migration or publication.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
     "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
-  }
+  },
+  "releasedAt": "2027-01-02T17:34:43.116Z",
+  "releaseReason": "handoff"
 }
