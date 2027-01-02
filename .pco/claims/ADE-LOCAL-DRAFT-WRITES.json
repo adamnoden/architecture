@@ -9,8 +9,8 @@
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:18:03.567Z",
-  "heartbeatAt": "2027-01-02T17:18:03.567Z",
-  "expiresAt": "2027-01-02T18:48:03.567Z",
+  "heartbeatAt": "2027-01-02T17:23:46.054Z",
+  "expiresAt": "2027-01-02T18:53:46.054Z",
   "branch": "work/ade-local-draft-writes-g5",
   "note": "Manual private engineering recovery guard correction only. Preserve G4. No migration or publication.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "Private four-path delta over G3 on 880be291 reconstructed locally. Chromium two-tab, lock, replacement, 24 rejection, storage recovery, typecheck and focused CCR role checks passed. Eight old documents correctly refuse.",
       "next": "Independent review before coordinated CCR, STR and RWT migration, historical transition and full native and downstream requalification. Keep planned. No source published."
     }
+  },
+  "checkpoint": {
+    "evidence": "Private G5 recovery guard delta over G4 preserved. Shared helper omission and mutation, fresh steel bindings and eight stale document refusals verified.",
+    "next": "Complete focused browser checks and verify exact private reconstruction. No saved migration or publication."
   }
 }
