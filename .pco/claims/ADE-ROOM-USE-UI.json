@@ -9,11 +9,11 @@
     "label": "ovid-private-study-worker-20270102"
   },
   "claimedAt": "2027-01-02T12:18:30.156Z",
-  "heartbeatAt": "2027-01-02T12:18:30.156Z",
-  "expiresAt": "2027-01-02T13:03:30.156Z",
+  "heartbeatAt": "2027-01-02T12:20:53.013Z",
+  "expiresAt": "2027-01-02T13:05:53.013Z",
   "checkpoint": {
-    "evidence": "Clean e560e74c; G8 released; original #1873 0f26d2d7 and stacked draft #1876 47879e7b retained.",
-    "next": "Reproduce obsolete failure after kept export and chooser cancellation on current private source."
+    "evidence": "e560e74c private Study original Chromium 154 reproduces late stale worker errors after verified kept export and cancelled chooser, native revision d825b21b. Live error and recovery confirmed. #1873 and #1876 remain separate.",
+    "next": "Guard obsolete ticket failure and verify current main private replay, local checks and independent review; no release admission."
   },
   "note": "Directed private current-main Study stale-error correction only. Preserve #1873 and #1876 unchanged. No public admission or integration.",
   "predecessor": {
