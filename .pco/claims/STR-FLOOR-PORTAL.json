@@ -9,8 +9,8 @@
     "label": "str-current-verification-20270102"
   },
   "claimedAt": "2027-01-02T10:14:19.000Z",
-  "heartbeatAt": "2027-01-02T10:14:19.000Z",
-  "expiresAt": "2027-01-02T11:44:19.000Z",
+  "heartbeatAt": "2027-01-02T10:17:10.000Z",
+  "expiresAt": "2027-01-02T11:47:10.000Z",
   "branch": "work/str-floor-current-g126-20270102",
   "note": "Explicit private current-source requalification only. G124 and G125 preserved. No publication, integration or release authority.",
   "predecessor": {
@@ -31,5 +31,10 @@
       "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
       "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
     }
+  },
+  "checkpoint": {
+    "evidence": "G126 private verification only at e560e74c. Original G124 and G125 preserved. Local tree 15622f203f48423a0a4d2bce3d4c86a00574ce55. 92 upstream controls passed. Reproduced all four current producer outputs, separate access unchanged. Five identity-only positive pin deltas. No push.",
+    "next": "Verify current assembly adversaries, native floor and refusal. Preserve diagnostic owner result, no integration.",
+    "blocker": "Independent requalification and actual fitted support remain outstanding. Carrier locked."
   }
 }
