@@ -9,11 +9,12 @@
     "label": "ovid-private-study-worker-20270102"
   },
   "claimedAt": "2027-01-02T12:18:30.156Z",
-  "heartbeatAt": "2027-01-02T12:20:53.013Z",
-  "expiresAt": "2027-01-02T13:05:53.013Z",
+  "heartbeatAt": "2027-01-02T12:23:58.777Z",
+  "expiresAt": "2027-01-02T13:08:58.777Z",
   "checkpoint": {
-    "evidence": "e560e74c private Study original Chromium 154 reproduces late stale worker errors after verified kept export and cancelled chooser, native revision d825b21b. Live error and recovery confirmed. #1873 and #1876 remain separate.",
-    "next": "Guard obsolete ticket failure and verify current main private replay, local checks and independent review; no release admission."
+    "evidence": "Private Study worker comparison only on e560e74c. Original obsolete errors after kept export and chooser cancellation reproduced; corrected current failure, recovery, receipt and checkpoint controls pass. Local reconstructed tree ef81ddc176060c9d553b9756baaebb9cc5fce897, 5567 identities. Chromium 154 lifecycle, draft, Bath four pins and reload, 15 focused tests and tsc pass. Independent internal review narrow pass. No remote candidate.",
+    "next": "Preserve #1873 0f26d2d7 and stacked #1876 47879e7b independently. Future authorised owner must review private comparison against fresh main under new live lease before any integration.",
+    "blocker": "Manual UI remains open. No Study Pages admission, CI retry, PR or merge authorised for this private checkpoint."
   },
   "note": "Directed private current-main Study stale-error correction only. Preserve #1873 and #1876 unchanged. No public admission or integration.",
   "predecessor": {
