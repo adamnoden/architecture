@@ -9,8 +9,8 @@
     "label": "ovid-private-study-deadline-20270102"
   },
   "claimedAt": "2027-01-02T12:29:49.657Z",
-  "heartbeatAt": "2027-01-02T12:33:12.505Z",
-  "expiresAt": "2027-01-02T13:18:12.505Z",
+  "heartbeatAt": "2027-01-02T12:35:47.311Z",
+  "expiresAt": "2027-01-02T13:20:47.311Z",
   "predecessor": {
     "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
     "generation": 9,
@@ -32,8 +32,8 @@
     }
   },
   "checkpoint": {
-    "evidence": "Private Study deadline tests on e560e74c plus verified G9. Chromium 154 timeout, retry, overlapping reviews, stale errors and stalled delivery pass. Independent review and reconstruction pending.",
-    "next": "Verify local private reconstruction and release by handoff. Retain prior branches and public closure.",
-    "blocker": "No publication, PR, CI or integration authorised."
+    "evidence": "Private Study only, e560e74c and G9 preserved. Rebuilt from both, 5567 files tree 9635f406162950ca80ba96311a2fde29335509d9. Chromium 154 deadline, overlapping requests, silent loss, stalled delivery, malformed replies including independent boxed-state finding, retry, export, lifecycle and Bath four pins pass. 15 focused tests and tsc pass. Internal review source hold resolved.",
+    "next": "Preserve separate 1873 and 1876 heads. Review private checkpoint against fresh main under new authorised ownership before integration.",
+    "blocker": "Manual UI remains open. No public Study admission, hosted validation, push or merge authorised."
   }
 }
