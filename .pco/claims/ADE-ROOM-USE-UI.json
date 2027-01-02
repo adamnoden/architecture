@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 9,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-private-study-worker-20270102"
   },
   "claimedAt": "2027-01-02T12:18:30.156Z",
-  "heartbeatAt": "2027-01-02T12:23:58.777Z",
-  "expiresAt": "2027-01-02T13:08:58.777Z",
+  "heartbeatAt": "2027-01-02T12:25:12.013Z",
+  "expiresAt": "2027-01-02T12:25:12.013Z",
   "checkpoint": {
     "evidence": "Private Study worker comparison only on e560e74c. Original obsolete errors after kept export and chooser cancellation reproduced; corrected current failure, recovery, receipt and checkpoint controls pass. Local reconstructed tree ef81ddc176060c9d553b9756baaebb9cc5fce897, 5567 identities. Chromium 154 lifecycle, draft, Bath four pins and reload, 15 focused tests and tsc pass. Independent internal review narrow pass. No remote candidate.",
     "next": "Preserve #1873 0f26d2d7 and stacked #1876 47879e7b independently. Future authorised owner must review private comparison against fresh main under new live lease before any integration.",
@@ -38,5 +38,7 @@
       "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
       "blocker": "Original full CI still pending, actual main advanced; #1876 stacked draft only, no competing merge. New proposed geometry source not canonically registered/admitted. Public gates remain off."
     }
-  }
+  },
+  "releasedAt": "2027-01-02T12:25:12.013Z",
+  "releaseReason": "handoff"
 }
