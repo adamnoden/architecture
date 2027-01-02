@@ -64,3 +64,70 @@ file consumption, Restore and all history writes. Wrong protocol, stale
 revision, empty response, redirect, disconnect and offline review all failed
 closed. All four Family Bath file hashes matched and its actual door edit
 survived reload. These observations cover this private build only.
+
+## Private engine harness: room use and joined-wall comparison
+
+The editable path is still the one admitted room-use intent, not a wall
+editor or an occupied-house authoring operation. The native build reads the
+Georgian snapshot and current saved working-house comparison through
+`prepareRoomUseComparison`. Study and Cloak retain their room IDs and nominal
+reservations. The browser worker executes `compileRoomUseSchedule` and
+`compileRoomUseEvidence`; the response is checked against the requested
+source revision, intent and recomputed schedule/evidence before it is painted
+or allowed to enter the lock-backed local history. The current and proposed
+compiler receipts and nominal reservation table expose the actual output.
+Reading-room use withdraws the four existing Study-specific comparison
+receipts; a kept Study remains a comparison, not an accepted installation.
+
+The separate **Run read-only geometry comparison** action consumes the
+registered private CCR joined-wall transaction from [#1868](https://github.com/adamnoden/architecture/pull/1868).
+It replays one fixed 100 mm move of `GROUND/cloak-south` against a transient
+candidate with three incident walls and both adjacent room reservations.
+It runs the ordinary-parser rejection and the adverse aperture rejection,
+derives the seven atomic changes and dependency effects, and renders the
+before/after ground plans in the browser using the existing compiler. It
+checks the exact scene hashes, transaction receipts and SVG bytes against
+native build-time compilation before revealing either drawing. Full native
+candidate diagnostics, hosted-opening controls and unchanged upper scene are
+separate from the browser's nominal geometry calculation. No geometry
+transaction can enter the Study room-use draft, its history or portable file.
+The shared compiler, accepted house, public Family Bath editor, website gate
+and release pins are not modified.
+
+For a disposable exact private build (from the repository root), use the
+fresh directories above and also run these new independent replays. The
+cold calculation does not import either the UI or its build adapter. It
+compares actual browser receipts and drawings to the direct compiler and
+retains outputs only in the explicitly provided private directory. The
+worker-race replay reverses delivery of two authentic worker responses,
+then separately corrupts the source revision of one genuine response to
+check rejection and authentic recovery. Neither test changes existing
+protected replays or publishes draft art.
+
+```sh
+PUPPETEER_EXECUTABLE_PATH=/path/to/chrome node --import tsx project/ade/private-study/engine-proof-replay.mjs "$out/evidence" "$out/artifact"
+PUPPETEER_EXECUTABLE_PATH=/path/to/chrome node project/ade/private-study/worker-race-replay.mjs "$out/artifact"
+PUPPETEER_EXECUTABLE_PATH=/path/to/chrome node project/ade/private-study/draft-replay.mjs "$out/artifact"
+```
+
+Public joined-wall authoring would require a new independently admitted
+source-bound geometry transaction, including persistent snapshot identity,
+revision/portability and undo/redo semantics, dependency invalidation and
+independent browser acceptance. Fitted, occupied-service, water and
+structural applicability must be derived for the changed candidate or remain
+withheld. This bounded comparison does not admit that capability, public
+Study release, or public verification.
+
+A lighter isolated diagnostic exercises the identical joined-wall browser
+module without the occupied Study comparison. It is useful when the native
+occupied-model adapter cannot build on the available executor, but is not
+proof of the integrated entry, worker or draft lifecycle:
+
+```sh
+PUPPETEER_EXECUTABLE_PATH=/path/to/chrome node --import tsx project/ade/private-study/joined-wall-browser-replay.mjs "$out/joined-diagnostic"
+```
+
+It supplies actual Georgian source to the browser (not a native receipt),
+compares the actual browser result to the native candidate, and records both
+SVGs, receipt and source/output digests and a diagnostic screenshot. The
+integrated build and replays above are still required separately.

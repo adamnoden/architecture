@@ -62,3 +62,16 @@ pre { background: #eef1e9; font-size: .75rem; padding: .7rem; white-space: pre-w
 @media (max-width: 490px) {
   .evidence-table thead th:first-child { width: 41%; }
 }
+#current-dimensions td:nth-child(2), #joined-wall-changes td { font-variant-numeric: tabular-nums; }
+#current-dimensions small, #joined-wall-changes small { display: block; color: #4e5e55; font-weight: 400; }
+.joined-comparison { margin-top: 18px; }
+.joined-comparison h3 { margin: 1rem 0 .35rem; font-size: 1rem; }
+.joined-figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.joined-figures figure { margin: 0; min-width: 0; }
+.joined-figures img { display: block; width: 100%; height: auto; }
+.joined-figures figcaption { font-size: .88rem; text-align: center; color: #4e5e55; }
+.table-scroll { overflow-x: auto; }
+#joined-wall-changes { min-width: 450px; }
+#joined-wall-controls, #joined-wall-holds, #joined-wall-status { font-size: .9rem; }
+#joined-wall-holds { color: #832e24; }
+@media (max-width: 600px) { .joined-figures { grid-template-columns: minmax(0, 1fr); } }
