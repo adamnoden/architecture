@@ -1,42 +1,39 @@
 {
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
-  "generation": 126,
-  "state": "released",
-  "leaseId": "706032cd-cc0d-4165-a49d-feed1b16ec77",
+  "generation": 127,
+  "state": "claimed",
+  "leaseId": "b88d45f5-652c-472c-8b79-ae2679bfefd8",
   "holder": {
     "kind": "chatgpt",
-    "label": "str-current-verification-20270102"
+    "label": "str-sheet-qa-20270102"
   },
-  "claimedAt": "2027-01-02T10:14:19.000Z",
-  "heartbeatAt": "2027-01-02T10:20:14.000Z",
-  "expiresAt": "2027-01-02T10:20:14.000Z",
-  "branch": "work/str-floor-current-g126-20270102",
-  "note": "Explicit private current-source requalification only. G124 and G125 preserved. No publication, integration or release authority.",
+  "claimedAt": "2027-01-02T10:32:38.186Z",
+  "heartbeatAt": "2027-01-02T10:32:38.186Z",
+  "expiresAt": "2027-01-02T11:17:38.186Z",
+  "checkpoint": {
+    "evidence": "G126 released private tree 15622f203f48423a0a4d2bce3d4c86a00574ce55 on e560e74c, durable reconstruction verified",
+    "next": "Correct four sheet labels and verify local rendering only, no publication or release authority"
+  },
+  "branch": "work/str-sheet-g127-20270102",
   "predecessor": {
-    "leaseId": "3efbf224-61f2-4031-9274-255b861844f5",
-    "generation": 125,
+    "leaseId": "706032cd-cc0d-4165-a49d-feed1b16ec77",
+    "generation": 126,
+    "branch": "work/str-floor-current-g126-20270102",
     "checkpoint": {
-      "evidence": "Preserved 8579653091e120a3737bc02e7e1b37f483ee61cc. Bounded 8-path patch SHA256 3311fd96ecfcf017a30769edce78cb8da738185cb5a305b85f6d5a28a44c6344. Review ZIP SHA256 f4f8df3cf0aef16ea253ebc2ec1d2d937155eefe3b34fa33a5b08e724b779015. G124 isolated 19 tests and exported helper 1 synthetic positive 12 refusals. 398 shaft drawing refused.",
-      "next": "Recover exact owner-held G125 private packet from originating Work. Verify independent exact assembly and native tests, then reconcile current upstream before any PR.",
-      "blocker": "Review transfer unconfirmed. No current-source qualification or full assembly. P44, signed coupled motion and continuous fitted witness missing. Carrier locked."
+      "evidence": "G126 private comparison e560e74c + original G124 57 + G125 3311fd96. Local only 8340b0af8c0f8163567f6e80961e2568469c8065 tree 15622f203f48423a0a4d2bce3d4c86a00574ce55. Owner result checksums c4a58a616449bf821e632d93df40d0d564f9d015cff6cd4677a33dbea22740a4. 92 upstream, 10 assembly, 6 native, 24 consumers all passed no skips. 6 raw mutations rejected. Floor and source current, carrier locked.",
+      "next": "Independent review of private successor and fresh authorization before further work. No integration. Preserve G124 and G125.",
+      "blocker": "Private local evidence only, no remote source. Actual fitted capture, signed coupled support and release withheld."
     }
   },
   "recoverySource": {
-    "leaseId": "d42b1d39-4518-4a5a-96f8-1e920e793779",
-    "generation": 124,
-    "branch": "work/str-court-east-two-head-renewal-20261226",
+    "leaseId": "706032cd-cc0d-4165-a49d-feed1b16ec77",
+    "generation": 126,
+    "branch": "work/str-floor-current-g126-20270102",
     "checkpoint": {
-      "evidence": "https://github.com/adamnoden/architecture/issues/1103#issuecomment-8093085067 exact 8579653091e120a3737bc02e7e1b37f483ee61cc tree d5b95e4e954809b0569c3730c0fed1fcccccd8f0; predecessor 353/353 ordinary, final 62/62 focused + 7/7 native, 6 exact replay/drawing, typecheck/repo; no PR/CI/merge",
-      "next": "Wick review exact source; qualify real R2/P44 positive rail-web capture independent access and cap reinforcement, actual coupled signed whole-house/thermal law and continuous XYZ R2/R1 contact witness; no pin release",
-      "blocker": "Actual positive independent R2 and R1 support, site/cap resistance, signed coupled whole-house/thermal movement, co-jig/actual loaded fitted contact absent. Conditional standby 0.525547 mm; old independent worst fitted axis -0.108698 mm. Lock engaged."
+      "evidence": "G126 private comparison e560e74c + original G124 57 + G125 3311fd96. Local only 8340b0af8c0f8163567f6e80961e2568469c8065 tree 15622f203f48423a0a4d2bce3d4c86a00574ce55. Owner result checksums c4a58a616449bf821e632d93df40d0d564f9d015cff6cd4677a33dbea22740a4. 92 upstream, 10 assembly, 6 native, 24 consumers all passed no skips. 6 raw mutations rejected. Floor and source current, carrier locked.",
+      "next": "Independent review of private successor and fresh authorization before further work. No integration. Preserve G124 and G125.",
+      "blocker": "Private local evidence only, no remote source. Actual fitted capture, signed coupled support and release withheld."
     }
-  },
-  "checkpoint": {
-    "evidence": "G126 private comparison e560e74c + original G124 57 + G125 3311fd96. Local only 8340b0af8c0f8163567f6e80961e2568469c8065 tree 15622f203f48423a0a4d2bce3d4c86a00574ce55. Owner result checksums c4a58a616449bf821e632d93df40d0d564f9d015cff6cd4677a33dbea22740a4. 92 upstream, 10 assembly, 6 native, 24 consumers all passed no skips. 6 raw mutations rejected. Floor and source current, carrier locked.",
-    "next": "Independent review of private successor and fresh authorization before further work. No integration. Preserve G124 and G125.",
-    "blocker": "Private local evidence only, no remote source. Actual fitted capture, signed coupled support and release withheld."
-  },
-  "releasedAt": "2027-01-02T10:20:14.000Z",
-  "releaseReason": "handoff"
+  }
 }
