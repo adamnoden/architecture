@@ -1,31 +1,23 @@
 {
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
-  "generation": 9,
-  "state": "released",
-  "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
+  "generation": 10,
+  "state": "claimed",
+  "leaseId": "f63d57b1-6e7b-41f4-bdd5-1a0450e844d2",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-private-study-worker-20270102"
+    "label": "ovid-private-study-deadline-20270102"
   },
-  "claimedAt": "2027-01-02T12:18:30.156Z",
-  "heartbeatAt": "2027-01-02T12:25:12.013Z",
-  "expiresAt": "2027-01-02T12:25:12.013Z",
-  "checkpoint": {
-    "evidence": "Private Study worker comparison only on e560e74c. Original obsolete errors after kept export and chooser cancellation reproduced; corrected current failure, recovery, receipt and checkpoint controls pass. Local reconstructed tree ef81ddc176060c9d553b9756baaebb9cc5fce897, 5567 identities. Chromium 154 lifecycle, draft, Bath four pins and reload, 15 focused tests and tsc pass. Independent internal review narrow pass. No remote candidate.",
-    "next": "Preserve #1873 0f26d2d7 and stacked #1876 47879e7b independently. Future authorised owner must review private comparison against fresh main under new live lease before any integration.",
-    "blocker": "Manual UI remains open. No Study Pages admission, CI retry, PR or merge authorised for this private checkpoint."
-  },
-  "note": "Directed private current-main Study stale-error correction only. Preserve #1873 and #1876 unchanged. No public admission or integration.",
+  "claimedAt": "2027-01-02T12:29:49.657Z",
+  "heartbeatAt": "2027-01-02T12:29:49.657Z",
+  "expiresAt": "2027-01-02T13:14:49.657Z",
   "predecessor": {
-    "leaseId": "e615697b-5b53-4c01-819b-7439992e5035",
-    "generation": 8,
-    "branch": "work/ade-stale-error-20261225",
-    "pr": 1876,
+    "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
+    "generation": 9,
     "checkpoint": {
-      "evidence": "Exact #1873 0f26d2d7 unchanged, protected run 51778504970 four jobs passed/full health running. #1876 stacked draft exact 47879e7b tree 38972a246e: actual old/fixed export and chooser Chrome proof, original Bath four pins, existing worker/lifecycle/draft replays and full tsc PASS. Proposed separate persistent comparison ed53d4fc tree 2564ae88, canonical registration handoff issue #1878, no compiler/registry changes: native 4/4, two actual Chrome passes, six independent cold-native exact phases, full tsc PASS; archive 19a3b062c88b4669f7d27c36c105cfcf9a8c428aee5cb169384d045b6ebb010f. Wick #1871 merged, live main 0d9940a8; disjoint twelve added CI-shadow files.",
-      "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
-      "blocker": "Original full CI still pending, actual main advanced; #1876 stacked draft only, no competing merge. New proposed geometry source not canonically registered/admitted. Public gates remain off."
+      "evidence": "Private Study worker comparison only on e560e74c. Original obsolete errors after kept export and chooser cancellation reproduced; corrected current failure, recovery, receipt and checkpoint controls pass. Local reconstructed tree ef81ddc176060c9d553b9756baaebb9cc5fce897, 5567 identities. Chromium 154 lifecycle, draft, Bath four pins and reload, 15 focused tests and tsc pass. Independent internal review narrow pass. No remote candidate.",
+      "next": "Preserve #1873 0f26d2d7 and stacked #1876 47879e7b independently. Future authorised owner must review private comparison against fresh main under new live lease before any integration.",
+      "blocker": "Manual UI remains open. No Study Pages admission, CI retry, PR or merge authorised for this private checkpoint."
     }
   },
   "recoverySource": {
@@ -38,7 +30,5 @@
       "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
       "blocker": "Original full CI still pending, actual main advanced; #1876 stacked draft only, no competing merge. New proposed geometry source not canonically registered/admitted. Public gates remain off."
     }
-  },
-  "releasedAt": "2027-01-02T12:25:12.013Z",
-  "releaseReason": "handoff"
+  }
 }
