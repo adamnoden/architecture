@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "STR-FLOOR-PORTAL",
   "generation": 129,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "b5287738-e0bc-414b-83b8-9fd415b5d61b",
   "holder": {
     "kind": "chatgpt",
     "label": "str-witness-20270102"
   },
   "claimedAt": "2027-01-02T10:53:45.582Z",
-  "heartbeatAt": "2027-01-02T11:02:19.786Z",
-  "expiresAt": "2027-01-02T11:47:19.786Z",
+  "heartbeatAt": "2027-01-02T11:02:38.201Z",
+  "expiresAt": "2027-01-02T11:02:38.201Z",
   "branch": "work/str-witness-g129-20270102",
   "predecessor": {
     "leaseId": "3b98548a-0d34-48ca-8f8a-94bc9b55e42f",
@@ -36,5 +36,7 @@
     "evidence": "G129 private comparison b650975b043c5051a4e1534524bbbc15afa5371b on G128 6854d73f and main e560e74c. Local owner manifest efc5cdc29eb1e57ea6228a8c56ad2d0639854f79483b071086c8d2012a22b652. Rebuilt all 5623. Witness 26, assembly 12 leaves, 6 source refusals, three CLI checks. Independent private review accepted bounded correction.",
     "next": "Keep rejected comparison separate. Owner review and fresh authority required for any integration and full validation.",
     "blocker": "Open lifecycle. Absent actual protected witness, fitted route and signed whole-house evidence. Carrier locked; no physical acceptance or release."
-  }
+  },
+  "releasedAt": "2027-01-02T11:02:38.201Z",
+  "releaseReason": "handoff"
 }
