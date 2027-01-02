@@ -2,19 +2,21 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 1,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "caf2ba9d-dcad-420d-ae22-45545ec5b53d",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-registry"
   },
   "claimedAt": "2027-01-02T15:07:18.511Z",
-  "heartbeatAt": "2027-01-02T15:07:18.511Z",
-  "expiresAt": "2027-01-02T19:07:18.511Z",
+  "heartbeatAt": "2027-01-02T16:25:28.689Z",
+  "expiresAt": "2027-01-02T16:25:28.689Z",
   "checkpoint": {
     "evidence": "Decision #1958 reviewed tree 2ccbd71f, both prerequisites complete, absent claim and history.",
     "next": "Register only the manual ADE/CCR packet. Require exact validation and preflight before merge and handoff."
   },
   "branch": "work/ade-local-draft-writes-g1",
-  "note": "#1958 registry only at e560e74c. Temporary fail-closed dispatch acknowledged."
+  "note": "#1958 registry only at e560e74c. Temporary fail-closed dispatch acknowledged.",
+  "releasedAt": "2027-01-02T16:25:28.689Z",
+  "releaseReason": "handoff"
 }
