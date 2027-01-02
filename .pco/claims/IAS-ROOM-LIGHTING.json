@@ -9,12 +9,12 @@
     "label": "ovid-ias-private-feeder"
   },
   "claimedAt": "2027-01-02T14:10:09.793Z",
-  "heartbeatAt": "2027-01-02T14:10:09.793Z",
-  "expiresAt": "2027-01-02T14:55:09.793Z",
+  "heartbeatAt": "2027-01-02T14:12:20.542Z",
+  "expiresAt": "2027-01-02T14:57:20.542Z",
   "checkpoint": {
-    "evidence": "Private G46 tree 080a63c580bff32b428bb3cf16f95ac510a5087d and rejected historical G44 a74231d8. No PR or remote source.",
-    "next": "Recheck held feeder only against current occupied and fitted evidence.",
-    "blocker": "No design change, supply, shared integration or approval."
+    "evidence": "Private G47 e560e74c plus reconstructed 5579-path G46 080a63c5 and G44 replay. Prior guard refused. New 77360f30, tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. No PR or shared changes.",
+    "next": "Finish negative and exact evidence checks and local reconstruction.",
+    "blocker": "Held feeder only. No actual supply, structural, operational or physical approval."
   },
   "branch": "work/ias-private-feeder-e560e74c",
   "predecessor": {
