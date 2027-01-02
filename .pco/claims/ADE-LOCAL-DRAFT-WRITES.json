@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 3,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "cac54d00-cbd8-4167-80a0-edcc39a77e08",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-plan-history"
   },
   "claimedAt": "2027-01-02T16:42:55.128Z",
-  "heartbeatAt": "2027-01-02T16:47:11.493Z",
-  "expiresAt": "2027-01-02T17:32:11.493Z",
+  "heartbeatAt": "2027-01-02T16:47:32.111Z",
+  "expiresAt": "2027-01-02T16:47:32.111Z",
   "branch": "work/ade-local-draft-writes-g3",
   "note": "Explicit manual private generic history restoration and draft consistency only. No shared worker, engineering or integration.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "Private generic history correction only on 880be291. G2 red, G3 green, eight Chromium cases and exact local reconstruction. Fresh history verified, persisted restores unverified.",
     "next": "Private review. Keep planned and retain separate substituted-reply hold. No shared or engineering change without coordination."
-  }
+  },
+  "releasedAt": "2027-01-02T16:47:32.111Z",
+  "releaseReason": "handoff"
 }
