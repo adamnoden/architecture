@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 46,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-private-ias-inventory"
   },
   "claimedAt": "2027-01-02T13:59:24.731Z",
-  "heartbeatAt": "2027-01-02T14:04:09.091Z",
-  "expiresAt": "2027-01-02T14:49:09.091Z",
+  "heartbeatAt": "2027-01-02T14:04:28.794Z",
+  "expiresAt": "2027-01-02T14:04:28.794Z",
   "branch": "work/ias-private-inventory-e560e74c",
   "predecessor": {
     "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
@@ -36,5 +36,7 @@
     "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
     "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
     "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
-  }
+  },
+  "releasedAt": "2027-01-02T14:04:28.794Z",
+  "releaseReason": "handoff"
 }
