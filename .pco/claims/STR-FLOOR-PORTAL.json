@@ -9,11 +9,12 @@
     "label": "str-labels-20270102"
   },
   "claimedAt": "2027-01-02T10:41:10.121Z",
-  "heartbeatAt": "2027-01-02T10:41:10.121Z",
-  "expiresAt": "2027-01-02T11:26:10.121Z",
+  "heartbeatAt": "2027-01-02T10:47:26.774Z",
+  "expiresAt": "2027-01-02T11:32:26.774Z",
   "checkpoint": {
-    "evidence": "G127 private drawing tree d9677a3b1cb4f92a86b6499100a9146af7606bed on e560e74c independently read, prior focused roster retained",
-    "next": "Resolve remaining annotated sheet conflicts, private review only; carrier locked."
+    "evidence": "G128 private local drawing only 6854d73f39617c9d0706d2c5a06ab1cb29cda1a6 from G127 d9677a3b on e560e74c. Durable owner manifest 79ab202902d3493e04e7b67b9f7a7c449bca8778377c89a046c6d84adc0acf3f. 5623 files reproduced; 16 focused and four renderer checks; fresh blind visual QA.",
+    "next": "Independent owner review before further work. No integration. Preserve previous studies.",
+    "blocker": "Conditional only; actual fitted contact and signed whole-house support withheld. Carrier locked. No release."
   },
   "branch": "work/str-labels-g128-20270102",
   "predecessor": {
