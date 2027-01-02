@@ -9,8 +9,8 @@
     "label": "ovid-ade-plan-history"
   },
   "claimedAt": "2027-01-02T16:42:55.128Z",
-  "heartbeatAt": "2027-01-02T16:42:55.128Z",
-  "expiresAt": "2027-01-02T18:12:55.128Z",
+  "heartbeatAt": "2027-01-02T16:47:11.493Z",
+  "expiresAt": "2027-01-02T17:32:11.493Z",
   "branch": "work/ade-local-draft-writes-g3",
   "note": "Explicit manual private generic history restoration and draft consistency only. No shared worker, engineering or integration.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
       "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
     }
+  },
+  "checkpoint": {
+    "evidence": "Private generic history correction only on 880be291. G2 red, G3 green, eight Chromium cases and exact local reconstruction. Fresh history verified, persisted restores unverified.",
+    "next": "Private review. Keep planned and retain separate substituted-reply hold. No shared or engineering change without coordination."
   }
 }
