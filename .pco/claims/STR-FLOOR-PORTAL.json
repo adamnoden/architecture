@@ -9,11 +9,12 @@
     "label": "str-sheet-qa-20270102"
   },
   "claimedAt": "2027-01-02T10:32:38.186Z",
-  "heartbeatAt": "2027-01-02T10:32:38.186Z",
-  "expiresAt": "2027-01-02T11:17:38.186Z",
+  "heartbeatAt": "2027-01-02T10:36:19.740Z",
+  "expiresAt": "2027-01-02T11:21:19.740Z",
   "checkpoint": {
-    "evidence": "G126 released private tree 15622f203f48423a0a4d2bce3d4c86a00574ce55 on e560e74c, durable reconstruction verified",
-    "next": "Correct four sheet labels and verify local rendering only, no publication or release authority"
+    "evidence": "G127 private local drawing-only tree d9677a3b1cb4f92a86b6499100a9146af7606bed from G126 15622f20 on e560e74c. Durable owner manifest 3796e65199777acbcd978f70aa3e463a6a4fc30273b7ce73251b0844690be5fb. 5623 files reproduced, 4 renderer checks, 16 detail and one P44 adverse leaf passed; no PR or CI.",
+    "next": "Independent drawing review before any further authorized work. Unmeasured trial only, carrier locked, no pin release.",
+    "blocker": "No integration. Actual fitted support, physical resistance and release remain withheld."
   },
   "branch": "work/str-sheet-g127-20270102",
   "predecessor": {
