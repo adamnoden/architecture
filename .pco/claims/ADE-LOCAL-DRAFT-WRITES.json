@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 2,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "46ae8f55-297c-4843-b293-db7de891cd6e",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-plan-writes"
   },
   "claimedAt": "2027-01-02T16:27:28.542Z",
-  "heartbeatAt": "2027-01-02T16:34:20.811Z",
-  "expiresAt": "2027-01-02T17:19:20.811Z",
+  "heartbeatAt": "2027-01-02T16:34:43.430Z",
+  "expiresAt": "2027-01-02T16:34:43.430Z",
   "branch": "work/ade-local-draft-writes-g2",
   "note": "Manual assignment after #1959, private generic editor only. Engineering and integration deferred.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "Private generic editor only on 880be291. Two-tab refusal and recovery, seven Chromium cases, source audit, typecheck and reproducible local reconstruction. No published implementation.",
     "next": "Independent private review first. Keep planned. Coordinate CCR, STR and RWT before any engineering work or integration."
-  }
+  },
+  "releasedAt": "2027-01-02T16:34:43.430Z",
+  "releaseReason": "handoff"
 }
