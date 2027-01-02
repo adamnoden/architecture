@@ -9,12 +9,12 @@
     "label": "ovid-ias-private-feeder"
   },
   "claimedAt": "2027-01-02T14:10:09.793Z",
-  "heartbeatAt": "2027-01-02T14:12:20.542Z",
-  "expiresAt": "2027-01-02T14:57:20.542Z",
+  "heartbeatAt": "2027-01-02T14:13:51.916Z",
+  "expiresAt": "2027-01-02T14:58:51.916Z",
   "checkpoint": {
-    "evidence": "Private G47 e560e74c plus reconstructed 5579-path G46 080a63c5 and G44 replay. Prior guard refused. New 77360f30, tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. No PR or shared changes.",
-    "next": "Finish negative and exact evidence checks and local reconstruction.",
-    "blocker": "Held feeder only. No actual supply, structural, operational or physical approval."
+    "evidence": "Private G47 only on e560e74c, G46 + rejected G44 replay. No published branch or PR. Durable local SHA256 6fcb55149c0af27b6f392ac3e5545438bba30120a885869a399775901a2f0506 reconstructed 5593 paths tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. Receipt 77360f30b0050fbed1715be122fb7c429774213938ae3b828c5cd7689976a331. 32/32, raw drift refusal, inventory 0 findings +1, typecheck and repository integrity. G43/G44 preserved.",
+    "next": "Coordinate IAS/HAD/STR/CCR before changes, any shared integration or protected run. Keep the feeder rejected and niche conditional.",
+    "blocker": "No independent source, exterior crossing, support, complete renewal, fire or physical acceptance. Low route short 185 mm; retained escape reserve 17.5 mm."
   },
   "branch": "work/ias-private-feeder-e560e74c",
   "predecessor": {
