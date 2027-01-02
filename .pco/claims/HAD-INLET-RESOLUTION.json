@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "HAD-INLET-RESOLUTION",
   "generation": 117,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "186bd6bd-299b-4f09-8107-b7127a0ae081",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-had-dry-approach"
   },
   "claimedAt": "2027-01-02T14:30:31.466Z",
-  "heartbeatAt": "2027-01-02T14:35:22.546Z",
-  "expiresAt": "2027-01-02T15:20:22.546Z",
+  "heartbeatAt": "2027-01-02T14:35:36.501Z",
+  "expiresAt": "2027-01-02T14:35:36.501Z",
   "checkpoint": {
     "evidence": "Private G117 only on e560e74c. Single additive dry-folded-approach.test.mjs, reconstructed tree a89c66614e1843fbf56d00fd24b4f0f3922e0745, local archive SHA256 7b9388bff825c8e88241287b15f0f43066eb80f7a012e5b02ab546e9aaf62281. Focused 11/11 plus zero CCR findings. No remote source branch or PR.",
     "next": "Coordinate HAD MAT IAS before shared review. Retain G116 rejection and separate plan bases. Owner decision on accessible receiving and support remains.",
@@ -36,5 +36,7 @@
       "next": "Owner decision: reserve independent local reachable release and receiving service territories, retaining house/Study windows, cold and protected route; stop footprint displacement.",
       "blocker": "No-lift final tail −52.026mm; compact indoor full pull r≤25.987 or face west≥182.026, reach/platform fails; dry escape beyond source728, Study south band−14.5; site/fittings/support held."
     }
-  }
+  },
+  "releasedAt": "2027-01-02T14:35:36.501Z",
+  "releaseReason": "handoff"
 }
