@@ -9,8 +9,8 @@
     "label": "ovid-ade-engineering-drafts"
   },
   "claimedAt": "2027-01-02T17:04:47.856Z",
-  "heartbeatAt": "2027-01-02T17:04:47.856Z",
-  "expiresAt": "2027-01-02T18:34:47.856Z",
+  "heartbeatAt": "2027-01-02T17:09:30.478Z",
+  "expiresAt": "2027-01-02T18:39:30.478Z",
   "branch": "work/ade-local-draft-writes-g4",
   "note": "Explicit manual private engineering draft consumer and CCR source-account checkpoint. Separate STR and RWT replay review required. No shared implementation.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "Private generic history correction only on 880be291. G2 red, G3 green, eight Chromium cases and exact local reconstruction. Fresh history verified, persisted restores unverified.",
       "next": "Private review. Keep planned and retain separate substituted-reply hold. No shared or engineering change without coordination."
     }
+  },
+  "checkpoint": {
+    "evidence": "Private consumer delta against G3 preserved locally. Typecheck, four-family mutation and omission, eight expected stale refusals. No saved records changed.",
+    "next": "Finish local Chromium review and verify reconstruction. Separate downstream review and full replays required."
   }
 }
