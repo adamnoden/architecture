@@ -50,6 +50,14 @@ export const ccrNodes = defineNodes([
     closeoutEvidence: ['project/ade/private-first-two-door-diagnostic-result.md']
   },
   {
+    id: 'ADE-LOCAL-DRAFT-WRITES', owners: ['ADE', 'CCR'],
+    title: 'Prevent stale tabs from overwriting local plan and engineering drafts',
+    dependencies: ['ADE-PRESITE-EDITOR', 'CCR-EDIT-CONTRACT'],
+    lifecycle: 'planned',
+    agentDispatch: { mode: 'manual', reason: 'Require explicit assignment and a fresh lease after registration. Protect the private plan editor first, then engineering. Coordinate CCR source identities and STR and RWT replay evidence before engineering changes. In two same-origin windows prove stale saves cannot undo a 1000 to 1110 mm opening edit or a 25 to 27 degree roof edit. Require an exclusive lock per key, exact loaded or saved bytes, current intent and readback. Test no-op saves, interrupted loads, imports, missing locks, quota and access failures, export recovery and truthful status. Require the exact current compiler reply for engineering saves and preserve rejection at 24 degrees. Preserve schemas, layout, compiler decisions, Family Bath and public delivery.' },
+    closeoutEvidence: ['project/ade/local-draft-writes-result.md']
+  },
+  {
     id: 'CCR-HAD-ADE-PLANT-PROJECTION', owners: ['CCR', 'HAD', 'ADE'],
     title: 'Correlate a separately authored Plant-only native comparison with one private mixed nominal draft',
     dependencies: ['ADE-MIXED-NOMINAL-DRAFT', 'CCR-PLANT-PAVILION-EDIT'],
