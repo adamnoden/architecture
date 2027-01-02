@@ -9,8 +9,8 @@
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:18:03.567Z",
-  "heartbeatAt": "2027-01-02T17:30:51.130Z",
-  "expiresAt": "2027-01-02T19:00:51.130Z",
+  "heartbeatAt": "2027-01-02T17:34:22.304Z",
+  "expiresAt": "2027-01-02T19:04:22.304Z",
   "branch": "work/ade-local-draft-writes-g5",
   "note": "Manual private engineering recovery guard correction only. Preserve G4. No migration or publication.",
   "predecessor": {
@@ -32,7 +32,7 @@
     }
   },
   "checkpoint": {
-    "evidence": "Private correction now invalidates earlier empty acknowledgement at Load start. Refined source retained and checked against full file inventory. Typecheck, source mutation and omission and eight refusals passed.",
-    "next": "Finish delayed notification and presentation regressions before private handoff. Leave planned pending independent review and downstream migration."
+    "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
+    "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
   }
 }
