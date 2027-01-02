@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 8,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "628a4174-11f3-42d5-9685-0a9a5a94aa04",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T18:06:30.680Z",
-  "heartbeatAt": "2027-01-02T18:10:45.714Z",
-  "expiresAt": "2027-01-02T19:10:45.714Z",
+  "heartbeatAt": "2027-01-02T18:12:17.926Z",
+  "expiresAt": "2027-01-02T18:12:17.926Z",
   "branch": "work/ade-local-draft-writes-g8",
   "note": "Manual private eight-document source binding and historical stair comparator transition only. No native output changes, adoption or publication.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "Eight private proposals derived after genuine stale refusals, four reviewed family bindings only. Exact CCR working-house binding and stair comparator staged. No native outputs changed.",
     "next": "Confirm admission, historical refusal and isolated comparator, independent review and scoped private commit. Full same-host replays deferred."
-  }
+  },
+  "releasedAt": "2027-01-02T18:12:17.926Z",
+  "releaseReason": "handoff"
 }
