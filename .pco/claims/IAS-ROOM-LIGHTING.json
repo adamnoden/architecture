@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 44,
-  "state": "released",
-  "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
+  "generation": 45,
+  "state": "claimed",
+  "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
   "holder": {
     "kind": "chatgpt",
-    "label": "giga-ias-independent-feeder-20261226"
+    "label": "ovid-private-ias-local-requalification"
   },
-  "claimedAt": "2026-12-26T16:58:24.491Z",
-  "heartbeatAt": "2026-12-26T17:24:03.337Z",
-  "expiresAt": "2026-12-26T17:24:03.337Z",
-  "checkpoint": {
-    "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
-    "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
-    "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
-  },
-  "branch": "work/giga-ias-independent-feeder-20261226",
+  "claimedAt": "2027-01-02T13:50:25.233Z",
+  "heartbeatAt": "2027-01-02T13:50:25.233Z",
+  "expiresAt": "2027-01-02T14:35:25.233Z",
+  "branch": "work/ias-local-requal-e560e74c",
   "predecessor": {
-    "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
-    "generation": 43,
-    "branch": "work/giga-ias-dry-niche-20261226",
+    "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
+    "generation": 44,
+    "branch": "work/giga-ias-independent-feeder-20261226",
     "checkpoint": {
-      "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
-      "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
-      "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
+      "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
+      "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
+      "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
     }
   },
   "recoverySource": {
-    "leaseId": "7ebf7efe-dbff-4cd4-911a-e635165e7867",
-    "generation": 43,
-    "branch": "work/giga-ias-dry-niche-20261226",
+    "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
+    "generation": 44,
+    "branch": "work/giga-ias-independent-feeder-20261226",
     "checkpoint": {
-      "evidence": "Remote e74d5127d61316c55b101305056405b9cebf79bc tree 3e29c44c08f6a00899b62249f8d577c4bd4e4dec, parent main 77a457e5; fetched exact tree diff empty. Receipt abe65cb438bec4fbaed0dccb9fe77ed6864fcfa4d70e685cdc4c4fb65ac7fe7e, 27 hashes verified, 15/15 native-backed tests, byte-equal redraw/replay, typecheck, repo integrity, inventory 0 findings/1 test. Wick/CCR/HAD/STR review requested #1614 comment 8098069133.",
-      "next": "Review held +125 Study–Cloak niche; test visible independently supported crossing with remote dry end access and no midpoint worker, actual 3D route/isolation/support/classification; coordinate CCR/HAD/STR before any authoritative source, PR or protected run.",
-      "blocker": "Independent dry low worker crossover 185 mm short; actual upstream circuit/route, terminal and fitted door/closure/tools/positive supports unqualified. Preserve stair, stored negatives, 17.5 mm escape, and no physical acceptance."
+      "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
+      "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
+      "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
     }
-  },
-  "releasedAt": "2026-12-26T17:24:03.337Z",
-  "releaseReason": "handoff"
+  }
 }
