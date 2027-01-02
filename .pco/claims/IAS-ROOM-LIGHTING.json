@@ -1,42 +1,35 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 45,
-  "state": "released",
-  "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
+  "generation": 46,
+  "state": "claimed",
+  "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-private-ias-local-requalification"
+    "label": "ovid-private-ias-inventory"
   },
-  "claimedAt": "2027-01-02T13:50:25.233Z",
-  "heartbeatAt": "2027-01-02T13:54:55.663Z",
-  "expiresAt": "2027-01-02T13:54:55.663Z",
-  "branch": "work/ias-local-requal-e560e74c",
+  "claimedAt": "2027-01-02T13:59:24.731Z",
+  "heartbeatAt": "2027-01-02T13:59:24.731Z",
+  "expiresAt": "2027-01-02T14:44:24.731Z",
+  "branch": "work/ias-private-inventory-e560e74c",
   "predecessor": {
-    "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
-    "generation": 44,
-    "branch": "work/giga-ias-independent-feeder-20261226",
+    "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
+    "generation": 45,
+    "branch": "work/ias-local-requal-e560e74c",
     "checkpoint": {
-      "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
-      "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
-      "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
+      "evidence": "Private local only, no remote branch or PR. G43 replay on e560e74c, tree 040edc67abfde913de9fa8ed03cb825e14158476, durable local checkpoint SHA256 bd604ed0a6fc3233ac28446047dabfdb331d2ec46b75173dd5f31673c8d17784. Current direct dce5249462, receipt b4898b78999a1144921f4d2f7c80caf9a6b21e154f7d07573987e194740036c8. Three predecessor checks, replay, drift refusal, 15/15 and typecheck pass. G43/G44 originals retained at e74d5127/a74231d8 on work/giga-ias-independent-feeder-20261226.",
+      "next": "Preserve conditional local +125 only and G44 rejection. Coordinate IAS/HAD/STR/CCR before design edits, shared inventory, adoption or protected run. No independent supply established.",
+      "blocker": "Private candidate has nine unclassified consumer entries. No fitted or physical acceptance. G44 feeder remains held, 17.5 escape reserve and 185 mm low route deficit unchanged."
     }
   },
   "recoverySource": {
-    "leaseId": "3746d4e5-cc5f-4123-a07c-8c2c9733cebe",
-    "generation": 44,
-    "branch": "work/giga-ias-independent-feeder-20261226",
+    "leaseId": "3991f324-2670-4356-bca5-e2322bcd6b7f",
+    "generation": 45,
+    "branch": "work/ias-local-requal-e560e74c",
     "checkpoint": {
-      "evidence": "Remote a74231d8d1eebb1c39da29f957e658e78ed2d40c tree 71b4d68549326911b66ef663093f39abb5a5d9b9 parent e74d5127; fetched tree diff empty versus tested local 95645959; main 77a457e5 unchanged. Receipt f7a0e0b309cecab27b3b403de0746b8047805b13e6f05d6817ededb2a55853fd, 41 source +7 implementation hashes independently verified, exact SVG e5211959f0ab1e4371814d365ca9f9aebfbc9ee383fe8e008074a077181c388a, 17/17 tests and independent redraw, typecheck/repo/inventory 0 findings +1/1. Wick/CCR/HAD/STR coordination #1614 comment 8098888371. No PR or protected run.",
-      "next": "Review exact held G44 candidate; author truly independently supplied dry west service territory with short renewable branch, or reallocate east board plus maintenance territory; coordinate HAD/STR/CCR before any design edit, source adoption, or protected run. Preserve G43 +125 local conditional, cloak storage, stair and retained escape.",
-      "blocker": "Direct raised crossing through wet WC and 2230 void, board/PV 707.659 vs600 reach. North straight route 3 mm nominal solid-wall gap before trim and Plant opening conflict. Hall-only local positive reach but slide operator conflict, neither end private dry, no supported carrier/source/terminal links. West board needs new territory; 668 east shift conflicts retained maintenance. Actual isolation, continuous supports/withdrawal, fire/acoustic restoration and physical qualification withheld."
+      "evidence": "Private local only, no remote branch or PR. G43 replay on e560e74c, tree 040edc67abfde913de9fa8ed03cb825e14158476, durable local checkpoint SHA256 bd604ed0a6fc3233ac28446047dabfdb331d2ec46b75173dd5f31673c8d17784. Current direct dce5249462, receipt b4898b78999a1144921f4d2f7c80caf9a6b21e154f7d07573987e194740036c8. Three predecessor checks, replay, drift refusal, 15/15 and typecheck pass. G43/G44 originals retained at e74d5127/a74231d8 on work/giga-ias-independent-feeder-20261226.",
+      "next": "Preserve conditional local +125 only and G44 rejection. Coordinate IAS/HAD/STR/CCR before design edits, shared inventory, adoption or protected run. No independent supply established.",
+      "blocker": "Private candidate has nine unclassified consumer entries. No fitted or physical acceptance. G44 feeder remains held, 17.5 escape reserve and 185 mm low route deficit unchanged."
     }
-  },
-  "checkpoint": {
-    "evidence": "Private local only, no remote branch or PR. G43 replay on e560e74c, tree 040edc67abfde913de9fa8ed03cb825e14158476, durable local checkpoint SHA256 bd604ed0a6fc3233ac28446047dabfdb331d2ec46b75173dd5f31673c8d17784. Current direct dce5249462, receipt b4898b78999a1144921f4d2f7c80caf9a6b21e154f7d07573987e194740036c8. Three predecessor checks, replay, drift refusal, 15/15 and typecheck pass. G43/G44 originals retained at e74d5127/a74231d8 on work/giga-ias-independent-feeder-20261226.",
-    "next": "Preserve conditional local +125 only and G44 rejection. Coordinate IAS/HAD/STR/CCR before design edits, shared inventory, adoption or protected run. No independent supply established.",
-    "blocker": "Private candidate has nine unclassified consumer entries. No fitted or physical acceptance. G44 feeder remains held, 17.5 escape reserve and 185 mm low route deficit unchanged."
-  },
-  "releasedAt": "2027-01-02T13:54:55.663Z",
-  "releaseReason": "handoff"
+  }
 }
