@@ -9,8 +9,8 @@
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T18:06:30.680Z",
-  "heartbeatAt": "2027-01-02T18:06:30.680Z",
-  "expiresAt": "2027-01-02T19:06:30.680Z",
+  "heartbeatAt": "2027-01-02T18:10:45.714Z",
+  "expiresAt": "2027-01-02T19:10:45.714Z",
   "branch": "work/ade-local-draft-writes-g8",
   "note": "Manual private eight-document source binding and historical stair comparator transition only. No native output changes, adoption or publication.",
   "predecessor": {
@@ -30,5 +30,9 @@
       "evidence": "G7 private fitted and unsupported branch and ridge guards reviewed. Source-role control passed, eight expected stale refusals. Final focused browser tests running.",
       "next": "Verify Chromium controls and reconstructed source before private handoff. Preserve G6 and migration hold."
     }
+  },
+  "checkpoint": {
+    "evidence": "Eight private proposals derived after genuine stale refusals, four reviewed family bindings only. Exact CCR working-house binding and stair comparator staged. No native outputs changed.",
+    "next": "Confirm admission, historical refusal and isolated comparator, independent review and scoped private commit. Full same-host replays deferred."
   }
 }
