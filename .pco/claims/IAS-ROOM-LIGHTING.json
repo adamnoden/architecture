@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 47,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "fb315358-fd92-4bd5-9a6b-9f68fbbfe608",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ias-private-feeder"
   },
   "claimedAt": "2027-01-02T14:10:09.793Z",
-  "heartbeatAt": "2027-01-02T14:13:51.916Z",
-  "expiresAt": "2027-01-02T14:58:51.916Z",
+  "heartbeatAt": "2027-01-02T14:14:06.923Z",
+  "expiresAt": "2027-01-02T14:14:06.923Z",
   "checkpoint": {
     "evidence": "Private G47 only on e560e74c, G46 + rejected G44 replay. No published branch or PR. Durable local SHA256 6fcb55149c0af27b6f392ac3e5545438bba30120a885869a399775901a2f0506 reconstructed 5593 paths tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. Receipt 77360f30b0050fbed1715be122fb7c429774213938ae3b828c5cd7689976a331. 32/32, raw drift refusal, inventory 0 findings +1, typecheck and repository integrity. G43/G44 preserved.",
     "next": "Coordinate IAS/HAD/STR/CCR before changes, any shared integration or protected run. Keep the feeder rejected and niche conditional.",
@@ -36,5 +36,7 @@
       "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
       "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
     }
-  }
+  },
+  "releasedAt": "2027-01-02T14:14:06.923Z",
+  "releaseReason": "handoff"
 }
