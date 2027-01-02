@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 4,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "26d6236f-ef71-49ee-916e-4bb9f647e41f",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-engineering-drafts"
   },
   "claimedAt": "2027-01-02T17:04:47.856Z",
-  "heartbeatAt": "2027-01-02T17:12:15.280Z",
-  "expiresAt": "2027-01-02T18:42:15.280Z",
+  "heartbeatAt": "2027-01-02T17:12:34.564Z",
+  "expiresAt": "2027-01-02T17:12:34.564Z",
   "branch": "work/ade-local-draft-writes-g4",
   "note": "Explicit manual private engineering draft consumer and CCR source-account checkpoint. Separate STR and RWT replay review required. No shared implementation.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "Private four-path delta over G3 on 880be291 reconstructed locally. Chromium two-tab, lock, replacement, 24 rejection, storage recovery, typecheck and focused CCR role checks passed. Eight old documents correctly refuse.",
     "next": "Independent review before coordinated CCR, STR and RWT migration, historical transition and full native and downstream requalification. Keep planned. No source published."
-  }
+  },
+  "releasedAt": "2027-01-02T17:12:34.564Z",
+  "releaseReason": "handoff"
 }
