@@ -1,42 +1,40 @@
 {
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
-  "generation": 47,
-  "state": "released",
-  "leaseId": "fb315358-fd92-4bd5-9a6b-9f68fbbfe608",
+  "generation": 48,
+  "state": "claimed",
+  "leaseId": "a683cc5e-2200-4211-8046-74976de92c69",
   "holder": {
     "kind": "chatgpt",
-    "label": "ovid-ias-private-feeder"
+    "label": "ovid-ias-feeder-guard"
   },
-  "claimedAt": "2027-01-02T14:10:09.793Z",
-  "heartbeatAt": "2027-01-02T14:14:06.923Z",
-  "expiresAt": "2027-01-02T14:14:06.923Z",
+  "claimedAt": "2027-01-02T14:16:29.984Z",
+  "heartbeatAt": "2027-01-02T14:16:29.984Z",
+  "expiresAt": "2027-01-02T15:01:29.984Z",
   "checkpoint": {
-    "evidence": "Private G47 only on e560e74c, G46 + rejected G44 replay. No published branch or PR. Durable local SHA256 6fcb55149c0af27b6f392ac3e5545438bba30120a885869a399775901a2f0506 reconstructed 5593 paths tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. Receipt 77360f30b0050fbed1715be122fb7c429774213938ae3b828c5cd7689976a331. 32/32, raw drift refusal, inventory 0 findings +1, typecheck and repository integrity. G43/G44 preserved.",
-    "next": "Coordinate IAS/HAD/STR/CCR before changes, any shared integration or protected run. Keep the feeder rejected and niche conditional.",
-    "blocker": "No independent source, exterior crossing, support, complete renewal, fire or physical acceptance. Low route short 185 mm; retained escape reserve 17.5 mm."
+    "evidence": "Private held G47 e05ee2b9 confirmed. Plan metadata and historical lineage guard only. No design or shared changes.",
+    "next": "Test overhead void classification and exact STR source roles in isolation.",
+    "blocker": "Rejected feeder, no structural authority, no adoption."
   },
-  "branch": "work/ias-private-feeder-e560e74c",
+  "branch": "work/ias-feeder-guard-e560e74c",
   "predecessor": {
-    "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
-    "generation": 46,
-    "branch": "work/ias-private-inventory-e560e74c",
+    "leaseId": "fb315358-fd92-4bd5-9a6b-9f68fbbfe608",
+    "generation": 47,
+    "branch": "work/ias-private-feeder-e560e74c",
     "checkpoint": {
-      "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
-      "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
-      "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
+      "evidence": "Private G47 only on e560e74c, G46 + rejected G44 replay. No published branch or PR. Durable local SHA256 6fcb55149c0af27b6f392ac3e5545438bba30120a885869a399775901a2f0506 reconstructed 5593 paths tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. Receipt 77360f30b0050fbed1715be122fb7c429774213938ae3b828c5cd7689976a331. 32/32, raw drift refusal, inventory 0 findings +1, typecheck and repository integrity. G43/G44 preserved.",
+      "next": "Coordinate IAS/HAD/STR/CCR before changes, any shared integration or protected run. Keep the feeder rejected and niche conditional.",
+      "blocker": "No independent source, exterior crossing, support, complete renewal, fire or physical acceptance. Low route short 185 mm; retained escape reserve 17.5 mm."
     }
   },
   "recoverySource": {
-    "leaseId": "9a18a827-49c6-4edd-9533-04a22d08dc7d",
-    "generation": 46,
-    "branch": "work/ias-private-inventory-e560e74c",
+    "leaseId": "fb315358-fd92-4bd5-9a6b-9f68fbbfe608",
+    "generation": 47,
+    "branch": "work/ias-private-feeder-e560e74c",
     "checkpoint": {
-      "evidence": "Private local only on e560e74c, no remote branch or PR. G45 plus IAS held decision and isolated nine-source inventory family only. Tree 080a63c580bff32b428bb3cf16f95ac510a5087d, durable local archive SHA256 fef8a578bd91844caa91075c2d11c4be77e4790cd01672f273e64367b0e9fb58 reconstructed 5579 files. Inventory 0 findings, 15/15 niche, replay, typecheck and test:repo passed. G43/G44 e74d5127/a74231d8 preserved.",
-      "next": "Coordinate with CCR/HAD/STR before any shared integration, design change or protected run. Retain G44 independent feeder rejection and local conditional comparison.",
-      "blocker": "Private evidence only. Independent dry supply, fitted operation and loaded support unresolved. No physical or owner acceptance."
+      "evidence": "Private G47 only on e560e74c, G46 + rejected G44 replay. No published branch or PR. Durable local SHA256 6fcb55149c0af27b6f392ac3e5545438bba30120a885869a399775901a2f0506 reconstructed 5593 paths tree e05ee2b966a3a4eb7533d9d549a67d870f71d8cf. Receipt 77360f30b0050fbed1715be122fb7c429774213938ae3b828c5cd7689976a331. 32/32, raw drift refusal, inventory 0 findings +1, typecheck and repository integrity. G43/G44 preserved.",
+      "next": "Coordinate IAS/HAD/STR/CCR before changes, any shared integration or protected run. Keep the feeder rejected and niche conditional.",
+      "blocker": "No independent source, exterior crossing, support, complete renewal, fire or physical acceptance. Low route short 185 mm; retained escape reserve 17.5 mm."
     }
-  },
-  "releasedAt": "2027-01-02T14:14:06.923Z",
-  "releaseReason": "handoff"
+  }
 }
