@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-ROOM-USE-UI",
   "generation": 10,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "f63d57b1-6e7b-41f4-bdd5-1a0450e844d2",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-private-study-deadline-20270102"
   },
   "claimedAt": "2027-01-02T12:29:49.657Z",
-  "heartbeatAt": "2027-01-02T12:35:47.311Z",
-  "expiresAt": "2027-01-02T13:20:47.311Z",
+  "heartbeatAt": "2027-01-02T12:36:06.053Z",
+  "expiresAt": "2027-01-02T12:36:06.053Z",
   "predecessor": {
     "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
     "generation": 9,
@@ -35,5 +35,7 @@
     "evidence": "Private Study only, e560e74c and G9 preserved. Rebuilt from both, 5567 files tree 9635f406162950ca80ba96311a2fde29335509d9. Chromium 154 deadline, overlapping requests, silent loss, stalled delivery, malformed replies including independent boxed-state finding, retry, export, lifecycle and Bath four pins pass. 15 focused tests and tsc pass. Internal review source hold resolved.",
     "next": "Preserve separate 1873 and 1876 heads. Review private checkpoint against fresh main under new authorised ownership before integration.",
     "blocker": "Manual UI remains open. No public Study admission, hosted validation, push or merge authorised."
-  }
+  },
+  "releasedAt": "2027-01-02T12:36:06.053Z",
+  "releaseReason": "handoff"
 }
