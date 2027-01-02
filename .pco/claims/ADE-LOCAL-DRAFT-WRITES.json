@@ -1,40 +1,34 @@
 {
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
-  "generation": 5,
-  "state": "released",
-  "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
+  "generation": 6,
+  "state": "claimed",
+  "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
-  "claimedAt": "2027-01-02T17:18:03.567Z",
-  "heartbeatAt": "2027-01-02T17:34:43.116Z",
-  "expiresAt": "2027-01-02T17:34:43.116Z",
-  "branch": "work/ade-local-draft-writes-g5",
-  "note": "Manual private engineering recovery guard correction only. Preserve G4. No migration or publication.",
+  "claimedAt": "2027-01-02T17:42:06.530Z",
+  "heartbeatAt": "2027-01-02T17:42:06.530Z",
+  "expiresAt": "2027-01-02T18:42:06.530Z",
+  "branch": "work/ade-local-draft-writes-g6",
+  "note": "Assigned private engineering presentation and control regressions only. Preserve G5. No migration or publication.",
   "predecessor": {
-    "leaseId": "26d6236f-ef71-49ee-916e-4bb9f647e41f",
-    "generation": 4,
-    "branch": "work/ade-local-draft-writes-g4",
+    "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
+    "generation": 5,
+    "branch": "work/ade-local-draft-writes-g5",
     "checkpoint": {
-      "evidence": "Private four-path delta over G3 on 880be291 reconstructed locally. Chromium two-tab, lock, replacement, 24 rejection, storage recovery, typecheck and focused CCR role checks passed. Eight old documents correctly refuse.",
-      "next": "Independent review before coordinated CCR, STR and RWT migration, historical transition and full native and downstream requalification. Keep planned. No source published."
+      "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
+      "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
     }
   },
   "recoverySource": {
-    "leaseId": "26d6236f-ef71-49ee-916e-4bb9f647e41f",
-    "generation": 4,
-    "branch": "work/ade-local-draft-writes-g4",
+    "leaseId": "13d921c6-5629-42bc-84b8-be89d65d3cef",
+    "generation": 5,
+    "branch": "work/ade-local-draft-writes-g5",
     "checkpoint": {
-      "evidence": "Private four-path delta over G3 on 880be291 reconstructed locally. Chromium two-tab, lock, replacement, 24 rejection, storage recovery, typecheck and focused CCR role checks passed. Eight old documents correctly refuse.",
-      "next": "Independent review before coordinated CCR, STR and RWT migration, historical transition and full native and downstream requalification. Keep planned. No source published."
+      "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
+      "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
     }
-  },
-  "checkpoint": {
-    "evidence": "Private G5 reconstructed. Real Chromium deletion, delayed events, malformed reply and rollback, valid and rejected edits, two-tab, optional steel, export and storage controls passed. Typecheck, CCR omission and mutation, eight stale refusals. No source published.",
-    "next": "Independent review before coordinated CCR, STR and RWT saved-document migration, stair transition, full native replays and downstream requalification. Keep planned."
-  },
-  "releasedAt": "2027-01-02T17:34:43.116Z",
-  "releaseReason": "handoff"
+  }
 }
