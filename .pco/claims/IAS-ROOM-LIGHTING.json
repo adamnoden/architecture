@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "IAS-ROOM-LIGHTING",
   "generation": 49,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "a0989ed9-e78c-4993-b2bd-0354f3251c36",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ias-feeder-reuse"
   },
   "claimedAt": "2027-01-02T14:24:05.423Z",
-  "heartbeatAt": "2027-01-02T14:26:37.201Z",
-  "expiresAt": "2027-01-02T15:11:37.201Z",
+  "heartbeatAt": "2027-01-02T14:26:51.820Z",
+  "expiresAt": "2027-01-02T14:26:51.820Z",
   "checkpoint": {
     "evidence": "Private G49 consistency only, frozen G48 preserved. Local SHA256 53f5343c04770b210531a8a0cd57eff67747ac71e645759a552d55f314c16efd verified 5593 paths tree a847e4aac484da73ac46ae57d6344eefaa45fb79. Receipt 1a4d3fc8b054c5c84c5aee84860c95d6423f121b5e18381ac44b3099121b7055. Same-process red, refusal and recovery, 21/21 + inventory, typecheck, repository integrity. Only source and receipt hashes and SVG Result changed in outputs. No PR or source push.",
     "next": "Coordinate IAS HAD STR CCR before design changes, integration or protected runs. Retain rejected feeder and conditional niche.",
@@ -36,5 +36,7 @@
       "next": "Preserve rejection and historical STR divergence. Coordinate IAS HAD STR CCR before design change, shared integration or protected execution.",
       "blocker": "No actual independent supply, support, release or acceptance. Entrance and route holds remain."
     }
-  }
+  },
+  "releasedAt": "2027-01-02T14:26:51.820Z",
+  "releaseReason": "handoff"
 }
