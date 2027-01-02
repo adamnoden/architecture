@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "node": "ADE-LOCAL-DRAFT-WRITES",
   "generation": 6,
-  "state": "claimed",
+  "state": "released",
   "leaseId": "4442c400-6f1c-400d-854f-2e662959500e",
   "holder": {
     "kind": "chatgpt",
     "label": "ovid-ade-draft-review"
   },
   "claimedAt": "2027-01-02T17:42:06.530Z",
-  "heartbeatAt": "2027-01-02T17:47:22.290Z",
-  "expiresAt": "2027-01-02T18:47:22.290Z",
+  "heartbeatAt": "2027-01-02T17:53:01.411Z",
+  "expiresAt": "2027-01-02T17:53:01.411Z",
   "branch": "work/ade-local-draft-writes-g6",
   "note": "Assigned private engineering presentation and control regressions only. Preserve G5. No migration or publication.",
   "predecessor": {
@@ -34,5 +34,7 @@
   "checkpoint": {
     "evidence": "G5 immutable. Private composite and per-branch presentation, roof and steel draft controls in isolated review. First Chromium regression controls passed. Final focused checks in progress.",
     "next": "Validate final consumer identities, stale refusals, browser controls and private reconstruction before handoff. No migration."
-  }
+  },
+  "releasedAt": "2027-01-02T17:53:01.411Z",
+  "releaseReason": "handoff"
 }
