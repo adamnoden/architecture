@@ -9,8 +9,8 @@
     "label": "ovid-private-study-deadline-20270102"
   },
   "claimedAt": "2027-01-02T12:29:49.657Z",
-  "heartbeatAt": "2027-01-02T12:29:49.657Z",
-  "expiresAt": "2027-01-02T13:14:49.657Z",
+  "heartbeatAt": "2027-01-02T12:33:12.505Z",
+  "expiresAt": "2027-01-02T13:18:12.505Z",
   "predecessor": {
     "leaseId": "46a47b92-a87b-4aa6-ac73-e56c4ec7cea5",
     "generation": 9,
@@ -30,5 +30,10 @@
       "next": "Keep #1873 exact tested head while CI pending; after full health complete reconcile live main, fresh normal dispatcher claim/lease declaration and exact resulting checks before ordinary integration. Do not merge #1876 into tested #1873. Register proposed ADE/CCR successor through normal registry-only review (#1878) before integration and acquire its ordinary fresh lease.",
       "blocker": "Original full CI still pending, actual main advanced; #1876 stacked draft only, no competing merge. New proposed geometry source not canonically registered/admitted. Public gates remain off."
     }
+  },
+  "checkpoint": {
+    "evidence": "Private Study deadline tests on e560e74c plus verified G9. Chromium 154 timeout, retry, overlapping reviews, stale errors and stalled delivery pass. Independent review and reconstruction pending.",
+    "next": "Verify local private reconstruction and release by handoff. Retain prior branches and public closure.",
+    "blocker": "No publication, PR, CI or integration authorised."
   }
 }
