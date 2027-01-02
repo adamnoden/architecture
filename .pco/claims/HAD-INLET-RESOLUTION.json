@@ -9,12 +9,12 @@
     "label": "ovid-had-dry-approach"
   },
   "claimedAt": "2027-01-02T14:30:31.466Z",
-  "heartbeatAt": "2027-01-02T14:32:33.667Z",
-  "expiresAt": "2027-01-02T15:17:33.667Z",
+  "heartbeatAt": "2027-01-02T14:35:22.546Z",
+  "expiresAt": "2027-01-02T15:20:22.546Z",
   "checkpoint": {
-    "evidence": "Private HAD e560e74c single additional test only. Current held HAD and separate MAT comparisons: 1912800 and 1042800 square mm of walking plan, initial 3/3 controls.",
-    "next": "Verify full local focused roster and archive reconstruction.",
-    "blocker": "No actual dry Z, entry, support or grade. Owner decision and G116 rejection unchanged."
+    "evidence": "Private G117 only on e560e74c. Single additive dry-folded-approach.test.mjs, reconstructed tree a89c66614e1843fbf56d00fd24b4f0f3922e0745, local archive SHA256 7b9388bff825c8e88241287b15f0f43066eb80f7a012e5b02ab546e9aaf62281. Focused 11/11 plus zero CCR findings. No remote source branch or PR.",
+    "next": "Coordinate HAD MAT IAS before shared review. Retain G116 rejection and separate plan bases. Owner decision on accessible receiving and support remains.",
+    "blocker": "Horizontal intersection only. No dry Z, surveyed grade, support, actual entry or supply. Private checkpoint only, no shared integration."
   },
   "branch": "work/had-dry-approach-e560e74c",
   "predecessor": {
